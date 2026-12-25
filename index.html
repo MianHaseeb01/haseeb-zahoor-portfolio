@@ -107,6 +107,23 @@ h2 .amber{color:var(--amber)}
 .fact{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line2)}
 .fact span{color:var(--amber);font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding-top:4px}
 .fact strong{font-size:1.02rem;font-weight:700;line-height:1.45}
+.experience{margin-top:40px}
+.experience h3{margin:0 0 6px;font-family:var(--display);font-weight:400;font-size:1.9rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.exp-list{list-style:none;margin:0;padding:0;position:relative}
+.exp-list::before{content:"";position:absolute;left:7px;top:26px;bottom:26px;width:1px;background:var(--line)}
+.exp-list li{position:relative;display:grid;grid-template-columns:168px 1fr;gap:18px;padding:18px 0 18px 34px;border-bottom:1px solid var(--line2)}
+.exp-list li::before{content:"";position:absolute;left:1px;top:27px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--amber)}
+.exp-list li:first-child::before{background:var(--amber)}
+.exp-date{color:var(--amber);font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding-top:5px;white-space:nowrap}
+.exp-role strong{display:block;font-size:1.14rem;font-weight:800;line-height:1.35}
+.exp-role span{display:block;color:var(--muted);font-size:.93rem;margin-top:2px}
+@media (max-width:620px){.exp-list li{grid-template-columns:1fr;gap:3px;padding-left:30px}.exp-date{padding-top:0}}
+html[dir="rtl"] .experience h3{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;letter-spacing:0;text-transform:none;line-height:1.9}
+html[dir="rtl"] .exp-list::before{left:auto;right:7px}
+html[dir="rtl"] .exp-list li{padding:18px 34px 18px 0}
+html[dir="rtl"] .exp-list li::before{left:auto;right:1px}
+html[dir="rtl"] .exp-date{letter-spacing:0;text-transform:none;font-size:.9rem}
+@media (max-width:620px){html[dir="rtl"] .exp-list li{padding-left:0;padding-right:30px}}
 .about-media{position:relative}
 .about-media .main-img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(.85) contrast(1.06) brightness(.9)}
 .about-media .inset{position:absolute;left:-34px;bottom:44px;width:52%;aspect-ratio:16/10;object-fit:cover;border:6px solid var(--bg);box-shadow:0 30px 60px rgba(0,0,0,.55)}
@@ -470,7 +487,7 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
       <div class="hero-stats" aria-label="Portfolio summary">
         <div class="stat"><strong>13</strong><span>Documentary films</span></div>
         <div class="stat"><strong>6</strong><span>Core services</span></div>
-        <div class="stat"><strong>2026</strong><span>At MotionDock since December</span></div>
+        <div class="stat"><strong>2025</strong><span>Video Editor since November</span></div>
       </div>
     </div>
   </section>
@@ -488,13 +505,26 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
       <div class="about-copy">
         <p class="eyebrow">About</p>
         <h2 id="about-title">Lahore-based editor.<br /><span class="amber">Documentary storyteller.</span></h2>
-        <p class="lead">Since <strong>December 2026</strong>, I’ve worked as an <strong>AI Video Editor at MotionDock in Lahore, Pakistan</strong>, creating AI-assisted ad creatives for ads and performance teams — including UGC-style ads, AI avatars, AI animation and AI song ads.</p>
+        <p class="lead">Since <strong>November 2026</strong>, I’ve worked as an <strong>AI Video Editor at MotionDock in Lahore, Pakistan</strong>, creating AI-assisted ad creatives for ads and performance teams — including UGC-style ads, AI avatars, AI animation and AI song ads. Before that, I was a <strong>Video Editor at Videos Geeks from November 2025 to October 2026</strong>.</p>
         <p class="lead">Alongside that, I’m a documentary-video creator: long-form, narration-led films built scene by scene with AI visuals, a retro 35mm grade, and editing in Premiere Pro and After Effects.</p>
         <div class="fact-list">
-          <div class="fact"><span>Current role</span><strong>AI Video Editor — MotionDock (since December 2026)</strong></div>
+          <div class="fact"><span>Current role</span><strong>AI Video Editor — MotionDock (since November 2026)</strong></div>
           <div class="fact"><span>Based in</span><strong>Lahore, Pakistan</strong></div>
           <div class="fact"><span>Focus</span><strong>AI ad creatives &amp; documentary video</strong></div>
           <div class="fact"><span>At MotionDock</span><strong>UGC-style ads · AI avatars · AI animation · AI song ads</strong></div>
+        </div>
+        <div class="experience">
+          <h3>Experience</h3>
+          <ol class="exp-list">
+            <li>
+              <span class="exp-date">Nov 2026 — Present</span>
+              <div class="exp-role"><strong>MotionDock</strong><span>AI Video Editor · Lahore</span></div>
+            </li>
+            <li>
+              <span class="exp-date">Nov 2025 — Oct 2026</span>
+              <div class="exp-role"><strong>Videos Geeks</strong><span>Video Editor</span></div>
+            </li>
+          </ol>
         </div>
       </div>
       <div class="about-media">
@@ -989,7 +1019,7 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
       actions: [{ label: "See services", topic: "services" }]
     },
     about: {
-      text: "Haseeb Zahoor is an AI Video Editor at MotionDock in Lahore, Pakistan (since December 2026), where he makes AI-assisted ad creatives — UGC-style ads, AI avatars, AI animation and AI song ads.\nHe’s also a documentary-video creator; his 13 films are in the Work section.",
+      text: "Haseeb Zahoor is an AI Video Editor at MotionDock in Lahore, Pakistan (since November 2026), where he makes AI-assisted ad creatives — UGC-style ads, AI avatars, AI animation and AI song ads.\nBefore MotionDock, he was a Video Editor at Videos Geeks (November 2025 – October 2026).\nHe’s also a documentary-video creator; his 13 films are in the Work section.",
       actions: [{ label: "Watch the films", href: "#work", close: true }, { label: "Contact", topic: "contact" }]
     },
     thanks: {
@@ -1033,7 +1063,7 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
       actions: [{ label: "واٹس ایپ پر پوچھیں", href: WA_ORDER, external: true, solid: true }] },
     tools: { text: "حسیب پریمیئر پرو اور آفٹر ایفیکٹس میں ایڈٹ کرتے ہیں، اور گوگل فلو، ہگزفیلڈ، کلنگ اور سیڈانس سے اے آئی مناظر بناتے ہیں۔",
       actions: [{ label: "خدمات دیکھیں", topic: "services" }] },
-    about: { text: "حسیب ظہور لاہور، پاکستان میں موشن ڈاک کے اے آئی ویڈیو ایڈیٹر ہیں (دسمبر 2026 سے)، جہاں وہ اے آئی کی مدد سے اشتہاری ویڈیوز بناتے ہیں — یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات۔\nوہ دستاویزی ویڈیو تخلیق کار بھی ہیں؛ ان کی 13 فلمیں کام والے حصے میں ہیں۔",
+    about: { text: "حسیب ظہور لاہور، پاکستان میں موشن ڈاک کے اے آئی ویڈیو ایڈیٹر ہیں (نومبر 2026 سے)، جہاں وہ اے آئی کی مدد سے اشتہاری ویڈیوز بناتے ہیں — یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات۔\nموشن ڈاک سے پہلے وہ ویڈیوز گیکس میں ویڈیو ایڈیٹر تھے (نومبر 2025 – اکتوبر 2026)۔\nوہ دستاویزی ویڈیو تخلیق کار بھی ہیں؛ ان کی 13 فلمیں کام والے حصے میں ہیں۔",
       actions: [{ label: "فلمیں دیکھیں", href: "#work", close: true }, { label: "رابطہ", topic: "contact" }] },
     thanks: { text: "خوش آمدید! اگر آپ ویڈیو شروع کرنا چاہیں تو واٹس ایپ حسیب تک پہنچنے کا تیز ترین طریقہ ہے: 03224140371۔",
       actions: [{ label: "واٹس ایپ پر پیغام بھیجیں", href: WA, external: true, solid: true }] },
@@ -1122,9 +1152,10 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
     if (/(اوزار|سافٹ ویئر)/.test(t)) return "tools";
     if (/(خدمت|خدمات|اشتہار|اینی میشن|ایڈیٹنگ)/.test(t)) return "services";
     if (/(فلم|پورٹ فولیو|دستاویزی)/.test(t)) return "films";
-    if (/(کون|حسیب|موشن ڈاک|لاہور|کہاں)/.test(t)) return "about";
+    if (/(کون|حسیب|موشن ڈاک|ویڈیوز گیکس|تجربہ|لاہور|کہاں)/.test(t)) return "about";
     if (/شکریہ/.test(t)) return "thanks";
     if (/سلام/.test(t)) return "greeting";
+    if (/(videos geeks|experience|previous job|worked before|career)/.test(t)) return "about";
     if (t.indexOf("avatar") > -1) return "avatar";
     if (t.indexOf("ugc") > -1) return "ugc";
     if (/(delivery|deadline|how long|turnaround|urgent|time)/.test(t) && !/(price|cost)/.test(t)) return "time";
@@ -1201,18 +1232,25 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
       "میں حسیب ظہور ہوں — لاہور میں موشن ڈاک کا اے آئی ویڈیو ایڈیٹر اور دستاویزی ویڈیو تخلیق کار۔ میں اے آئی کی مدد سے اشتہاری ویڈیوز بناتا ہوں، جن میں یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات شامل ہیں، اس کے ساتھ بیانیہ پر مبنی دستاویزی فلمیں بھی۔",
     "Watch the work": "کام دیکھیں", "Get in touch": "رابطہ کریں",
     "Documentary films": "دستاویزی فلمیں", "Core services": "بنیادی خدمات",
-    "At MotionDock since December": "دسمبر سے موشن ڈاک میں",
+    "At MotionDock since November": "نومبر سے موشن ڈاک میں",
+    "Video Editor since November": "نومبر سے ویڈیو ایڈیٹر",
     "Documentary ✦ AI Video Ads ✦ UGC Ads ✦ AI Avatars ✦ AI Animation ✦ Short-Form Editing ✦":
       "دستاویزی ✦ اے آئی ویڈیو اشتہارات ✦ یو جی سی اشتہارات ✦ اے آئی اوتار ✦ اے آئی اینی میشن ✦ شارٹ فارم ایڈیٹنگ ✦",
     "Lahore-based editor.": "لاہور کا ایڈیٹر۔", "Documentary storyteller.": "دستاویزی کہانی کار۔",
     "Alongside that, I’m a documentary-video creator: long-form, narration-led films built scene by scene with AI visuals, a retro 35mm grade, and editing in Premiere Pro and After Effects.":
       "اس کے ساتھ میں دستاویزی ویڈیو تخلیق کار بھی ہوں: طویل، بیانیہ پر مبنی فلمیں جو اے آئی مناظر کے ساتھ سین بہ سین بنائی جاتی ہیں، ریٹرو 35mm گریڈ کے ساتھ، اور پریمیئر پرو اور آفٹر ایفیکٹس میں ایڈٹ کی جاتی ہیں۔",
     "Current role": "موجودہ عہدہ", "Based in": "مقام", "Focus": "توجہ", "At MotionDock": "موشن ڈاک میں",
-    "AI Video Editor — MotionDock (since December 2026)": "اے آئی ویڈیو ایڈیٹر — موشن ڈاک (دسمبر 2026 سے)",
+    "AI Video Editor — MotionDock (since November 2026)": "اے آئی ویڈیو ایڈیٹر — موشن ڈاک (نومبر 2026 سے)",
     "Lahore, Pakistan": "لاہور، پاکستان",
     "AI ad creatives & documentary video": "اے آئی اشتہاری ویڈیوز اور دستاویزی ویڈیو",
     "UGC-style ads · AI avatars · AI animation · AI song ads": "یو جی سی طرز کے اشتہارات · اے آئی اوتار · اے آئی اینی میشن · اے آئی گانے والے اشتہارات",
     "Est. Lahore": "لاہور سے",
+    "Experience": "تجربہ",
+    "Nov 2026 — Present": "نومبر 2026 — تاحال",
+    "Nov 2025 — Oct 2026": "نومبر 2025 — اکتوبر 2026",
+    "MotionDock": "موشن ڈاک", "Videos Geeks": "ویڈیوز گیکس",
+    "AI Video Editor · Lahore": "اے آئی ویڈیو ایڈیٹر · لاہور",
+    "Video Editor": "ویڈیو ایڈیٹر",
     "Selected work": "منتخب کام", "The full": "مکمل", "reel": "ریل",
     "From desert ecology and ancient engineering to Florida wetlands — each film is built around a clear story. Tap any film to play it.":
       "صحرائی ماحولیات اور قدیم انجینئرنگ سے فلوریڈا کی دلدلی زمینوں تک — ہر فلم ایک واضح کہانی کے گرد بنی ہے۔ چلانے کے لیے کسی بھی فلم پر ٹیپ کریں۔",
@@ -1362,7 +1400,7 @@ html[dir="rtl"] .bot-form input{font-family:inherit}
 
   var lead1 = document.querySelector(".about-copy .lead");
   var lead1En = lead1 ? lead1.innerHTML : "";
-  var lead1Ur = "دسمبر <strong>2026</strong> سے میں <strong>لاہور، پاکستان میں موشن ڈاک میں اے آئی ویڈیو ایڈیٹر</strong> کے طور پر کام کر رہا ہوں، جہاں اشتہارات اور پرفارمنس ٹیموں کے لیے اے آئی کی مدد سے اشتہاری ویڈیوز بناتا ہوں — جن میں یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات شامل ہیں۔";
+  var lead1Ur = "نومبر <strong>2026</strong> سے میں <strong>لاہور، پاکستان میں موشن ڈاک میں اے آئی ویڈیو ایڈیٹر</strong> کے طور پر کام کر رہا ہوں، جہاں اشتہارات اور پرفارمنس ٹیموں کے لیے اے آئی کی مدد سے اشتہاری ویڈیوز بناتا ہوں — جن میں یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات شامل ہیں۔ اس سے پہلے میں <strong>نومبر 2025 سے اکتوبر 2026 تک ویڈیوز گیکس میں ویڈیو ایڈیٹر</strong> تھا۔";
 
   var textOriginals = new Map();
   var attrOriginals = new Map();
