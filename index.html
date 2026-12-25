@@ -168,12 +168,36 @@ footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap
 footer a{color:var(--muted);text-decoration:none}
 footer a:hover{color:var(--amber2)}
 
+/* social icon buttons */
+.social-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.social-link{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--muted)}
+.social-icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);color:var(--amber2);transition:background .2s,color .2s,border-color .2s,transform .2s}
+.social-icon svg{width:25px;height:25px}
+.social-name{font-size:.64rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.social-link:hover .social-icon,.social-link:focus-visible .social-icon{background:var(--amber);border-color:var(--amber);color:var(--amber-ink);transform:translateY(-3px)}
+.social-link:hover,.social-link:focus-visible{color:var(--amber2)}
+.social-link::after{content:attr(data-label);position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,4px);white-space:nowrap;background:var(--amber);color:var(--amber-ink);font-size:.72rem;font-weight:800;letter-spacing:.04em;padding:6px 11px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:5}
+.social-link:hover::after,.social-link:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+.social-link:focus-visible{outline:3px solid var(--amber2);outline-offset:4px;border-radius:12px}
+.social-row--footer{gap:12px;margin-top:0;align-items:center}
+.social-row--footer .social-icon{width:42px;height:42px;background:transparent}
+.social-row--footer .social-icon svg{width:19px;height:19px}
+footer .shell{align-items:center}
+.footer-social{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+
 /* chat bot */
 .bot{position:fixed;right:20px;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:80}
-.bot-toggle{display:inline-flex;align-items:center;gap:9px;background:var(--amber);color:var(--amber-ink);border:1px solid var(--amber2);border-radius:999px;padding:14px 20px;font-weight:800;font-size:.88rem;letter-spacing:.04em;cursor:pointer;box-shadow:0 18px 44px rgba(0,0,0,.6)}
-.bot-toggle:hover{background:var(--amber2)}
-.bot-toggle svg{width:19px;height:19px}
-.bot-toggle .bot-dot{width:8px;height:8px;border-radius:50%;background:#2e7d32;flex:none}
+.bot-toggle{position:relative;width:62px;height:62px;display:grid;place-items:center;background:var(--amber);color:var(--amber-ink);border:1px solid var(--amber2);border-radius:50%;padding:0;cursor:pointer;box-shadow:0 18px 44px rgba(0,0,0,.6);transition:background .2s,transform .2s}
+.bot-toggle::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(232,163,61,.45);animation:bot-ping 2.6s ease-out infinite;pointer-events:none}
+@keyframes bot-ping{0%{transform:scale(.92);opacity:.9}70%,100%{transform:scale(1.14);opacity:0}}
+.bot-toggle:hover{background:var(--amber2);transform:translateY(-2px)}
+.bot-toggle svg{width:28px;height:28px}
+.bot-toggle .icon-close{display:none}
+.bot-toggle[aria-expanded="true"] .icon-chat{display:none}
+.bot-toggle[aria-expanded="true"] .icon-close{display:block}
+.bot-toggle .bot-dot{position:absolute;top:3px;right:3px;width:13px;height:13px;border-radius:50%;background:#35c759;border:2.5px solid var(--bg);flex:none}
+.bot-toggle::after{content:attr(data-label);position:absolute;right:calc(100% + 12px);top:50%;transform:translate(4px,-50%);white-space:nowrap;background:var(--surface2);color:var(--ink);border:1px solid var(--line);font-size:.76rem;font-weight:700;padding:7px 12px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+.bot-toggle:hover::after,.bot-toggle:focus-visible::after{opacity:1;transform:translate(0,-50%)}
 .bot-panel{position:absolute;right:0;bottom:calc(100% + 14px);width:min(384px,calc(100vw - 32px));height:min(600px,calc(100dvh - 130px));display:flex;flex-direction:column;background:#14110d;border:1px solid var(--line);box-shadow:0 36px 90px rgba(0,0,0,.75);overflow:hidden;animation:bot-in .22s ease-out}
 .bot-panel[hidden]{display:none}
 @keyframes bot-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -207,7 +231,7 @@ footer a:hover{color:var(--amber2)}
   .bot{right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .bot-panel{height:min(560px,calc(100dvh - 116px))}
 }
-@media (prefers-reduced-motion:reduce){.bot-panel{animation:none}}
+@media (prefers-reduced-motion:reduce){.bot-panel{animation:none}.bot-toggle::before{animation:none;display:none}}
 
 /* dialog */
 dialog{width:min(980px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:0;border:1px solid var(--line);background:#100e0b;color:var(--ink);box-shadow:0 40px 120px rgba(0,0,0,.75)}
@@ -528,10 +552,23 @@ dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">Let’s shape<br />the next <span class="amber">story.</span></h2>
         <p class="contact-note">Documentary videos, AI video ads, UGC ads, short-form editing and AI avatar videos — from Lahore, Pakistan. Reach me on WhatsApp, email, Instagram or LinkedIn.</p>
-        <div class="contact-actions">
-          <a class="btn btn-amber" href="https://wa.me/923224140371" target="_blank" rel="noopener">Message on WhatsApp</a>
-          <a class="btn btn-ghost" href="mailto:Mianji315@gmail.com">Send an email</a>
-          <a class="btn btn-ghost" href="https://www.linkedin.com/in/muhammad-haseeb-05305b141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg>LinkedIn</a>
+        <div class="social-row" aria-label="Haseeb Zahoor on social media">
+          <a class="social-link" href="https://wa.me/923224140371" target="_blank" rel="noopener" aria-label="WhatsApp — 03224140371" title="WhatsApp — 03224140371" data-label="WhatsApp · 03224140371">
+            <span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></span>
+            <span class="social-name">WhatsApp</span>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/muhammad-haseeb-05305b141" target="_blank" rel="noopener" aria-label="LinkedIn — Haseeb Zahoor" title="LinkedIn — Haseeb Zahoor" data-label="LinkedIn · Haseeb Zahoor">
+            <span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></span>
+            <span class="social-name">LinkedIn</span>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/haseebzahoorofficial/" target="_blank" rel="noopener" aria-label="Instagram — @haseebzahoorofficial" title="Instagram — @haseebzahoorofficial" data-label="Instagram · @haseebzahoorofficial">
+            <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg></span>
+            <span class="social-name">Instagram</span>
+          </a>
+          <a class="social-link" href="mailto:Mianji315@gmail.com" aria-label="Email — Mianji315@gmail.com" title="Email — Mianji315@gmail.com" data-label="Email · Mianji315@gmail.com">
+            <span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+            <span class="social-name">Email</span>
+          </a>
         </div>
       </div>
       <div class="contact-fields" aria-label="Haseeb Zahoor contact details">
@@ -550,7 +587,15 @@ dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
 <footer>
   <div class="shell">
     <span>Haseeb Zahoor · AI Video Editor at MotionDock · Lahore, Pakistan</span>
-    <span><a href="https://www.linkedin.com/in/muhammad-haseeb-05305b141" target="_blank" rel="noopener">LinkedIn — Haseeb Zahoor</a> · <a href="https://www.instagram.com/haseebzahoorofficial/" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:Mianji315@gmail.com">Email</a> · Selected work 2026</span>
+    <span class="footer-social">
+      <span class="social-row social-row--footer" aria-label="Haseeb Zahoor on social media">
+        <a class="social-link" href="https://wa.me/923224140371" target="_blank" rel="noopener" aria-label="WhatsApp — 03224140371" title="WhatsApp — 03224140371" data-label="WhatsApp"><span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></span></a>
+        <a class="social-link" href="https://www.linkedin.com/in/muhammad-haseeb-05305b141" target="_blank" rel="noopener" aria-label="LinkedIn — Haseeb Zahoor" title="LinkedIn — Haseeb Zahoor" data-label="LinkedIn"><span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></span></a>
+        <a class="social-link" href="https://www.instagram.com/haseebzahoorofficial/" target="_blank" rel="noopener" aria-label="Instagram — @haseebzahoorofficial" title="Instagram — @haseebzahoorofficial" data-label="Instagram"><span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg></span></a>
+        <a class="social-link" href="mailto:Mianji315@gmail.com" aria-label="Email — Mianji315@gmail.com" title="Email — Mianji315@gmail.com" data-label="Email"><span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span></a>
+      </span>
+      <span>Selected work 2026</span>
+    </span>
   </div>
 </footer>
 
@@ -658,9 +703,9 @@ dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
       <button class="bot-send" type="submit">Send</button>
     </form>
   </section>
-  <button class="bot-toggle" id="botToggle" type="button" aria-expanded="false" aria-controls="botPanel" aria-label="Open chat">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg>
-    <span id="botToggleLabel">Chat</span>
+  <button class="bot-toggle" id="botToggle" type="button" aria-expanded="false" aria-controls="botPanel" aria-label="Open chat with Haseeb's assistant" title="Chat with Haseeb's assistant" data-label="Chat with Haseeb’s assistant">
+    <svg class="icon-chat" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.6-.1 1.2-.6 2.8-1.5 3.9 0 0 3-.3 5-1.6.9.2 1.8.3 2.8.3 5.5 0 10-3.9 10-8.7S17.5 3 12 3zM7.5 10.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm4.5 0a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm4.5 0a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/></svg>
+    <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     <span class="bot-dot" aria-hidden="true"></span>
   </button>
 </div>
@@ -736,7 +781,6 @@ dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
   var bot = document.getElementById("bot");
   var panel = document.getElementById("botPanel");
   var toggle = document.getElementById("botToggle");
-  var toggleLabel = document.getElementById("botToggleLabel");
   var messages = document.getElementById("botMessages");
   var form = document.getElementById("botForm");
   var input = document.getElementById("botInput");
@@ -816,8 +860,9 @@ dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(6px)}
   function setOpen(open) {
     panel.hidden = !open;
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    toggle.setAttribute("aria-label", open ? "Close chat" : "Open chat");
-    toggleLabel.textContent = open ? "Close" : "Chat";
+    toggle.setAttribute("aria-label", open ? "Close chat" : "Open chat with Haseeb's assistant");
+    toggle.setAttribute("title", open ? "Close chat" : "Chat with Haseeb's assistant");
+    toggle.setAttribute("data-label", open ? "Close chat" : "Chat with Haseeb’s assistant");
     if (open) {
       if (!greeted) { greeted = true; addBot("greeting"); }
       input.focus();
