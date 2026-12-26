@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="theme-color" content="#ffffff" />
-<script>try{var hzLang=localStorage.getItem("hz-lang");if(hzLang==="ur"){document.documentElement.lang="ur";document.documentElement.dir="rtl";}var hzTheme=localStorage.getItem("hz-theme");if(hzTheme==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}</script>
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#1e1e1e" />
+<script>try{var hzLang=localStorage.getItem("hz-lang");if(hzLang==="ur"){document.documentElement.lang="ur";document.documentElement.dir="rtl";}localStorage.removeItem("hz-theme");}catch(e){}</script>
 <meta name="description" content="Haseeb Zahoor — AI Video Editor at MotionDock, Lahore, Pakistan. Documentary films, AI video ads, UGC ads, AI avatar videos and short-form editing." />
 <link rel="icon" href="data:," />
 <title>Haseeb Zahoor — AI Video Editor &amp; Documentary Creator, Lahore</title>
@@ -1209,11 +1209,11 @@ html[dir="rtl"] .fest-strand-head::after{transform-origin:100% 50%}
 }
 
 /* ============================================================
-   FIGMA STYLE — white canvas, bold black type, playful
-   geometric shapes in Figma brand colours used sparingly,
-   colourful-bordered cards, creative-tool (canvas dot grid)
-   feel. Light is the default; the toggle switches to a dark
-   Figma variant (data-theme="dark"). Every previous layer
+   FIGMA STYLE — dark canvas (#1e1e1e), bold white type,
+   playful geometric shapes in Figma brand colours used
+   sparingly, colourful-bordered cards, creative-tool
+   (canvas dot grid) feel. Dark is the only theme; there
+   is no light mode and no toggle. Every previous layer
    stays: GSAP + ScrollTrigger, Lenis, Vanta fog (now in the
    black contact block), Magic UI beam/shine/ticker,
    Aceternity spotlight/grid/blur-in, Origin UI polish,
@@ -1221,19 +1221,19 @@ html[dir="rtl"] .fest-strand-head::after{transform-origin:100% 50%}
    Three.js reel + poster tilt, rotating showreel mix.
    ============================================================ */
 :root{
-  color-scheme:light;
-  --bg:#ffffff; --bg2:#f5f5f5; --surface:#ffffff; --surface2:#f5f5f5;
-  --ink:#000000; --muted:#3d3d3d; --faint:#5f5f5f;
-  --line:rgba(0,0,0,.16); --line2:rgba(0,0,0,.09);
-  --amber:#000000; --amber2:#1e1e1e; --amber-ink:#ffffff;
-  --strip:#000000; --hole:#ffffff;
+  color-scheme:dark;
+  --bg:#1e1e1e; --bg2:#242424; --surface:#2c2c2c; --surface2:#333333;
+  --ink:#ffffff; --muted:#c9c9c9; --faint:#a3a3a3;
+  --line:rgba(255,255,255,.20); --line2:rgba(255,255,255,.11);
+  --amber:#ffffff; --amber2:#ffffff; --amber-ink:#000000;
+  --strip:#111111; --hole:#1e1e1e;
   --display:"Inter",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
   --sans:"Inter",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
   --f-red:#f24e1e; --f-coral:#ff7262; --f-purple:#a259ff;
   --f-blue:#1abcfe; --f-green:#0acf83; --f-figblue:#0d99ff;
-  --card:#ffffff; --chip:#ffffff; --header-bg:rgba(255,255,255,.88);
-  --dot:rgba(0,0,0,.10); --btn-bg:#000000; --btn-ink:#ffffff;
-  --shadow:0 2px 6px rgba(0,0,0,.06),0 18px 40px -18px rgba(0,0,0,.18);
+  --card:#2c2c2c; --chip:#2c2c2c; --header-bg:rgba(30,30,30,.88);
+  --dot:rgba(255,255,255,.12); --btn-bg:#ffffff; --btn-ink:#000000;
+  --shadow:0 2px 6px rgba(0,0,0,.35),0 18px 40px -18px rgba(0,0,0,.6);
 }
 html[data-theme="dark"]{
   color-scheme:dark;
@@ -1287,12 +1287,6 @@ nav.main a:hover,nav.main a.active{color:var(--ink);border-bottom-color:var(--f-
 .mobile-nav a:hover,.mobile-nav a.active{color:var(--ink);border-bottom-color:var(--f-purple)}
 .cta-wa{background:var(--btn-bg);color:var(--btn-ink);border-radius:999px;font-weight:700}
 .cta-wa:hover{background:var(--f-figblue);color:#fff}
-.theme-toggle{border:1.5px solid var(--line);border-radius:50%;background:var(--card);color:var(--ink)}
-.theme-toggle:hover{border-color:var(--ink);color:var(--ink)}
-.theme-toggle .icon-sun{display:none}
-.theme-toggle .icon-moon{display:block}
-html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
-html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
 .lang-toggle{border:1.5px solid var(--line);border-radius:999px;background:var(--surface2)}
 .lang-toggle button{border-radius:999px;color:var(--muted);font-weight:700}
 .lang-toggle button[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-ink)}
@@ -1704,10 +1698,6 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
-      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a.7.7 0 0 0-.9-.9 10.2 10.2 0 1 0 12.4 12.4.7.7 0 0 0-.9-.9z"/></svg>
-      </button>
       <div class="lang-toggle" role="group" aria-label="Language / زبان">
         <button type="button" id="langEn" aria-pressed="true">EN</button>
         <button type="button" id="langUr" class="lang-ur" aria-pressed="false" lang="ur">اردو</button>
@@ -3077,8 +3067,6 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
     "UGC Ad 03": "یو جی سی اشتہار 03", "UGC Ad 04": "یو جی سی اشتہار 04",
     "Close video": "ویڈیو بند کریں",
     "Close post": "پوسٹ بند کریں",
-    "Switch to light mode": "لائٹ موڈ پر جائیں",
-    "Switch to dark mode": "ڈارک موڈ پر جائیں",
     "Close chat": "چیٹ بند کریں",
     "Chat with Haseeb's assistant": "حسیب کے اسسٹنٹ سے چیٹ کریں",
     "Quick questions": "فوری سوالات",
@@ -3384,27 +3372,6 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
 </script>
 <script>
 (function () {
-  var btn = document.getElementById("themeToggle");
-  var meta = document.querySelector('meta[name="theme-color"]');
-  function isLight() { return document.documentElement.getAttribute("data-theme") !== "dark"; }
-  function sync() {
-    var ur = document.documentElement.lang === "ur";
-    var label = isLight()
-      ? (ur ? "ڈارک موڈ پر جائیں" : "Switch to dark mode")
-      : (ur ? "لائٹ موڈ پر جائیں" : "Switch to light mode");
-    if (btn) { btn.setAttribute("aria-label", label); btn.setAttribute("title", label); btn.setAttribute("aria-pressed", isLight() ? "true" : "false"); }
-    if (meta) meta.setAttribute("content", isLight() ? "#ffffff" : "#1e1e1e");
-  }
-  if (btn) btn.addEventListener("click", function () {
-    var next = isLight() ? "dark" : "light";
-    if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
-    else document.documentElement.removeAttribute("data-theme");
-    try { localStorage.setItem("hz-theme", next); } catch (e) {}
-    sync();
-  });
-  document.addEventListener("hz-langchange", sync);
-  sync();
-
   /* scroll reveal */
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if (!("IntersectionObserver" in window)) return;
@@ -3929,11 +3896,6 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
     } else {
       nearContact = true;
       syncVanta();
-    }
-    if ("MutationObserver" in window) {
-      new MutationObserver(syncVanta).observe(document.documentElement, {
-        attributes: true, attributeFilter: ["data-theme"]
-      });
     }
     window.addEventListener("hashchange", function () { setTimeout(syncVanta, 60); });
   }
