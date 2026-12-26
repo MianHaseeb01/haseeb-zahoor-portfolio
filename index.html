@@ -1675,6 +1675,30 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
   .contact-vanta{display:none}
 }
 
+/* Motion layer 2 — kinetic headings, running marquee, floating
+   shapes, magnetic buttons. JS-driven parts live in the motion
+   script; everything here is inert under reduced motion. */
+.kw{display:inline-block;overflow:hidden;vertical-align:bottom;
+  padding-bottom:.14em;margin-bottom:-.14em}
+.kwi{display:inline-block;will-change:transform}
+html[dir="rtl"] .kw{overflow:visible;padding-bottom:0;margin-bottom:0}
+.btn.magnetic,.cta-wa.magnetic{will-change:transform;
+  transition:background .2s,color .2s,border-color .2s,box-shadow .2s}
+@media (prefers-reduced-motion:no-preference){
+  /* marquee runs again: two identical halves, -50% loop */
+  .marquee-track{animation:scroll 28s linear infinite;width:max-content;
+    flex-wrap:nowrap;justify-content:flex-start;padding:16px 0}
+  .marquee-track span{white-space:nowrap;padding:0 28px}
+  .marquee-track span+span{display:block}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  /* the remaining Figma shapes join the float */
+  .fs-half{animation:fs-bob-half 9s ease-in-out infinite alternate}
+  .fs-ring{animation:fs-bob 8s ease-in-out infinite alternate-reverse}
+  .fs-plus{animation:fs-bob 10s ease-in-out infinite alternate}
+}
+@keyframes fs-bob{from{transform:translateY(-6px) rotate(-3deg)}to{transform:translateY(8px) rotate(4deg)}}
+@keyframes fs-bob-half{from{transform:translateY(-6px) rotate(-22deg)}to{transform:translateY(8px) rotate(-12deg)}}
+
 </style>
 </head>
 <body>
@@ -3588,6 +3612,9 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
         } else scrollTop();
       }
     }
+    if (viewChanged && !initial && window.__hzViewTransition) {
+      window.__hzViewTransition(r.view);
+    }
     currentView = r.view;
   }
 
@@ -3821,10 +3848,16 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
         scrollTrigger: { trigger: ".about-media", start: "top bottom", end: "bottom top", scrub: true }
       });
 
-      /* quiet reveals: a short rise and fade, once, staggered by column */
-      var reveal = function (selector, staggerByColumn) {
+      /* quiet reveals: a short rise and fade, once, staggered by
+         column; cards land with a spring instead */
+      var reveal = function (selector, staggerByColumn, springy) {
         gsap.utils.toArray(selector).forEach(function (el, i) {
-          gsap.from(el, {
+          gsap.from(el, springy ? {
+            y: 38, scale: 0.96, autoAlpha: 0, duration: 0.95, ease: "back.out(1.5)",
+            delay: staggerByColumn ? (i % 3) * 0.08 : 0,
+            clearProps: "transform,opacity,visibility",
+            scrollTrigger: { trigger: el, start: "top 88%", once: true }
+          } : {
             y: 26, autoAlpha: 0, duration: 0.85, ease: "power3.out",
             delay: staggerByColumn ? (i % 3) * 0.07 : 0,
             clearProps: "transform,opacity,visibility",
@@ -3833,9 +3866,8 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
         });
       };
       reveal("section.block .eyebrow", false);
-      reveal("section.block h2", false);
       reveal(".fest-strand-head, .channel-head", false);
-      reveal(".project, .ugc-card, .service, .post-card, .yt-card", true);
+      reveal(".project, .ugc-card, .service, .post-card, .yt-card", true, true);
       reveal(".fact, .exp-list li, .method-list li, .contact-field", false);
       reveal(".about-media, .ba, .ba-caption, .tools, .social-row", false);
 
@@ -3846,6 +3878,145 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
       window.addEventListener("hashchange", function () { refresh(); setTimeout(refresh, 380); });
       document.addEventListener("hz-langchange", function () { setTimeout(refresh, 60); });
       window.addEventListener("load", refresh);
+
+      /* ---------- Kinetic headings: section titles reveal word
+         by word, each word rising out of its own mask. Splitting
+         keeps the original text nodes aside and puts them back
+         before a language switch, so the EN/Urdu translator
+         (which matches whole phrases) still sees intact text. */
+      var kinetic = [];
+      var splitHeading = function (h) {
+        var parts = [];
+        var walk = function (el) {
+          Array.prototype.slice.call(el.childNodes).forEach(function (node) {
+            if (node.nodeType === 3 && node.nodeValue.trim()) {
+              var frag = document.createDocumentFragment();
+              var made = [];
+              node.nodeValue.split(/(\s+)/).forEach(function (tok) {
+                if (!tok) return;
+                if (/^\s+$/.test(tok)) {
+                  var space = document.createTextNode(" ");
+                  frag.appendChild(space); made.push(space);
+                } else {
+                  var mask = document.createElement("span");
+                  mask.className = "kw";
+                  mask.setAttribute("aria-hidden", "true");
+                  var word = document.createElement("span");
+                  word.className = "kwi";
+                  word.textContent = tok;
+                  mask.appendChild(word);
+                  frag.appendChild(mask); made.push(mask);
+                }
+              });
+              el.replaceChild(frag, node);
+              parts.push({ node: node, parent: el, made: made });
+            } else if (node.nodeType === 1 && node.tagName !== "BR") {
+              walk(node);
+            }
+          });
+        };
+        walk(h);
+        h.setAttribute("aria-label", h.textContent.replace(/\s+/g, " ").trim());
+        return parts;
+      };
+      var unsplitHeading = function (state) {
+        if (state.tween) {
+          if (state.tween.scrollTrigger) state.tween.scrollTrigger.kill();
+          state.tween.kill();
+          state.tween = null;
+        }
+        if (!state.parts) return;
+        state.parts.forEach(function (part) {
+          if (part.made.length && part.made[0].parentNode === part.parent) {
+            part.parent.insertBefore(part.node, part.made[0]);
+          }
+          part.made.forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
+        });
+        state.parts = null;
+        state.h.removeAttribute("aria-label");
+      };
+      var armHeading = function (state) {
+        var words = state.h.querySelectorAll(".kwi");
+        if (!words.length) { state.revealed = true; return; }
+        state.tween = gsap.from(words, {
+          yPercent: 115, rotate: 4, autoAlpha: 0,
+          duration: 0.85, ease: "back.out(1.6)", stagger: 0.055,
+          clearProps: "transform,opacity,visibility",
+          scrollTrigger: {
+            trigger: state.h, start: "top 88%", once: true,
+            onEnter: function () { state.revealed = true; }
+          }
+        });
+      };
+      gsap.utils.toArray("section.block h2").forEach(function (h) {
+        var state = { h: h, parts: null, tween: null, revealed: false };
+        state.parts = splitHeading(h);
+        kinetic.push(state);
+        armHeading(state);
+      });
+      /* restore intact phrases before the translator runs, then
+         re-split in the new language (already-seen headings stay
+         at rest; unseen ones re-arm) */
+      document.addEventListener("click", function (event) {
+        if (event.target.closest && event.target.closest("#langEn, #langUr")) {
+          kinetic.forEach(unsplitHeading);
+        }
+      }, true);
+      document.addEventListener("hz-langchange", function () {
+        kinetic.forEach(function (state) {
+          if (!state.parts) state.parts = splitHeading(state.h);
+          if (!state.revealed) armHeading(state);
+        });
+        refresh();
+      });
+    }
+
+    /* ---------- Page-view transition: Home / Blog / Cash Cow
+       fade and slide in when the hash route changes ---------- */
+    window.__hzViewTransition = function (view) {
+      var selectors = view === "home" ? [".hero", ".marquee-wrap"]
+        : [view === "blog" ? "#blog" : "#cash-cow"];
+      var els = [];
+      selectors.forEach(function (sel) {
+        var el = document.querySelector(sel);
+        if (el && !el.hidden) els.push(el);
+      });
+      if (!els.length) return;
+      gsap.fromTo(els, { opacity: 0, y: 28 }, {
+        opacity: 1, y: 0, duration: 0.6, ease: "power3.out", stagger: 0.08,
+        clearProps: "transform,opacity", overwrite: "auto"
+      });
+    };
+
+    /* ---------- Magnetic primary buttons + shape parallax
+       (fine pointers only; touch keeps the still page) ---------- */
+    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      var magEl = null;
+      var releaseMagnet = function () {
+        if (!magEl) return;
+        gsap.to(magEl, { x: 0, y: 0, duration: 0.7, ease: "elastic.out(1, 0.45)", overwrite: "auto" });
+        magEl = null;
+      };
+      var shapeX = gsap.quickTo(".figma-shapes", "x", { duration: 0.9, ease: "power3.out" });
+      var shapeY = gsap.quickTo(".figma-shapes", "y", { duration: 0.9, ease: "power3.out" });
+      document.addEventListener("pointermove", function (event) {
+        shapeX((event.clientX / window.innerWidth - 0.5) * 26);
+        shapeY((event.clientY / window.innerHeight - 0.5) * 18);
+        var el = event.target.closest ? event.target.closest(".btn-amber, .cta-wa") : null;
+        if (magEl && magEl !== el) releaseMagnet();
+        if (!el) return;
+        magEl = el;
+        el.classList.add("magnetic");
+        var rect = el.getBoundingClientRect();
+        var cx = rect.left + rect.width / 2 - (gsap.getProperty(el, "x") || 0);
+        var cy = rect.top + rect.height / 2 - (gsap.getProperty(el, "y") || 0);
+        gsap.to(el, {
+          x: (event.clientX - cx) * 0.32, y: (event.clientY - cy) * 0.32,
+          duration: 0.4, ease: "power3.out", overwrite: "auto"
+        });
+      }, { passive: true });
+      document.addEventListener("pointerleave", releaseMagnet, true);
+      window.addEventListener("blur", releaseMagnet);
     }
   }
 
