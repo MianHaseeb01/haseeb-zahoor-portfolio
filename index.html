@@ -962,6 +962,27 @@ html[dir="rtl"] .stat strong{font-family:inherit}
   .stat strong{font-size:1.9rem}
   .stat span{font-size:.72rem}
 }
+
+/* ============================================================
+   MOTION LAYER — Lenis smooth scroll, GSAP reveals, and one
+   quiet Vanta fog behind the contact section. Everything here
+   is progressive: with no JS, a blocked CDN, or reduced
+   motion, the page is exactly the still programme above.
+   ============================================================ */
+/* Lenis recommended styles */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* Vanta fog — charcoal and amber haze, kept faint and faded
+   out at the edges so it reads as atmosphere, not an effect.
+   Dark theme only; the light programme stays on warm paper. */
+.contact{isolation:isolate}
+.contact-vanta{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.34;-webkit-mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent);mask-image:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
+.contact-vanta canvas{display:block}
+html[data-theme="light"] .contact-vanta{display:none}
+@media (prefers-reduced-motion:reduce){.contact-vanta{display:none}}
 </style>
 </head>
 <body>
@@ -1605,6 +1626,7 @@ html[dir="rtl"] .stat strong{font-family:inherit}
 
   <!-- CONTACT -->
   <section class="block contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-vanta" id="contactVanta" aria-hidden="true"></div>
     <div class="shell contact-grid">
       <div>
         <p class="eyebrow">Contact</p>
@@ -2742,6 +2764,8 @@ html[dir="rtl"] .stat strong{font-family:inherit}
   }
 
   function scrollTop() {
+    /* Lenis owns the scroll position when it is running */
+    if (window.__hzLenis) { window.__hzLenis.scrollTo(0, { immediate: true, force: true }); return; }
     try { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }
     catch (e) { window.scrollTo(0, 0); }
   }
@@ -2776,7 +2800,10 @@ html[dir="rtl"] .stat strong{font-family:inherit}
          jump straight to the target when arriving from another page */
       if (viewChanged && !initial) {
         var target = r.anchor && r.anchor !== "top" ? document.getElementById(r.anchor) : null;
-        if (target) {
+        if (target && window.__hzLenis) {
+          var header = document.querySelector("header");
+          window.__hzLenis.scrollTo(target, { immediate: true, force: true, offset: header ? -(header.offsetHeight + 4) : 0 });
+        } else if (target) {
           try { target.scrollIntoView({ behavior: "instant", block: "start" }); }
           catch (e) { target.scrollIntoView(); }
         } else scrollTop();
@@ -2889,6 +2916,186 @@ html[dir="rtl"] .stat strong{font-family:inherit}
   applyStrandLang();
   document.addEventListener("hz-langchange", applyStrandLang);
 
+}());
+</script>
+
+<!-- Motion libraries: GSAP + ScrollTrigger, Lenis, three.js + Vanta.
+     All optional — every use below is guarded, so a blocked CDN
+     leaves the still page fully working. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.fog.min.js"></script>
+<script>
+(function () {
+  /* Reduced motion: no Lenis, no GSAP, no Vanta — the still page. */
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var hasGsap = typeof window.gsap !== "undefined";
+  var hasST = hasGsap && typeof window.ScrollTrigger !== "undefined";
+  if (hasST) gsap.registerPlugin(ScrollTrigger);
+
+  /* ---------- Lenis smooth scrolling, driven by GSAP's ticker ---------- */
+  var lenis = null;
+  if (typeof window.Lenis !== "undefined") {
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true });
+    window.__hzLenis = lenis;
+    if (hasST) lenis.on("scroll", ScrollTrigger.update);
+    if (hasGsap) {
+      gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      var rafLoop = function (time) { lenis.raf(time); requestAnimationFrame(rafLoop); };
+      requestAnimationFrame(rafLoop);
+    }
+
+    /* in-page anchors glide through Lenis; #blog / #cash-cow and
+       anchors clicked from those pages keep the hash router's path */
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest ? event.target.closest('a[href^="#"]') : null;
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      var hash = link.getAttribute("href");
+      if (!hash || hash.length < 2 || hash === "#blog" || hash === "#cash-cow" || hash.indexOf("#blog/") === 0) return;
+      var id = hash.slice(1);
+      var target = id === "top" ? null : document.getElementById(id);
+      if (id !== "top" && (!target || target.hidden)) return;
+      event.preventDefault();
+      try { history.pushState(null, "", hash); } catch (e) {}
+      if (id === "top") { lenis.scrollTo(0, { duration: 1.2 }); return; }
+      var header = document.querySelector("header");
+      lenis.scrollTo(target, { duration: 1.2, offset: header ? -(header.offsetHeight + 4) : 0 });
+    });
+
+    /* nested scrollers keep their own scroll; dialogs pause the page */
+    document.querySelectorAll(".bot-messages, .blog-dialog-copy").forEach(function (el) {
+      el.setAttribute("data-lenis-prevent", "");
+    });
+    if ("MutationObserver" in window) {
+      var dialogObserver = new MutationObserver(function () {
+        var anyOpen = document.querySelector("dialog[open]");
+        if (anyOpen) lenis.stop(); else lenis.start();
+      });
+      document.querySelectorAll("dialog").forEach(function (d) {
+        dialogObserver.observe(d, { attributes: true, attributeFilter: ["open"] });
+      });
+    }
+  }
+
+  /* ---------- GSAP: hero entrance, parallax, scroll reveals ---------- */
+  if (hasGsap) {
+    var hero = document.querySelector(".hero");
+    if (hero && !hero.hidden) {
+      gsap.timeline({ defaults: { ease: "power3.out" } })
+        .from(".hero-kicker", { y: 22, autoAlpha: 0, duration: 0.7 })
+        .from("#hero-title", { y: 46, autoAlpha: 0, duration: 1 }, "-=0.45")
+        .from(".hero-role", { y: 24, autoAlpha: 0, duration: 0.7 }, "-=0.6")
+        .from(".hero-sub", { y: 20, autoAlpha: 0, duration: 0.7 }, "-=0.5")
+        .from(".hero-actions", { y: 18, autoAlpha: 0, duration: 0.65 }, "-=0.5")
+        .from(".hero-stats .stat", { y: 16, autoAlpha: 0, duration: 0.6, stagger: 0.09 }, "-=0.45")
+        .from(".showreel-label", { autoAlpha: 0, duration: 0.6 }, "-=0.4");
+    }
+
+    if (hasST) {
+      /* the showreel drifts a little slower than the page */
+      gsap.fromTo(".hero-bg", { yPercent: -5, scale: 1.12 }, {
+        yPercent: 5, scale: 1.12, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true }
+      });
+      gsap.to(".hero-inner", {
+        y: -34, autoAlpha: 0.25, ease: "none",
+        scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true }
+      });
+      /* the inset still in About lags slightly behind its frame */
+      gsap.fromTo(".about-media .inset", { y: 26 }, {
+        y: -14, ease: "none",
+        scrollTrigger: { trigger: ".about-media", start: "top bottom", end: "bottom top", scrub: true }
+      });
+
+      /* quiet reveals: a short rise and fade, once, staggered by column */
+      var reveal = function (selector, staggerByColumn) {
+        gsap.utils.toArray(selector).forEach(function (el, i) {
+          gsap.from(el, {
+            y: 26, autoAlpha: 0, duration: 0.85, ease: "power3.out",
+            delay: staggerByColumn ? (i % 3) * 0.07 : 0,
+            clearProps: "transform,opacity,visibility",
+            scrollTrigger: { trigger: el, start: "top 88%", once: true }
+          });
+        });
+      };
+      reveal("section.block .eyebrow", false);
+      reveal("section.block h2", false);
+      reveal(".fest-strand-head, .channel-head", false);
+      reveal(".project, .ugc-card, .service, .post-card, .yt-card", true);
+      reveal(".fact, .exp-list li, .method-list li, .contact-field", false);
+      reveal(".about-media, .ba, .ba-caption, .tools, .social-row", false);
+
+      /* layout shifts (hash pages, language, late images) re-measure */
+      var refresh = function () {
+        requestAnimationFrame(function () { ScrollTrigger.refresh(); });
+      };
+      window.addEventListener("hashchange", function () { refresh(); setTimeout(refresh, 380); });
+      document.addEventListener("hz-langchange", function () { setTimeout(refresh, 60); });
+      window.addEventListener("load", refresh);
+    }
+  }
+
+  /* ---------- Vanta: one faint amber fog behind Contact ----------
+     Dark theme only, only while the section is near the viewport,
+     and never on a data-saver connection. */
+  var vantaEl = document.getElementById("contactVanta");
+  var contact = document.getElementById("contact");
+  if (vantaEl && contact && typeof window.VANTA !== "undefined" && window.VANTA.FOG &&
+      typeof window.THREE !== "undefined" &&
+      !(navigator.connection && navigator.connection.saveData)) {
+    var effect = null;
+    var nearContact = false;
+
+    var syncVanta = function () {
+      var dark = document.documentElement.getAttribute("data-theme") !== "light";
+      var wanted = dark && nearContact && !contact.hidden;
+      if (wanted && !effect) {
+        try {
+          effect = VANTA.FOG({
+            el: vantaEl,
+            mouseControls: false,
+            touchControls: false,
+            gyroControls: false,
+            minHeight: 200,
+            minWidth: 200,
+            scale: window.innerWidth < 700 ? 0.7 : 1,
+            scaleMobile: 0.7,
+            highlightColor: 0xe8a33d,
+            midtoneColor: 0x3a2a16,
+            lowlightColor: 0x141210,
+            baseColor: 0x141210,
+            blurFactor: 0.65,
+            speed: 0.55,
+            zoom: 0.9
+          });
+        } catch (e) { effect = null; }
+      } else if (!wanted && effect) {
+        effect.destroy();
+        effect = null;
+      }
+    };
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) { nearContact = entry.isIntersecting; });
+        syncVanta();
+      }, { rootMargin: "240px 0px" }).observe(contact);
+    } else {
+      nearContact = true;
+      syncVanta();
+    }
+    if ("MutationObserver" in window) {
+      new MutationObserver(syncVanta).observe(document.documentElement, {
+        attributes: true, attributeFilter: ["data-theme"]
+      });
+    }
+    window.addEventListener("hashchange", function () { setTimeout(syncVanta, 60); });
+  }
 }());
 </script>
 <script>
