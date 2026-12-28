@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <meta name="theme-color" content="#0c0b09" />
-<script>try{var hzLang=localStorage.getItem("hz-lang");if(hzLang==="ur"){document.documentElement.lang="ur";document.documentElement.dir="rtl";}localStorage.removeItem("hz-theme");}catch(e){}</script>
+<script>try{var hzLang=localStorage.getItem("hz-lang");if(hzLang==="es"||hzLang==="fr"||hzLang==="de"){document.documentElement.lang=hzLang;}else if(hzLang&&hzLang!=="en"){localStorage.removeItem("hz-lang");}localStorage.removeItem("hz-theme");}catch(e){}</script>
 <meta name="description" content="Haseeb Zahoor — AI Video Editor at MotionDock, Lahore, Pakistan. 13 documentary films and 40 videos in total — AI video ads, UGC ads, AI avatar videos and short-form editing." />
 <link rel="icon" href="data:," />
 <title>Haseeb Zahoor — AI Video Editor &amp; Documentary Creator, Lahore</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
 :root{
   color-scheme:dark;
@@ -124,12 +124,6 @@ h2 .amber{color:var(--amber)}
 .exp-role strong{display:block;font-size:1.14rem;font-weight:800;line-height:1.35}
 .exp-role span{display:block;color:var(--muted);font-size:.93rem;margin-top:2px}
 @media (max-width:620px){.exp-list li{grid-template-columns:1fr;gap:3px;padding-left:30px}.exp-date{padding-top:0}}
-html[dir="rtl"] .experience h3{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;letter-spacing:0;text-transform:none;line-height:1.9}
-html[dir="rtl"] .exp-list::before{left:auto;right:7px}
-html[dir="rtl"] .exp-list li{padding:18px 34px 18px 0}
-html[dir="rtl"] .exp-list li::before{left:auto;right:1px}
-html[dir="rtl"] .exp-date{letter-spacing:0;text-transform:none;font-size:.9rem}
-@media (max-width:620px){html[dir="rtl"] .exp-list li{padding-left:0;padding-right:30px}}
 .about-media{position:relative}
 .about-media .main-img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(.85) contrast(1.06) brightness(.9)}
 .about-media .inset{position:absolute;left:-34px;bottom:44px;width:52%;aspect-ratio:16/10;object-fit:cover;border:6px solid var(--bg);box-shadow:0 30px 60px rgba(0,0,0,.55)}
@@ -177,11 +171,8 @@ html[dir="rtl"] .exp-date{letter-spacing:0;text-transform:none;font-size:.9rem}
 .phone.playing .ugc-play{opacity:0;visibility:hidden;pointer-events:none}
 .phone.playing .duration{opacity:0}
 html[data-theme="light"] .phone{background:#221a0f;border-color:rgba(150,98,18,.5);box-shadow:0 26px 52px rgba(60,40,8,.30)}
-html[dir="rtl"] .ugc-card h3{direction:rtl;text-align:right;line-height:1.9}
-html[dir="rtl"] .ugc-play-label{letter-spacing:0;text-transform:none;font-size:.88rem;line-height:1.9;padding-top:3px;padding-bottom:7px}
 @media (max-width:1180px){nav.main{gap:18px}nav.main a{font-size:.72rem}}
 @media (max-width:820px){.ugc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 18px}}
-@media (max-width:420px){.ugc-grid{gap:28px 14px}.phone{border-radius:24px;padding:7px}.phone-screen{border-radius:18px}.ugc-play-icon{width:52px;height:52px}.ugc-play-label{font-size:.62rem;padding:6px 10px}html[dir="rtl"] .ugc-play-label{font-size:.8rem}}
 
 /* method */
 .method-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,110px)}
@@ -227,10 +218,6 @@ html[dir="rtl"] .ugc-play-label{letter-spacing:0;text-transform:none;font-size:.
   .ba-caption{grid-template-columns:1fr}
   .ba-chips{justify-content:flex-start}
 }
-html[dir="rtl"] .ba-label strong,html[dir="rtl"] .ba-label span{letter-spacing:0;text-transform:none;font-size:.92rem;line-height:1.9}
-html[dir="rtl"] .ba-label span{font-size:.82rem}
-html[dir="rtl"] .ba-caption p{line-height:2.1}
-html[dir="rtl"] .ba-chips li{line-height:1.9}
 html[data-theme="light"] .ba{box-shadow:0 28px 64px rgba(60,40,8,.28)}
 html[data-theme="light"] .ba-grip{background:#e8a33d;color:#1a1206;border-color:#fff3d6}
 
@@ -276,11 +263,6 @@ html[data-theme="light"] .ba-grip{background:#e8a33d;color:#1a1206;border-color:
 .blog-cta p{margin:0;color:var(--ink);font-weight:700}
 @media (max-width:980px){.blog-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){.blog-grid{grid-template-columns:1fr}.blog-dialog-copy{padding:28px 22px 36px}}
-html[dir="rtl"] .post-meta{letter-spacing:0;text-transform:none;font-size:.88rem}
-html[dir="rtl"] .post-body h3{line-height:1.9}
-html[dir="rtl"] .post-body p,html[dir="rtl"] .blog-dialog-copy p,html[dir="rtl"] .blog-dialog-copy ul{line-height:2.15}
-html[dir="rtl"] .blog-dialog-copy h2{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.8}
-html[dir="rtl"] .blog-dialog-copy h3{line-height:1.9}
 
 /* separate pages (Blog / Cash Cow hash routes) */
 [hidden]{display:none!important}
@@ -294,10 +276,6 @@ section.block.page-view{padding-top:calc(84px + clamp(36px,6vw,64px))}
 .back-link .arrow,.view-all .arrow{display:inline-block;transition:transform .2s}
 .back-link:hover .arrow{transform:translateX(-3px)}
 .view-all:hover .arrow{transform:translateX(3px)}
-html[dir="rtl"] .back-link .arrow,html[dir="rtl"] .view-all .arrow{transform:scaleX(-1)}
-html[dir="rtl"] .back-link:hover .arrow{transform:scaleX(-1) translateX(-3px)}
-html[dir="rtl"] .view-all:hover .arrow{transform:scaleX(-1) translateX(3px)}
-html[dir="rtl"] .back-link,html[dir="rtl"] .view-all{line-height:1.9;letter-spacing:0}
 #blog-title:focus,#cash-title:focus{outline:none}
 .view-all{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--amber);border-radius:999px;padding:12px 22px;text-decoration:none;font-weight:800;font-size:.84rem;letter-spacing:.04em;color:var(--amber2);white-space:nowrap}
 .view-all:hover{background:var(--amber);color:var(--amber-ink)}
@@ -310,8 +288,6 @@ a.read-more{display:inline-flex;align-items:center;text-decoration:none}
 .empty-icon svg{width:27px;height:27px;margin-left:4px}
 .empty-state h3{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(2.1rem,4.5vw,3.1rem);letter-spacing:.04em;text-transform:uppercase;line-height:1.05}
 .empty-state p{margin:14px auto 0;color:var(--muted);max-width:540px;line-height:1.8}
-html[dir="rtl"] .empty-state h3{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;letter-spacing:0;text-transform:none;line-height:1.8}
-html[dir="rtl"] .empty-state p{line-height:2.1}
 /* category buttons — one button per video page, with counts */
 .cat-row{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 6px}
 .cat-btn{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:999px;padding:11px 20px;text-decoration:none;font-weight:800;font-size:.92rem;color:var(--ink);background:var(--card);transition:transform .18s,box-shadow .18s,background .18s,color .18s}
@@ -327,7 +303,6 @@ html[dir="rtl"] .empty-state p{line-height:2.1}
 .cat-row--home{margin-top:40px;gap:14px}
 .cat-row--home .cat-btn{padding:16px 26px;font-size:1.05rem}
 .cat-row--home .cat-count{min-width:30px;height:30px;font-size:.88rem}
-html[dir="rtl"] .cat-btn{line-height:1.9}
 .page-view h2:focus{outline:none}
 #categories .eyebrow::before{background:var(--f-coral)}
 #cashcow-drive .eyebrow::before{background:var(--f-blue)}
@@ -369,8 +344,6 @@ html[dir="rtl"] .cat-btn{line-height:1.9}
 .yt-card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.65}
 .yt-card .yt-watch{display:inline-flex;align-items:center;gap:7px;margin-top:10px;color:var(--amber2);font-size:.8rem;font-weight:800;letter-spacing:.05em;text-decoration:none}
 .yt-card .yt-watch:hover{text-decoration:underline;text-underline-offset:4px}
-html[dir="rtl"] .channel-head h3,html[dir="rtl"] .yt-card h4{direction:ltr;text-align:left;font-family:var(--sans);letter-spacing:0;text-transform:none}
-html[dir="rtl"] .channel-head span,html[dir="rtl"] .channel-head .channel-link,html[dir="rtl"] .yt-card .yt-watch{letter-spacing:0;text-transform:none;font-size:.92rem;line-height:1.9}
 @media (max-width:1180px){nav.main{gap:15px}}
 @media (max-width:980px){
   section.block{scroll-margin-top:164px}
@@ -378,7 +351,6 @@ html[dir="rtl"] .channel-head span,html[dir="rtl"] .channel-head .channel-link,h
   .mobile-nav{display:flex;flex-wrap:wrap;gap:2px 20px;padding:0 0 13px}
   .mobile-nav a{text-decoration:none;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:5px 0;border-bottom:2px solid transparent}
   .mobile-nav a:hover{color:var(--ink)}
-  html[dir="rtl"] .mobile-nav a{letter-spacing:0;text-transform:none;font-size:.94rem;line-height:1.9}
   .showreel-label{top:168px}
   .hero .hero-inner{padding-top:222px}
   .yt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -575,47 +547,15 @@ html[data-theme="light"] .read-more:hover{background:#9c650f;color:#fff8ec}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
-/* language toggle + Urdu / RTL */
+/* language menu */
 .header-actions{display:flex;align-items:center;gap:12px}
 .lang-toggle{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(10,9,8,.55)}
 .lang-toggle button{border:0;background:transparent;color:var(--muted);padding:6px 14px;border-radius:999px;font-weight:800;font-size:.8rem;line-height:1.5;cursor:pointer}
 .lang-toggle button[aria-pressed="true"]{background:var(--amber);color:var(--amber-ink)}
 .lang-toggle button:hover{color:var(--ink)}
 .lang-toggle button[aria-pressed="true"]:hover{color:var(--amber-ink)}
-.lang-toggle .lang-ur{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;font-size:.92rem;padding-top:2px;padding-bottom:8px}
 .lang-toggle button:focus-visible{outline:3px solid var(--amber2);outline-offset:2px}
-@media (max-width:620px){.header-actions{gap:8px}.lang-toggle button{padding:5px 10px}.lang-toggle .lang-ur{padding-bottom:7px}.cta-wa span{display:none}.cta-wa{padding:11px 13px}}
-html[dir="rtl"] body{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Archivo",serif;line-height:2.05}
-html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] .brand strong,html[dir="rtl"] .hero-role,html[dir="rtl"] .tools h3,html[dir="rtl"] .about-media .tag,html[dir="rtl"] .marquee-track span{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;letter-spacing:0;text-transform:none}
-html[dir="rtl"] h1{font-size:clamp(3.4rem,10.5vw,8.5rem);line-height:1.65}
-html[dir="rtl"] h2{font-size:clamp(2.1rem,5vw,3.9rem);line-height:1.75}
-html[dir="rtl"] .contact h2{font-size:clamp(2.5rem,6vw,5rem)}
-html[dir="rtl"] .dialog-copy h2{direction:ltr;text-align:left;font-family:var(--display);letter-spacing:.02em;text-transform:uppercase;line-height:1.1}
-html[dir="rtl"] .brand strong{font-size:1.45rem;line-height:1.9}
-html[dir="rtl"] .brand span,html[dir="rtl"] nav.main a,html[dir="rtl"] .hero-kicker,html[dir="rtl"] .eyebrow,html[dir="rtl"] .fact span,html[dir="rtl"] .project-meta,html[dir="rtl"] .work-count,html[dir="rtl"] .contact-field span:first-child,html[dir="rtl"] .social-name,html[dir="rtl"] .showreel-label,html[dir="rtl"] .stat span{letter-spacing:0;text-transform:none}
-html[dir="rtl"] nav.main a{font-size:.98rem}
-html[dir="rtl"] .hero-kicker,html[dir="rtl"] .eyebrow{font-size:.95rem}
-html[dir="rtl"] .hero-role{font-size:clamp(1.35rem,3vw,2.1rem);line-height:1.9}
-html[dir="rtl"] .lead,html[dir="rtl"] .hero-sub,html[dir="rtl"] .contact-note{line-height:2.15}
-html[dir="rtl"] .btn,html[dir="rtl"] .cta-wa{line-height:1.9}
-html[dir="rtl"] .stat{padding:20px 0 4px 22px}
-html[dir="rtl"] .stat+.stat{padding-left:0;padding-right:22px;border-left:0;border-right:1px solid rgba(245,239,228,.18)}
-html[dir="rtl"] .stat strong{font-family:var(--display)}
-html[dir="rtl"] .marquee-wrap{direction:ltr}
-html[dir="rtl"] .about-media .inset{left:auto;right:-34px}
-html[dir="rtl"] .about-media .tag{right:auto;left:0}
-html[dir="rtl"] .service::before{right:auto;left:14px}
-html[dir="rtl"] .project h3{direction:ltr;text-align:left}
-html[dir="rtl"] .project p,html[dir="rtl"] .service p,html[dir="rtl"] .method-list span{line-height:2.05}
-html[dir="rtl"] .tool-chips li{direction:ltr;font-family:var(--sans)}
-html[dir="rtl"] .contact-field strong{text-align:left}
-html[dir="rtl"] .contact-field a[href^="mailto"],html[dir="rtl"] .contact-field a[href^="tel"],html[dir="rtl"] .contact-field a[href*="instagram"]{direction:ltr;unicode-bidi:embed;font-family:var(--sans)}
-html[dir="rtl"] .bot-close{margin-left:0;margin-right:auto}
-html[dir="rtl"] .bot-msg{line-height:2.05}
-html[dir="rtl"] .bot-msg.from-bot{border-radius:16px 4px 16px 16px}
-html[dir="rtl"] .bot-msg.from-user{border-radius:4px 16px 16px 16px}
-html[dir="rtl"] .bot-form input{font-family:inherit}
-@media (max-width:620px){html[dir="rtl"] .about-media .inset{right:0}html[dir="rtl"] .brand strong{font-size:1.25rem}}
+@media (max-width:620px){.header-actions{gap:8px}.lang-toggle button{padding:5px 10px}.cta-wa span{display:none}.cta-wa{padding:11px 13px}}
 
 /* ============================================================
    CINEMATIC FILM FESTIVAL TEMPLATE — charcoal, amber, film
@@ -796,7 +736,6 @@ dialog{background:var(--surface);border:1px solid var(--line);border-radius:4px}
   .header-actions{gap:6px}
   .theme-toggle{width:34px;height:34px}
   .lang-toggle button{padding:4px 8px;font-size:.75rem}
-  .lang-toggle .lang-ur{font-size:.85rem;padding-bottom:6px}
   .cta-wa{padding:10px}
   .hero-inner{padding-bottom:84px}
   .hero-kicker{font-size:.66rem;letter-spacing:.2em}
@@ -811,14 +750,7 @@ dialog{background:var(--surface);border:1px solid var(--line);border-radius:4px}
   .fest-grid .project::after{left:26px}
 }
 
-/* RTL / Urdu adjustments */
-html[dir="rtl"] .hero-sub{font-family:inherit;font-style:normal;font-size:1.05rem;line-height:2.15}
-html[dir="rtl"] .fest-strand-title{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.8;letter-spacing:0;text-transform:none}
-html[dir="rtl"] .fest-strand-label,html[dir="rtl"] .fest-strand-count{letter-spacing:0;text-transform:none;font-size:.95rem;line-height:1.9}
-html[dir="rtl"] .fest-grid .project::after{left:auto;right:30px}
-html[dir="rtl"] .method-list strong,html[dir="rtl"] .service h3,html[dir="rtl"] .post-body h3{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;letter-spacing:0;text-transform:none;line-height:1.85}
-html[dir="rtl"] .btn,html[dir="rtl"] .cta-wa,html[dir="rtl"] .read-more,html[dir="rtl"] .view-all,html[dir="rtl"] .back-link,html[dir="rtl"] .channel-head .channel-link{letter-spacing:0;text-transform:none;font-size:.92rem}
-@media (max-width:620px){html[dir="rtl"] .fest-grid .project::after{right:26px}}
+
 
 /* light theme — festival programme on warm paper, strips stay charcoal */
 html[data-theme="light"]{--strip:#241b10;--hole:#f7f1e5}
@@ -884,7 +816,6 @@ nav.main a{font-size:.88rem;font-weight:500;letter-spacing:.01em;text-transform:
 .marquee-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;padding:18px 16px}
 .marquee-track span{font-size:1.1rem;letter-spacing:.14em;padding:0 6px;white-space:normal;text-align:center;line-height:1.5}
 .marquee-track span+span{display:none}
-html[dir="rtl"] .marquee-track span{font-size:1.25rem;line-height:2}
 
 /* section heads — left aligned, eyebrow is a quiet programme note */
 section.block{padding:clamp(64px,8vw,112px) 0}
@@ -925,9 +856,7 @@ h2{font-size:clamp(2.75rem,5.5vw,4.75rem)}
 .service{padding:24px}
 .ugc-card{background:none;border:0;padding:0}
 .fest-grid .project::after{top:32px;left:32px;color:#f3ead9;border-color:rgba(243,234,217,.35);font-size:.85rem;padding:2px 8px}
-html[dir="rtl"] .fest-grid .project::after{left:auto;right:32px}
 .service::before{top:20px;right:24px;font-size:1rem;letter-spacing:.08em;color:var(--faint)}
-html[dir="rtl"] .service::before{right:auto;left:24px}
 .project:hover,.yt-card:hover{transform:none}
 .poster-button:hover img,.post-card:hover .post-thumb img{transform:scale(1.03)}
 .play-mark,.yt-play{border-color:rgba(245,239,228,.65);color:#f5efe4}
@@ -978,8 +907,7 @@ html[data-theme="light"] .project,html[data-theme="light"] .post-card,html[data-
 .ba{box-shadow:0 24px 56px rgba(0,0,0,.4)}
 dialog{box-shadow:0 32px 88px rgba(0,0,0,.65)}
 
-/* Urdu */
-html[dir="rtl"] .stat strong{font-family:inherit}
+
 
 @media (max-width:700px){
   .ba-label{top:10px}
@@ -990,7 +918,6 @@ html[dir="rtl"] .stat strong{font-family:inherit}
   .project,.post-card,.yt-card{padding:16px}
   .ugc-card{padding:0}
   .fest-grid .project::after{left:28px}
-  html[dir="rtl"] .fest-grid .project::after{left:auto;right:28px}
   .hero-kicker{font-size:.8rem}
   .stat strong{font-size:1.9rem}
   .stat span{font-size:.72rem}
@@ -1167,7 +1094,6 @@ h2 .amber{color:var(--muted)}
 .scroll-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:70;background:var(--amber);
   transform:scaleX(0);transform-origin:0 50%;opacity:0;pointer-events:none}
 html.scrollcraft .scroll-progress{opacity:1}
-html[dir="rtl"] .scroll-progress{transform-origin:100% 50%}
 @media (prefers-reduced-motion:reduce){.scroll-progress{display:none}}
 
 .scene{position:relative;background:#000;color:#f5efe4}
@@ -1192,8 +1118,6 @@ html.scrollcraft .scene-sticky{position:sticky;top:0;height:100svh;min-height:0}
 .scene .btn-amber{background:#e8a33d;color:#1a1206}
 .scene .btn-amber:hover{background:#f2c063}
 .scene-duration{font-variant-numeric:tabular-nums;color:#cfc4ab;font-size:.9rem;font-weight:600}
-html[dir="rtl"] .scene h2{font-family:var(--display);letter-spacing:.02em;text-transform:uppercase;line-height:1.02}
-html[dir="rtl"] .scene-desc{line-height:2.15}
 @media (max-width:620px){
   html.scrollcraft .scene{height:155svh}
   .scene-copy{padding-bottom:76px}
@@ -1204,7 +1128,6 @@ html[dir="rtl"] .scene-desc{line-height:2.15}
 .fest-strand-head{position:relative}
 .fest-strand-head::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;
   background:var(--amber);transform:scaleX(var(--chapter-line,1));transform-origin:0 50%;opacity:.55}
-html[dir="rtl"] .fest-strand-head::after{transform-origin:100% 50%}
 
 /* ============================================================
    3D LAYER — a slowly turning film reel in the hero (Three.js,
@@ -1483,8 +1406,6 @@ section.block{background:var(--bg)}
 .yt-grid .yt-card:nth-child(5n+5) .yt-poster{--poster-a:#d94f43;--poster-b:#c93a12}
 .yt-facade .yt-play{inset:auto 18px 18px auto;transform:none;width:58px;height:58px;border:2px solid #000;background:#fff;color:#000;box-shadow:4px 4px 0 rgba(0,0,0,.55)}
 .yt-facade:hover .yt-play,.yt-facade:focus-visible .yt-play{background:var(--f-figblue);color:#fff;transform:scale(1.06)}
-html[dir="rtl"] .yt-poster{direction:ltr;text-align:left}
-html[dir="rtl"] .yt-poster-title{font-family:var(--sans);letter-spacing:.01em;line-height:1.28}
 @media (max-width:620px){.yt-poster-title{top:16px;left:16px;right:86px;font-size:1.08rem}.yt-facade .yt-play{right:16px;bottom:16px}}
 .empty-state{border:2px dashed var(--line);border-radius:20px;background:var(--card)}
 .empty-icon{border:2px solid var(--f-purple);color:var(--f-purple);background:transparent}
@@ -1627,18 +1548,8 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
   .poster-button::before{background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(26,188,254,.28),transparent 65%)}
 }
 
-/* Urdu / RTL */
-html[dir="rtl"] h1{font-size:clamp(3.2rem,9vw,7rem);line-height:1.6}
-html[dir="rtl"] h2{line-height:1.7}
-html[dir="rtl"] .brand strong{font-size:1.2rem}
-html[dir="rtl"] .stat+.stat{border-right:1px solid var(--line)}
-html[dir="rtl"] .hero-bg{right:auto;left:max(24px,calc((100vw - 1240px)/2));box-shadow:-12px 12px 0 var(--f-purple)}
-html[dir="rtl"] .showreel-label{right:auto;left:max(24px,calc((100vw - 1240px)/2))}
-html[dir="rtl"] .hero-reel3d{right:auto;left:max(6px,calc((100vw - 1240px)/2 - 30px))}
-html[dir="rtl"] .about-media .main-img{box-shadow:-12px 12px 0 var(--f-blue)}
-html[dir="rtl"] .ba{box-shadow:-12px 12px 0 var(--f-green)}
+
 @media (max-width:1020px){
-  html[dir="rtl"] .hero-bg{left:auto}
 }
 
 /* responsive hero: text first, showreel card below */
@@ -1717,7 +1628,6 @@ nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2p
 .kw{display:inline-block;overflow:hidden;vertical-align:bottom;
   padding-bottom:.14em;margin-bottom:-.14em}
 .kwi{display:inline-block;will-change:transform}
-html[dir="rtl"] .kw{overflow:visible;padding-bottom:0;margin-bottom:0}
 .btn.magnetic,.cta-wa.magnetic{will-change:transform;
   transition:background .2s,color .2s,border-color .2s,box-shadow .2s}
 @media (prefers-reduced-motion:no-preference){
@@ -2166,27 +2076,6 @@ dialog::backdrop{background:rgba(0,0,0,.88)}
   .stat strong{font-size:2rem}
 }
 
-/* Urdu / RTL — Nastaliq keeps the billing, mono steps aside */
-html[dir="rtl"] h1{font-size:clamp(3.2rem,9vw,7rem);line-height:1.6}
-html[dir="rtl"] h2{line-height:1.7}
-html[dir="rtl"] .brand strong{font-size:1.2rem}
-html[dir="rtl"] .stat+.stat{border-right:1px solid var(--line2)}
-html[dir="rtl"] .hero-bg{box-shadow:0 34px 80px -28px rgba(0,0,0,.85)}
-html[dir="rtl"] .about-media .main-img{box-shadow:0 34px 74px -30px rgba(0,0,0,.85)}
-html[dir="rtl"] .ba{box-shadow:0 36px 84px -30px rgba(0,0,0,.88)}
-html[dir="rtl"] .eyebrow,html[dir="rtl"] .hero-kicker,html[dir="rtl"] nav.main a,
-html[dir="rtl"] .mobile-nav a,html[dir="rtl"] .brand span,html[dir="rtl"] .stat span,
-html[dir="rtl"] .project-meta,html[dir="rtl"] .post-meta,html[dir="rtl"] .fact span,
-html[dir="rtl"] .exp-date,html[dir="rtl"] .contact-field span:first-child,
-html[dir="rtl"] .social-name,html[dir="rtl"] .scene-label,html[dir="rtl"] .showreel-label,
-html[dir="rtl"] .btn,html[dir="rtl"] .cta-wa,html[dir="rtl"] .read-more,
-html[dir="rtl"] .view-all,html[dir="rtl"] .back-link,html[dir="rtl"] .cat-btn,
-html[dir="rtl"] .bot-action,html[dir="rtl"] .bot-send,html[dir="rtl"] footer,
-html[dir="rtl"] .ugc-card h3,html[dir="rtl"] .experience h3,html[dir="rtl"] .blog-dialog-copy h3{
-  font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;letter-spacing:0;text-transform:none}
-html[dir="rtl"] .eyebrow::after{content:none}
-html[dir="rtl"] .ugc-card h3,html[dir="rtl"] .experience h3,html[dir="rtl"] .blog-dialog-copy h3{line-height:1.9}
-html[dir="rtl"] .scene-frame img{left:auto;right:-6%}
 
 /* hero fit: billing clears the fixed header strip at every
    width and never runs across the showreel frame */
@@ -2243,48 +2132,37 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   /* hero — stacked poster billing over the dotted black */
   .hero .hero-inner{display:flex;flex-direction:column;
     padding:238px 0 34px;width:calc(100% - 40px)}
-  html[dir="rtl"] .hero .hero-inner{padding-top:276px}
   .hero-kicker,.hero-role,.hero-stats{display:none}
   .m-loc{order:1;display:flex;align-items:center;gap:8px;margin:0 0 20px;
     font-family:var(--mono);font-size:.6rem;font-weight:500;white-space:nowrap;
     letter-spacing:.15em;text-transform:uppercase;color:var(--muted);
     direction:ltr;text-align:left}
-  html[dir="rtl"] .m-loc{flex-direction:row-reverse;text-align:right}
   .m-loc::before{content:"";width:8px;height:8px;background:var(--amber);flex:none}
   .m-loc .m-loc-coord{color:var(--faint);letter-spacing:.14em}
   h1{order:2;font-size:clamp(4.4rem,19.5vw,7.2rem);line-height:.94}
   h1 .outline{color:var(--ink);-webkit-text-fill-color:var(--ink)}
-  html[dir="rtl"] h1{font-size:clamp(3.4rem,15vw,5.4rem);line-height:1.55}
   .m-badge{order:3;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:22px 0 0}
   .m-badge-role{font-family:var(--mono);font-size:.72rem;font-weight:600;white-space:nowrap;
     letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
   .m-badge-box{font-family:var(--mono);font-size:.6rem;font-weight:500;white-space:nowrap;
     letter-spacing:.16em;text-transform:uppercase;color:var(--ink);
     border:1px solid var(--line);padding:8px 11px;background:rgba(12,11,9,.55)}
-  html[dir="rtl"] .m-badge-role,html[dir="rtl"] .m-badge-box{
-    font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;
-    letter-spacing:0;text-transform:none;font-size:.95rem;line-height:1.9}
   .hero-sub{order:4;margin-top:18px;font-size:.98rem;line-height:1.75}
   .m-stats{order:5;display:grid;grid-template-columns:1fr 1fr;margin-top:30px;
     border:1px solid var(--line);background:rgba(18,15,11,.82)}
   .m-stat{padding:20px 20px 18px}
   .m-stat+.m-stat{border-left:1px solid var(--line2)}
-  html[dir="rtl"] .m-stat+.m-stat{border-left:0;border-right:1px solid var(--line2)}
   .m-stat strong{display:block;font-family:var(--display);font-weight:600;
     font-size:3rem;line-height:1;color:var(--amber)}
   .m-stat:last-child strong{color:var(--ink)}
   .m-stat span{display:block;margin-top:8px;font-family:var(--mono);
     font-size:.64rem;font-weight:500;letter-spacing:.16em;
     text-transform:uppercase;color:var(--muted)}
-  html[dir="rtl"] .m-stat span{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif;
-    letter-spacing:0;text-transform:none;font-size:.9rem;line-height:1.9}
   .hero-actions{order:6;margin-top:22px}
   .hero-actions a.btn{display:none}
   .m-showreel{display:inline-flex;width:100%;min-height:64px;justify-content:center;
     font-size:.82rem;letter-spacing:.2em;padding:18px 16px;text-align:center}
   .m-showreel svg{flex:none}
-  html[dir="rtl"] .m-showreel{letter-spacing:0;font-size:1.05rem;
-    font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",serif}
   .hero-bg{width:calc(100% - 40px);margin-bottom:44px}
   .showreel-label{min-height:44px;right:32px;bottom:16px;padding:12px 16px}
 
@@ -2319,7 +2197,6 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   .service h3::after{content:"";float:right;width:9px;height:9px;
     margin-top:6px;background:var(--amber)}
   .service:nth-child(even) h3::after{background:var(--faint)}
-  html[dir="rtl"] .service h3::after{float:left}
   .service p{font-size:.98rem;line-height:1.75}
   .tools{margin-top:38px;padding-top:30px}
   .tool-chips{gap:10px}
@@ -2331,7 +2208,6 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   .cat-count{margin-inline-start:auto;min-width:32px;height:30px;font-size:.8rem}
   .cat-btn::after{content:"→";font-family:var(--mono);font-size:1rem;color:var(--amber2)}
   .cat-btn.active::after{color:var(--amber-ink)}
-  html[dir="rtl"] .cat-btn::after{transform:scaleX(-1)}
   .cat-row--home{grid-template-columns:1fr;gap:14px;margin-top:34px}
   .cat-row--home .cat-btn{min-height:74px;padding:16px 20px;font-size:1.65rem;letter-spacing:.04em}
   .cat-row--home .cat-count{min-width:44px;height:38px;font-size:.92rem}
@@ -2352,7 +2228,6 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   .contact .social-link::after{content:"→";position:static;transform:none;opacity:1;
     margin-inline-start:auto;background:transparent;color:inherit;
     font-family:var(--mono);font-size:1.15rem;font-weight:600;padding:0}
-  html[dir="rtl"] .contact .social-link::after{transform:scaleX(-1)}
   .contact .social-link:focus-visible{outline-offset:2px}
   .contact-fields{margin-top:40px}
   .contact-field a{display:inline-flex;align-items:center;min-height:44px}
@@ -2363,6 +2238,25 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   footer .social-link{min-width:44px;min-height:44px;justify-content:center}
 }
 
+
+/* language dropdown — one button, names in a menu */
+.lang-wrap{position:relative;flex:none}
+.lang-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:2px;background:rgba(12,11,9,.6);color:var(--ink);font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.lang-btn svg{width:17px;height:17px;flex:none;color:var(--amber2)}
+.lang-btn .lang-chev{width:12px;height:12px;color:var(--muted);transition:transform .18s}
+.lang-btn[aria-expanded="true"] .lang-chev{transform:rotate(180deg)}
+.lang-btn:hover{border-color:var(--amber);color:var(--amber2)}
+.lang-btn:focus-visible,.lang-option:focus-visible{outline:3px solid var(--amber2);outline-offset:2px}
+.lang-menu{position:absolute;right:0;top:calc(100% + 10px);z-index:90;min-width:218px;padding:6px;background:#171410;border:1px solid var(--line);box-shadow:0 28px 64px rgba(0,0,0,.72)}
+.lang-menu[hidden]{display:none}
+.lang-option{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;min-height:48px;padding:12px 14px;border:0;background:transparent;color:var(--ink);font-size:.98rem;font-weight:600;text-align:left;cursor:pointer}
+.lang-option>span:first-child{margin-right:auto}
+.lang-option small{color:var(--muted);font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.lang-option:hover,.lang-option:focus-visible{background:rgba(232,163,61,.13)}
+.lang-option[aria-checked="true"]{color:var(--amber2)}
+.lang-option .lang-check{visibility:hidden;color:var(--amber2);font-weight:800}
+.lang-option[aria-checked="true"] .lang-check{visibility:visible}
+@media (max-width:620px){.lang-btn{padding:10px 11px;font-size:.72rem}.lang-menu{min-width:206px}}
 </style>
 </head>
 <body>
@@ -2387,9 +2281,18 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
-      <div class="lang-toggle" role="group" aria-label="Language / زبان">
-        <button type="button" id="langEn" aria-pressed="true">EN</button>
-        <button type="button" id="langUr" class="lang-ur" aria-pressed="false" lang="ur">اردو</button>
+      <div class="lang-wrap" id="langWrap">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu" aria-label="Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg>
+          <span id="langCurrent">English</span>
+          <svg class="lang-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang-menu" id="langMenu" role="menu" aria-label="Language" hidden>
+          <button type="button" class="lang-option" role="menuitemradio" aria-checked="true" data-lang="en" lang="en"><span>English</span><span class="lang-check" aria-hidden="true">✓</span></button>
+          <button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="es" lang="es"><span>Español</span><small>Spanish</small><span class="lang-check" aria-hidden="true">✓</span></button>
+          <button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="fr" lang="fr"><span>Français</span><small>French</small><span class="lang-check" aria-hidden="true">✓</span></button>
+          <button type="button" class="lang-option" role="menuitemradio" aria-checked="false" data-lang="de" lang="de"><span>Deutsch</span><small>German</small><span class="lang-check" aria-hidden="true">✓</span></button>
+        </div>
       </div>
     <a class="cta-wa" href="https://wa.me/923224140371" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
@@ -3467,11 +3370,13 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
       video.preload = "metadata";
       dialogMedia.appendChild(video);
       dialogTitle.textContent = data.title;
-      var tUr = (document.documentElement.lang === "ur" && window.__tUr) ? window.__tUr : null;
-      dialogSeries.textContent = (tUr && tUr[data.series]) || data.series;
+      var dict = (window.__hzT && window.__hzT[document.documentElement.lang]) || null;
+      dialogSeries.textContent = data.series;
       dialogDuration.textContent = data.duration;
-      dialogDescription.textContent = (tUr && tUr[data.description]) || data.description;
-      excerptNote.textContent = tUr ? (data.full ? tUr["Full film."] : tUr["Five-second visual excerpt. The finished film uses narration only, with no music or sound effects."]) : (data.full ? "Full film." : "Five-second visual excerpt. The finished film uses narration only, with no music or sound effects.");
+      dialogDescription.textContent = (dict && dict[data.description]) || data.description;
+      excerptNote.textContent = data.full
+        ? ((dict && dict["Full film."]) || "Full film.")
+        : ((dict && dict["Five-second visual excerpt. The finished film uses narration only, with no music or sound effects."]) || "Five-second visual excerpt. The finished film uses narration only, with no music or sound effects.");
       dialog.showModal();
       video.play().catch(function () {});
     });
@@ -3514,8 +3419,8 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   function updateLabel(clip) {
     if (!label) return;
     label.setAttribute("data-open", clip.id);
-    var ur = document.documentElement.lang === "ur";
-    label.setAttribute("aria-label", ur ? "شوریل — " + clip.title + " چلائیں" : "Showreel — play " + clip.title);
+    var playPrefix = { es: "Showreel — reproducir ", fr: "Showreel — lire ", de: "Showreel — abspielen: " }[document.documentElement.lang] || "Showreel — play ";
+    label.setAttribute("aria-label", playPrefix + clip.title);
     var titleEl = label.querySelector(".showreel-title");
     if (!titleEl || titleEl.textContent === clip.title) return;
     titleEl.classList.add("is-fading");
@@ -3681,45 +3586,12 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   };
 
 
-  var answersUr = {
-    greeting: { text: "السلام علیکم! میں حسیب کا اسسٹنٹ ہوں۔\nحسیب ظہور لاہور میں موشن ڈاک کے اے آئی ویڈیو ایڈیٹر اور دستاویزی ویڈیو تخلیق کار ہیں۔\nان کی خدمات، فلموں، قیمت یا رابطے کے بارے میں پوچھیں — یا نیچے دیا گیا بٹن دبائیں۔" },
-    services: { text: "حسیب یہ بناتے ہیں:\n• دستاویزی ویڈیوز\n• اے آئی ویڈیو اشتہارات\n• یو جی سی اشتہارات\n• شارٹ فارم ایڈیٹنگ\n• اے آئی اوتار ویڈیوز\n• اے آئی اینی میشن اور گانے والے اشتہارات\n\nاوزار: پریمیئر پرو، آفٹر ایفیکٹس، گوگل فلو، ہگزفیلڈ، کلنگ اور سیڈانس۔",
-      actions: [{ label: "قیمت / آرڈر", topic: "price" }, { label: "فلمیں دیکھیں", href: "#work", close: true }] },
-    films: { text: "اس صفحے پر 13 دستاویزی فلمیں ہیں — صحرائی ماحولیات، قدیم مصری انجینئرنگ اور فلوریڈا کے اژدھے، سب بیانیہ پر مبنی اور ریٹرو 35mm گریڈ کے ساتھ۔\nمجموعی طور پر اس ویب سائٹ پر 40 ویڈیوز ہیں: 13 دستاویزی فلمیں، 4 یو جی سی اشتہارات، کیش کاؤ 12، کیش کاؤ ڈرائیو 4، ولاگ 1، ٹاکنگ 1، پوڈکاسٹ 1، دستاویزی 3 اور یوٹیوب شارٹس 1۔\nچلانے کے لیے کام والے حصے میں کسی بھی پوسٹر پر ٹیپ کریں۔",
-      actions: [{ label: "13 فلمیں دیکھیں", href: "#work", close: true, solid: true }] },
-    price: { text: "قیمت ویڈیو پر منحصر ہے، اس لیے حسیب خود اس کی تصدیق کرتے ہیں — یہاں کوئی مقررہ ریٹ کارڈ نہیں۔\nقیمت معلوم کرنے کے لیے انہیں بتائیں:\n1. ویڈیو کی قسم (دستاویزی، اے آئی اشتہار، یو جی سی، اوتار…)\n2. دورانیہ\n3. ڈیڈ لائن\n\nنیچے ٹیپ کریں اور یہ تین چیزیں واٹس ایپ پر بھیجیں۔",
-      actions: [{ label: "واٹس ایپ پر جاری رکھیں", href: WA_ORDER, external: true, solid: true }] },
-    contact: { text: "آپ حسیب سے یہاں رابطہ کر سکتے ہیں:\n• واٹس ایپ: 03224140371\n• ای میل: Mianji315@gmail.com\n• انسٹاگرام: @haseebzahoorofficial\n• لنکڈ اِن: حسیب ظہور",
-      actions: [
-        { label: "واٹس ایپ", href: WA, external: true, solid: true },
-        { label: "ای میل", href: "mailto:Mianji315@gmail.com" },
-        { label: "انسٹاگرام", href: "https://www.instagram.com/haseebzahoorofficial/", external: true },
-        { label: "لنکڈ اِن", href: LINKEDIN, external: true }
-      ] },
-    avatar: { text: "جی ہاں — حسیب اشتہارات، وضاحتوں اور پروڈکٹ کہانی کے لیے اے آئی اوتار ویڈیوز بناتے ہیں۔\nاسکرپٹ کا خیال، دورانیہ اور ڈیڈ لائن واٹس ایپ پر بتائیں، وہ قیمت کی تصدیق کر دیں گے۔",
-      actions: [{ label: "واٹس ایپ پر پوچھیں", href: WA_ORDER, external: true, solid: true }] },
-    ugc: { text: "جی ہاں — یو جی سی اشتہارات موشن ڈاک میں ان کی بنیادی خدمات میں سے ایک ہیں: تخلیق کار کے انداز کی، فون کے لیے بنی اشتہاری ویڈیوز جو فیڈ میں قدرتی لگیں۔\nقیمت کے لیے اپنی پروڈکٹ، دورانیہ اور ڈیڈ لائن واٹس ایپ پر بھیجیں۔",
-      actions: [{ label: "واٹس ایپ پر پوچھیں", href: WA_ORDER, external: true, solid: true }] },
-    time: { text: "ڈیلیوری کا وقت ویڈیو کی قسم اور دورانیے پر منحصر ہے، اس لیے حسیب اس کی تصدیق قیمت کے ساتھ کرتے ہیں۔\nاپنی ڈیڈ لائن ویڈیو کی قسم اور دورانیے کے ساتھ واٹس ایپ پر بھیجیں، وہ بتا دیں گے کہ ممکن ہے یا نہیں۔",
-      actions: [{ label: "واٹس ایپ پر پوچھیں", href: WA_ORDER, external: true, solid: true }] },
-    tools: { text: "حسیب پریمیئر پرو اور آفٹر ایفیکٹس میں ایڈٹ کرتے ہیں، اور گوگل فلو، ہگزفیلڈ، کلنگ اور سیڈانس سے اے آئی مناظر بناتے ہیں۔",
-      actions: [{ label: "خدمات دیکھیں", topic: "services" }] },
-    about: { text: "حسیب ظہور لاہور، پاکستان میں موشن ڈاک کے اے آئی ویڈیو ایڈیٹر ہیں (نومبر 2026 سے)، جہاں وہ اے آئی کی مدد سے اشتہاری ویڈیوز بناتے ہیں — یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات۔\nموشن ڈاک سے پہلے وہ ویڈیوز گیکس میں ویڈیو ایڈیٹر تھے (نومبر 2025 – اکتوبر 2026)، اور اس سے پہلے کیاس گروپ آف کمپنیز میں ویڈیو ایڈیٹر تھے (نومبر 2020 – اکتوبر 2025)۔\nوہ دستاویزی ویڈیو تخلیق کار بھی ہیں؛ ان کی 13 دستاویزی فلمیں کام والے حصے میں ہیں، جبکہ اس ویب سائٹ پر مجموعی طور پر 40 ویڈیوز ہیں۔",
-      actions: [{ label: "فلمیں دیکھیں", href: "#work", close: true }, { label: "رابطہ", topic: "contact" }] },
-    thanks: { text: "خوش آمدید! اگر آپ ویڈیو شروع کرنا چاہیں تو واٹس ایپ حسیب تک پہنچنے کا تیز ترین طریقہ ہے: 03224140371۔",
-      actions: [{ label: "واٹس ایپ پر پیغام بھیجیں", href: WA, external: true, solid: true }] },
-    fallback: { text: "معذرت، میرے پاس اس کا جواب نہیں۔ میں خدمات، فلموں، قیمت/آرڈر اور رابطے میں مدد کر سکتا ہوں۔\nکسی اور بات کے لیے حسیب کو براہ راست واٹس ایپ پر پیغام بھیجیں — 03224140371۔",
-      actions: [{ label: "واٹس ایپ پر پیغام بھیجیں", href: WA, external: true, solid: true }, { label: "خدمات", topic: "services" }] }
-  };
-  var quickEchoUr = {
-    services: "آپ کیا خدمات پیش کرتے ہیں؟",
-    films: "پورٹ فولیو / فلمیں دکھائیں",
-    price: "قیمت کیا ہے؟ میں آرڈر کرنا چاہتا ہوں",
-    contact: "حسیب سے رابطہ کیسے کروں؟"
-  };
-  function isUr() { return document.documentElement.lang === "ur"; }
-  function curAnswers() { return isUr() ? answersUr : answers; }
-  function curQuick() { return isUr() ? quickEchoUr : quickEcho; }
+  var answersI18n = {"es": {"greeting": {"text": "¡Hola! Soy el asistente de Haseeb.\nHaseeb Zahoor es editor de video con IA en MotionDock, en Lahore, y creador de videos documentales.\nPregúntame por sus servicios, películas, precio o contacto, o toca un botón abajo."}, "services": {"text": "Haseeb crea:\n• Videos documentales\n• Anuncios de video con IA\n• Anuncios UGC\n• Edición de formato corto\n• Videos con avatares de IA\n• Animación con IA y anuncios musicales\n\nHerramientas: Premiere Pro, After Effects, Google Flow, Higgsfield, Kling y Seedance.", "actions": [{"label": "Precio / Pedido", "topic": "price"}, {"label": "Ver las películas", "href": "#work", "close": true}]}, "films": {"text": "Hay 13 películas documentales en esta página: ecología del desierto, ingeniería del antiguo Egipto y pitones de Florida, todas guiadas por la narración con una gradación retro de 35 mm.\nEn total este sitio tiene 40 videos: 13 películas documentales, 4 anuncios UGC, Cash Cow 12, CashCow Drive 4, Vlogs 1, Talking 1, Podcasts 1, Documentales 3 y YouTube Shorts 1.\nToca cualquier póster en la sección Trabajo para reproducirlo.", "actions": [{"label": "Ver las 13 películas", "href": "#work", "close": true, "solid": true}]}, "price": {"text": "El precio depende del video, así que Haseeb lo confirma él mismo: aquí no hay una tarifa fija.\nPara pedir un presupuesto, dile:\n1. Tipo de video (documental, anuncio con IA, UGC, avatar…)\n2. Duración\n3. Fecha límite\n\nToca abajo y envía esas tres cosas por WhatsApp.", "actions": [{"label": "Continuar en WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "contact": {"text": "Puedes contactar a Haseeb aquí:\n• WhatsApp: 03224140371\n• Correo: Mianji315@gmail.com\n• Instagram: @haseebzahoorofficial\n• LinkedIn: Haseeb Zahoor", "actions": [{"label": "WhatsApp", "href": WA, "external": true, "solid": true}, {"label": "Correo", "href": "mailto:Mianji315@gmail.com"}, {"label": "Instagram", "href": "https://www.instagram.com/haseebzahoorofficial/", "external": true}, {"label": "LinkedIn", "href": LINKEDIN, "external": true}]}, "avatar": {"text": "Sí: Haseeb crea videos con avatares de IA para anuncios, explicaciones y narrativa de producto.\nCuéntale la idea del guion, la duración y la fecha límite por WhatsApp y confirmará el precio.", "actions": [{"label": "Preguntar por WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "ugc": {"text": "Sí: los anuncios UGC son uno de sus servicios principales en MotionDock: videos publicitarios estilo creador, pensados para el teléfono, hechos para sentirse nativos en el feed.\nComparte tu producto, duración y fecha límite por WhatsApp para un presupuesto.", "actions": [{"label": "Preguntar por WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "time": {"text": "El tiempo de entrega depende del tipo y la duración del video, así que Haseeb lo confirma con el presupuesto.\nEnvía tu fecha límite con el tipo y la duración del video por WhatsApp y te dirá si es posible.", "actions": [{"label": "Preguntar por WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "tools": {"text": "Haseeb edita en Premiere Pro y After Effects, y genera imágenes con IA con Google Flow, Higgsfield, Kling y Seedance.", "actions": [{"label": "Ver servicios", "topic": "services"}]}, "about": {"text": "Haseeb Zahoor es editor de video con IA en MotionDock en Lahore, Pakistán (desde noviembre de 2026), donde crea anuncios asistidos por IA: anuncios estilo UGC, avatares con IA, animación con IA y anuncios musicales con IA.\nAntes de MotionDock fue editor de video en Videos Geeks (noviembre de 2025 – octubre de 2026), y antes editor de video en Kyaas Group of Companies (noviembre de 2020 – octubre de 2025).\nTambién es creador de videos documentales; sus 13 películas documentales están en la sección Trabajo, de 40 videos en total en este sitio.", "actions": [{"label": "Ver las películas", "href": "#work", "close": true}, {"label": "Contacto", "topic": "contact"}]}, "thanks": {"text": "¡De nada! Si quieres empezar un video, WhatsApp es la forma más rápida de contactar a Haseeb: 03224140371.", "actions": [{"label": "Escribir por WhatsApp", "href": WA, "external": true, "solid": true}]}, "fallback": {"text": "Perdón, no tengo esa respuesta. Puedo ayudar con servicios, películas, precio/pedido y contacto.\nPara cualquier otra cosa, escribe directamente a Haseeb por WhatsApp: 03224140371.", "actions": [{"label": "Escribir por WhatsApp", "href": WA, "external": true, "solid": true}, {"label": "Servicios", "topic": "services"}]}}, "fr": {"greeting": {"text": "Bonjour ! Je suis l’assistant de Haseeb.\nHaseeb Zahoor est monteur vidéo IA chez MotionDock à Lahore et créateur de vidéos documentaires.\nPosez-moi une question sur ses services, ses films, le prix ou le contact — ou touchez un bouton ci-dessous."}, "services": {"text": "Haseeb crée :\n• Vidéos documentaires\n• Publicités vidéo IA\n• Publicités UGC\n• Montage de formats courts\n• Vidéos d’avatars IA\n• Animation IA et publicités musicales\n\nOutils : Premiere Pro, After Effects, Google Flow, Higgsfield, Kling et Seedance.", "actions": [{"label": "Prix / Commande", "topic": "price"}, {"label": "Voir les films", "href": "#work", "close": true}]}, "films": {"text": "Il y a 13 films documentaires sur cette page — écologie du désert, ingénierie de l’Égypte antique et pythons de Floride, tous portés par la narration avec un étalonnage rétro 35 mm.\nAu total, ce site compte 40 vidéos : 13 films documentaires, 4 publicités UGC, Cash Cow 12, CashCow Drive 4, Vlogs 1, Talking 1, Podcasts 1, Documentaires 3 et YouTube Shorts 1.\nTouchez une affiche dans la section Travaux pour la lire.", "actions": [{"label": "Voir les 13 films", "href": "#work", "close": true, "solid": true}]}, "price": {"text": "Le prix dépend de la vidéo, Haseeb le confirme donc lui-même — pas de grille tarifaire fixe ici.\nPour un devis, dites-lui :\n1. Type de vidéo (documentaire, publicité IA, UGC, avatar…)\n2. Durée\n3. Date limite\n\nTouchez ci-dessous et envoyez ces trois éléments sur WhatsApp.", "actions": [{"label": "Continuer sur WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "contact": {"text": "Vous pouvez joindre Haseeb ici :\n• WhatsApp : 03224140371\n• E-mail : Mianji315@gmail.com\n• Instagram : @haseebzahoorofficial\n• LinkedIn : Haseeb Zahoor", "actions": [{"label": "WhatsApp", "href": WA, "external": true, "solid": true}, {"label": "E-mail", "href": "mailto:Mianji315@gmail.com"}, {"label": "Instagram", "href": "https://www.instagram.com/haseebzahoorofficial/", "external": true}, {"label": "LinkedIn", "href": LINKEDIN, "external": true}]}, "avatar": {"text": "Oui — Haseeb crée des vidéos d’avatars IA pour les publicités, les explicatifs et le récit produit.\nDonnez-lui l’idée de script, la durée et la date limite sur WhatsApp et il confirmera le prix.", "actions": [{"label": "Demander sur WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "ugc": {"text": "Oui — les publicités UGC sont l’un de ses services principaux chez MotionDock : des vidéos publicitaires de type créateur, pensées pour le téléphone, faites pour sembler natives dans le fil.\nPartagez votre produit, la durée et la date limite sur WhatsApp pour un devis.", "actions": [{"label": "Demander sur WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "time": {"text": "Le délai de livraison dépend du type et de la durée de la vidéo, Haseeb le confirme donc avec le devis.\nEnvoyez votre date limite avec le type et la durée de la vidéo sur WhatsApp et il vous dira si c’est possible.", "actions": [{"label": "Demander sur WhatsApp", "href": WA_ORDER, "external": true, "solid": true}]}, "tools": {"text": "Haseeb monte dans Premiere Pro et After Effects, et génère des visuels IA avec Google Flow, Higgsfield, Kling et Seedance.", "actions": [{"label": "Voir les services", "topic": "services"}]}, "about": {"text": "Haseeb Zahoor est monteur vidéo IA chez MotionDock à Lahore, au Pakistan (depuis novembre 2026), où il crée des publicités assistées par IA — publicités de type UGC, avatars IA, animation IA et publicités musicales IA.\nAvant MotionDock, il était monteur vidéo chez Videos Geeks (novembre 2025 – octobre 2026), et avant encore monteur vidéo chez Kyaas Group of Companies (novembre 2020 – octobre 2025).\nIl est aussi créateur de vidéos documentaires ; ses 13 films documentaires sont dans la section Travaux, sur 40 vidéos au total sur ce site.", "actions": [{"label": "Voir les films", "href": "#work", "close": true}, {"label": "Contact", "topic": "contact"}]}, "thanks": {"text": "Avec plaisir ! Si vous voulez lancer une vidéo, WhatsApp est le moyen le plus rapide de joindre Haseeb : 03224140371.", "actions": [{"label": "Écrire sur WhatsApp", "href": WA, "external": true, "solid": true}]}, "fallback": {"text": "Pardon, je n’ai pas cette réponse. Je peux aider pour les services, les films, le prix/la commande et le contact.\nPour tout le reste, écrivez directement à Haseeb sur WhatsApp — 03224140371.", "actions": [{"label": "Écrire sur WhatsApp", "href": WA, "external": true, "solid": true}, {"label": "Services", "topic": "services"}]}}, "de": {"greeting": {"text": "Hallo! Ich bin Haseebs Assistent.\nHaseeb Zahoor ist KI-Videoeditor bei MotionDock in Lahore und Dokumentarvideo-Creator.\nFragen Sie mich zu seinen Leistungen, Filmen, Preisen oder Kontakt — oder tippen Sie unten auf eine Schaltfläche."}, "services": {"text": "Haseeb erstellt:\n• Dokumentarvideos\n• KI-Videoanzeigen\n• UGC-Anzeigen\n• Kurzformat-Schnitt\n• KI-Avatar-Videos\n• KI-Animation & Song-Anzeigen\n\nWerkzeuge: Premiere Pro, After Effects, Google Flow, Higgsfield, Kling und Seedance.", "actions": [{"label": "Preis / Bestellung", "topic": "price"}, {"label": "Filme ansehen", "href": "#work", "close": true}]}, "films": {"text": "Auf dieser Seite gibt es 13 Dokumentarfilme — Wüstenökologie, antike ägyptische Ingenieurskunst und Florida-Pythons, alle narrationsgeführt mit Retro-35-mm-Grading.\nInsgesamt enthält diese Website 40 Videos: 13 Dokumentarfilme, 4 UGC-Anzeigen, Cash Cow 12, CashCow Drive 4, Vlogs 1, Talking 1, Podcasts 1, Dokumentationen 3 und YouTube Shorts 1.\nTippen Sie auf ein Poster im Bereich Arbeiten, um es abzuspielen.", "actions": [{"label": "Die 13 Filme ansehen", "href": "#work", "close": true, "solid": true}]}, "price": {"text": "Der Preis hängt vom Video ab, deshalb bestätigt Haseeb ihn selbst — hier gibt es keine feste Preisliste.\nFür ein Angebot sagen Sie ihm:\n1. Videoart (Dokumentation, KI-Anzeige, UGC, Avatar…)\n2. Länge\n3. Frist\n\nTippen Sie unten und senden Sie diese drei Angaben per WhatsApp.", "actions": [{"label": "Auf WhatsApp fortfahren", "href": WA_ORDER, "external": true, "solid": true}]}, "contact": {"text": "Sie erreichen Haseeb hier:\n• WhatsApp: 03224140371\n• E-Mail: Mianji315@gmail.com\n• Instagram: @haseebzahoorofficial\n• LinkedIn: Haseeb Zahoor", "actions": [{"label": "WhatsApp", "href": WA, "external": true, "solid": true}, {"label": "E-Mail", "href": "mailto:Mianji315@gmail.com"}, {"label": "Instagram", "href": "https://www.instagram.com/haseebzahoorofficial/", "external": true}, {"label": "LinkedIn", "href": LINKEDIN, "external": true}]}, "avatar": {"text": "Ja — Haseeb erstellt KI-Avatar-Videos für Anzeigen, Erklärungen und Produktgeschichten.\nSagen Sie ihm Skriptidee, Länge und Frist per WhatsApp, und er bestätigt den Preis.", "actions": [{"label": "Auf WhatsApp fragen", "href": WA_ORDER, "external": true, "solid": true}]}, "ugc": {"text": "Ja — UGC-Anzeigen sind eine seiner Kernleistungen bei MotionDock: Werbevideos im Creator-Stil, handy-zuerst, gemacht, um sich im Feed nativ anzufühlen.\nTeilen Sie Produkt, Länge und Frist per WhatsApp für ein Angebot.", "actions": [{"label": "Auf WhatsApp fragen", "href": WA_ORDER, "external": true, "solid": true}]}, "time": {"text": "Die Lieferzeit hängt von Art und Länge des Videos ab, deshalb bestätigt Haseeb sie mit dem Angebot.\nSenden Sie Ihre Frist mit Videoart und Länge per WhatsApp, und er sagt Ihnen, ob es klappt.", "actions": [{"label": "Auf WhatsApp fragen", "href": WA_ORDER, "external": true, "solid": true}]}, "tools": {"text": "Haseeb schneidet in Premiere Pro und After Effects und generiert KI-Bilder mit Google Flow, Higgsfield, Kling und Seedance.", "actions": [{"label": "Leistungen ansehen", "topic": "services"}]}, "about": {"text": "Haseeb Zahoor ist KI-Videoeditor bei MotionDock in Lahore, Pakistan (seit November 2026), wo er KI-gestützte Werbevideos erstellt — UGC-Anzeigen, KI-Avatare, KI-Animation und KI-Song-Anzeigen.\nVor MotionDock war er Videoeditor bei Videos Geeks (November 2025 – Oktober 2026) und davor Videoeditor bei Kyaas Group of Companies (November 2020 – Oktober 2025).\nEr ist auch Dokumentarvideo-Creator; seine 13 Dokumentarfilme stehen im Bereich Arbeiten, von insgesamt 40 Videos auf dieser Website.", "actions": [{"label": "Filme ansehen", "href": "#work", "close": true}, {"label": "Kontakt", "topic": "contact"}]}, "thanks": {"text": "Gern geschehen! Wenn Sie ein Video starten möchten, ist WhatsApp der schnellste Weg zu Haseeb: 03224140371.", "actions": [{"label": "Auf WhatsApp schreiben", "href": WA, "external": true, "solid": true}]}, "fallback": {"text": "Entschuldigung, diese Antwort habe ich nicht. Ich kann bei Leistungen, Filmen, Preis/Bestellung und Kontakt helfen.\nFür alles andere schreiben Sie Haseeb direkt auf WhatsApp — 03224140371.", "actions": [{"label": "Auf WhatsApp schreiben", "href": WA, "external": true, "solid": true}, {"label": "Leistungen", "topic": "services"}]}}};
+  var quickI18n = {"es": {"services": "¿Qué servicios ofreces?", "films": "Muéstrame el portafolio / las películas", "price": "¿Cuál es el precio? Quiero pedir", "contact": "¿Cómo puedo contactar a Haseeb?"}, "fr": {"services": "Quels services proposez-vous ?", "films": "Montrez-moi le portfolio / les films", "price": "Quel est le prix ? Je veux commander", "contact": "Comment contacter Haseeb ?"}, "de": {"services": "Welche Leistungen bieten Sie an?", "films": "Zeigen Sie mir das Portfolio / die Filme", "price": "Was ist der Preis? Ich möchte bestellen", "contact": "Wie kann ich Haseeb kontaktieren?"}};
+  var botLabels = {"en": {"open": "Open chat with Haseeb's assistant", "close": "Close chat", "tip": "Chat with Haseeb’s assistant"}, "es": {"open": "Abrir chat con el asistente de Haseeb", "close": "Cerrar chat", "tip": "Chatear con el asistente de Haseeb"}, "fr": {"open": "Ouvrir le chat avec l’assistant de Haseeb", "close": "Fermer le chat", "tip": "Discuter avec l’assistant de Haseeb"}, "de": {"open": "Chat mit Haseebs Assistenten öffnen", "close": "Chat schließen", "tip": "Mit Haseebs Assistenten chatten"}};
+  function curLang() { var l = document.documentElement.lang; return (l === "es" || l === "fr" || l === "de") ? l : "en"; }
+  function curAnswers() { return answersI18n[curLang()] || answers; }
+  function curQuick() { return quickI18n[curLang()] || quickEcho; }
 
   var bot = document.getElementById("bot");
   var panel = document.getElementById("botPanel");
@@ -3785,17 +3657,16 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
 
   function match(text) {
     var t = " " + text.toLowerCase() + " ";
-    if (/اوتار/.test(t)) return "avatar";
-    if (/یو جی سی/.test(t)) return "ugc";
-    if (/(ڈیلیوری|ڈیڈ لائن|کتنا وقت|جلدی)/.test(t)) return "time";
-    if (/(قیمت|آرڈر|خرید|کتنے)/.test(t)) return "price";
-    if (/(رابطہ|واٹس|ای میل|نمبر|فون)/.test(t)) return "contact";
-    if (/(اوزار|سافٹ ویئر)/.test(t)) return "tools";
-    if (/(خدمت|خدمات|اشتہار|اینی میشن|ایڈیٹنگ)/.test(t)) return "services";
-    if (/(فلم|پورٹ فولیو|دستاویزی)/.test(t)) return "films";
-    if (/(کون|حسیب|موشن ڈاک|ویڈیوز گیکس|کیاس|تجربہ|لاہور|کہاں)/.test(t)) return "about";
-    if (/شکریہ/.test(t)) return "thanks";
-    if (/سلام/.test(t)) return "greeting";
+    if (/(avatar|avatares|avatare)/.test(t)) return "avatar";
+    if (/(precio|prix|preis|cuánto|cuanto|combien|wie viel|pedido|commande|bestellung|comprar|acheter|kaufen|contratar|embaucher|beauftragen)/.test(t)) return "price";
+    if (/(entrega|livraison|lieferung|fecha límite|date limite|frist|cuánto tiempo|combien de temps|wie lange|urgente|dringend)/.test(t)) return "time";
+    if (/(contacto|contact|kontakt|correo|e-mail|teléfono|téléphone|telefon|número|numéro|nummer|escribir|écrire|schreiben)/.test(t)) return "contact";
+    if (/(herramientas|outils|werkzeuge|software|logiciel)/.test(t)) return "tools";
+    if (/(servicios|services|leistungen|anuncios|publicités|anzeigen|animación|animation|edición|montage|schnitt|ofreces|proposez|bieten)/.test(t)) return "services";
+    if (/(películas|peliculas|films|filme|portafolio|portfolio|documentales|documentaires|dokumentar|trabajo|travaux|arbeiten|ver|voir|ansehen)/.test(t)) return "films";
+    if (/(quién|quien|qui|wer|sobre|à propos|über|experiencia|expérience|erfahrung|dónde|où|wo|lahore|motiondock)/.test(t)) return "about";
+    if (/(gracias|merci|danke)/.test(t)) return "thanks";
+    if (/(^|\s)(hola|bonjour|salut|hallo|guten tag)(\s|!|\.|$)/.test(t)) return "greeting";
     if (/(videos geeks|kyaas|experience|previous job|worked before|career)/.test(t)) return "about";
     if (t.indexOf("avatar") > -1) return "avatar";
     if (t.indexOf("ugc") > -1) return "ugc";
@@ -3815,7 +3686,7 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   function setOpen(open, noFocus) {
     panel.hidden = !open;
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    var lbl = isUr() ? { open: "حسیب کے اسسٹنٹ سے چیٹ کھولیں", close: "چیٹ بند کریں", tip: "حسیب کے اسسٹنٹ سے چیٹ کریں" } : { open: "Open chat with Haseeb's assistant", close: "Close chat", tip: "Chat with Haseeb’s assistant" };
+    var lbl = botLabels[curLang()];
     toggle.setAttribute("aria-label", open ? lbl.close : lbl.open);
     toggle.setAttribute("title", open ? lbl.close : lbl.tip);
     toggle.setAttribute("data-label", open ? lbl.close : lbl.tip);
@@ -3860,314 +3731,25 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
 
 <script>
 (function () {
-  var T = {
-    "HASEEB": "حسیب", "ZAHOOR": "ظہور", "Haseeb": "حسیب", "Zahoor": "ظہور",
-    "AI Video Editor · Lahore": "اے آئی ویڈیو ایڈیٹر · لاہور",
-    "About": "تعارف", "Work": "کام", "Services": "خدمات", "Contact": "رابطہ",
-    "WhatsApp": "واٹس ایپ", "LinkedIn": "لنکڈ اِن", "Instagram": "انسٹاگرام", "Email": "ای میل",
-    "Showreel": "شوریل",
-    "AI Video Editor at MotionDock · Lahore, Pakistan": "موشن ڈاک میں اے آئی ویڈیو ایڈیٹر · لاہور، پاکستان",
-    "AI Video Editor at MotionDock · Lahore": "موشن ڈاک میں اے آئی ویڈیو ایڈیٹر · لاہور",
-    "Documentary Films": "دستاویزی فلمیں", "AI Video Ads": "اے آئی ویڈیو اشتہارات",
-    "I make AI-assisted ad creatives at MotionDock in Lahore — UGC-style ads, AI avatars, AI animation and AI song ads — alongside narration-led documentary films.":
-      "میں لاہور میں موشن ڈاک میں اے آئی کی مدد سے اشتہاری ویڈیوز بناتا ہوں — یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات — اور بیانیہ پر مبنی دستاویزی فلمیں بھی۔",
-    "Watch the work": "کام دیکھیں", "Get in touch": "رابطہ کریں",
-    "Watch Showreel": "شوریل دیکھیں", "AI Video Editor": "اے آئی ویڈیو ایڈیٹر",
-    "Documentary Filmmaker": "دستاویزی فلم ساز",
-    "Documentary films": "دستاویزی فلمیں", "Documentary films · 40 videos total": "دستاویزی فلمیں · کل 40 ویڈیوز", "Core services": "بنیادی خدمات",
-    "At MotionDock since November": "نومبر سے موشن ڈاک میں",
-    "Video editor since": "ایڈیٹنگ کا آغاز", "Nov 2020": "نومبر 2020",
-    "Documentary · AI Video Ads · UGC Ads · AI Avatars · AI Animation · Short-Form Editing":
-      "دستاویزی · اے آئی ویڈیو اشتہارات · یو جی سی اشتہارات · اے آئی اوتار · اے آئی اینی میشن · شارٹ فارم ایڈیٹنگ",
-    "Lahore-based editor": "لاہور کا ایڈیٹر", "Documentary storyteller": "دستاویزی کہانی کار",
-    "Alongside that, I’m a documentary-video creator: long-form, narration-led films built scene by scene with AI visuals, a retro 35mm grade, and editing in Premiere Pro and After Effects. This site holds": "اس کے ساتھ میں دستاویزی ویڈیو تخلیق کار بھی ہوں: طویل، بیانیہ پر مبنی فلمیں جو اے آئی مناظر کے ساتھ سین بہ سین بنائی جاتی ہیں، ریٹرو 35mm گریڈ کے ساتھ، اور پریمیئر پرو اور آفٹر ایفیکٹس میں ایڈٹ کی جاتی ہیں۔ اس ویب سائٹ پر",
-    "40 videos in total": "کل 40 ویڈیوز",
-    "— 13 documentary films, 4 UGC ads, and 23 more across Cash Cow, YouTube Shorts, vlogs, talking, podcasts and documentary.": "ہیں — 13 دستاویزی فلمیں، 4 یو جی سی اشتہارات، اور کیش کاؤ، یوٹیوب شارٹس، ولاگ، ٹاکنگ، پوڈکاسٹ اور دستاویزی میں مزید 23۔",
-    "Current role": "موجودہ عہدہ", "Based in": "مقام", "Focus": "توجہ", "At MotionDock": "موشن ڈاک میں",
-    "AI Video Editor — MotionDock (since November 2026)": "اے آئی ویڈیو ایڈیٹر — موشن ڈاک (نومبر 2026 سے)",
-    "Lahore, Pakistan": "لاہور، پاکستان",
-    "AI ad creatives & documentary video": "اے آئی اشتہاری ویڈیوز اور دستاویزی ویڈیو",
-    "UGC-style ads · AI avatars · AI animation · AI song ads": "یو جی سی طرز کے اشتہارات · اے آئی اوتار · اے آئی اینی میشن · اے آئی گانے والے اشتہارات",
-    "Videos on this site": "اس ویب سائٹ پر ویڈیوز", "40 total · 13 documentary films · 4 UGC ads · 23 more": "کل 40 · 13 دستاویزی فلمیں · 4 یو جی سی اشتہارات · مزید 23",
-    "Experience": "تجربہ",
-    "Nov 2026 — Present": "نومبر 2026 — تاحال",
-    "Nov 2025 — Oct 2026": "نومبر 2025 — اکتوبر 2026",
-    "Nov 2020 — Oct 2025": "نومبر 2020 — اکتوبر 2025",
-    "MotionDock": "موشن ڈاک", "Videos Geeks": "ویڈیوز گیکس", "Kyaas Group of Companies": "کیاس گروپ آف کمپنیز",
-    "AI Video Editor · Lahore": "اے آئی ویڈیو ایڈیٹر · لاہور",
-    "Video Editor": "ویڈیو ایڈیٹر",
-    "Featured film": "نمایاں فلم", "Play the film": "فلم چلائیں",
-    "Selected work": "منتخب کام", "The full": "مکمل", "reel": "ریل", "Documentary": "دستاویزی", "Films": "فلمیں",
-    "Oryx Series": "اوریکس سیریز", "Ancient Tools Series": "قدیم اوزار سیریز", "Python Series": "اژدھا سیریز", "Explore All": "سب دیکھیں",
-    "Scroll row back": "قطار پیچھے کریں", "Scroll row forward": "قطار آگے کریں",
-    "From desert ecology and ancient engineering to Florida wetlands — each film is built around a clear story. Tap any film to play it.":
-      "صحرائی ماحولیات اور قدیم انجینئرنگ سے فلوریڈا کی دلدلی زمینوں تک — ہر فلم ایک واضح کہانی کے گرد بنی ہے۔ چلانے کے لیے کسی بھی فلم پر ٹیپ کریں۔",
-    "13 documentary films · 40 videos total": "13 دستاویزی فلمیں · کل 40 ویڈیوز", "Film": "فلم",
-    "Oryx / Chapter 01": "اوریکس / باب 01", "Oryx / Chapter 02": "اوریکس / باب 02",
-    "Oryx / Chapter 03": "اوریکس / باب 03", "Oryx / Chapter 04": "اوریکس / باب 04",
-    "Oryx / Chapter 05": "اوریکس / باب 05", "Oryx / Chapter 06": "اوریکس / باب 06",
-    "Ancient tools / Chapter 01": "قدیم اوزار / باب 01", "Ancient tools / Chapter 02": "قدیم اوزار / باب 02",
-    "Ancient tools / Chapter 03": "قدیم اوزار / باب 03", "Ancient tools / Chapter 04": "قدیم اوزار / باب 04",
-    "Florida pythons / Chapter 01": "فلوریڈا کے اژدھے / باب 01", "Florida pythons / Chapter 02": "فلوریڈا کے اژدھے / باب 02",
-    "Daintree finale": "ڈینٹری فائنل",
-    "Acclimatization societies, runaway rabbits, imported starlings, and the myths that followed.":
-      "ہم آہنگی سوسائٹیاں، بھاگتے خرگوش، درآمد شدہ مینا پرندے، اور ان کے بعد پھیلنے والے افسانے۔",
-    "From an 1856 Texas landing to Beale’s caravan, the Civil War, circuses, and the Red Ghost legend.":
-      "1856 میں ٹیکساس آمد سے بیل کے قافلے، خانہ جنگی، سرکس اور ریڈ گھوسٹ کی داستان تک۔",
-    "Hibben’s Chihuahuan “empty room,” exotic game, and the capture and release of 95 oryx.":
-      "ہبن کا چیہواہوا کا ”خالی کمرہ“، غیر ملکی شکار، اور 95 اوریکس کی پکڑ اور رہائی۔",
-    "Sandia Man, disputed evidence, NMSU researchers, and three predictions put to the test.":
-      "سینڈیا مین، متنازع شواہد، این ایم ایس یو کے محققین، اور آزمائش پر رکھی گئی تین پیش گوئیاں۔",
-    "Desert heat, water from food, a brain-cooling system, and an animal engineered to persist.":
-      "صحرا کی گرمی، خوراک سے پانی، دماغ کو ٹھنڈا رکھنے کا نظام، اور بقا کے لیے بنایا گیا جانور۔",
-    "African pack hunters, one mountain lion, and a protected herd that surged to 6,000.":
-      "افریقی جھنڈ میں شکار کرنے والے، ایک پہاڑی شیر، اور محفوظ ریوڑ جو بڑھ کر 6,000 ہو گیا۔",
-    "Petrie’s arrival, theodolite surveys, saw cuts, tube-drill rings, and diorite fragments.":
-      "پیٹری کی آمد، تھیوڈولائٹ سروے، آری کے کٹاؤ، ٹیوب ڈرل کے حلقے، اور ڈائیورائٹ کے ٹکڑے۔",
-    "A pink granite core, a spiral groove through quartz, and an ancient-versus-modern cutting puzzle.":
-      "گلابی گرینائٹ کا کور، کوارٹز میں گھومتا ہوا نالی نما نشان، اور قدیم بمقابلہ جدید کٹائی کی پہیلی۔",
-    "Hieroglyph walls, the U24 drill sign, Old Kingdom workshops, and a crew-sized rig.":
-      "تصویری خط کی دیواریں، U24 ڈرل کی علامت، قدیم سلطنت کی ورکشاپیں، اور عملے کے سائز کا رگ۔",
-    "Copper, water and sand; Petrie’s rebuttal; and a 1983 laboratory test at Stony Brook.":
-      "تانبا، پانی اور ریت؛ پیٹری کا جواب؛ اور اسٹونی بروک میں 1983 کا لیبارٹری تجربہ۔",
-    "The documentary opener to an investigation into what is killing Florida’s giant pythons.":
-      "فلوریڈا کے دیوہیکل اژدھوں کو مارنے والی چیز کی تحقیقات کا دستاویزی آغاز۔",
-    "Alligators and other native predators begin to turn the pressure back on the invasive snakes.":
-      "مگرمچھ اور دیگر مقامی شکاری حملہ آور سانپوں پر دباؤ واپس ڈالنا شروع کر دیتے ہیں۔",
-    "A four-minute finale tracing the Daintree images and the expert reactions they triggered.":
-      "چار منٹ کا فائنل جو ڈینٹری تصاویر اور ان پر ماہرین کے ردعمل کا سراغ لگاتا ہے۔",
-    "The African Animal America Released Into the Desert Changed Everything":
-      "وہ افریقی جانور جسے امریکا نے صحرا میں چھوڑا اور سب کچھ بدل گیا",
-    "Scientists Believe They Found the Ancient Tool That Shaped Egypt’s Hardest Stone":
-      "سائنس دانوں کا خیال ہے کہ انہوں نے مصر کے سخت ترین پتھر کو تراشنے والا قدیم اوزار ڈھونڈ لیا ہے",
-    "What’s Killing Florida’s Giant Pythons? Scientists Finally Have the Answer":
-      "فلوریڈا کے دیوہیکل اژدھوں کو کیا مار رہا ہے؟ سائنس دانوں کو آخرکار جواب مل گیا",
-    "The Viral Photos of Australia’s Largest Python Left Experts Speechless":
-      "آسٹریلیا کے سب سے بڑے اژدھے کی وائرل تصاویر نے ماہرین کو حیران کر دیا",
-    "Full film.": "مکمل فلم۔",
-    "Five-second visual excerpt. The finished film uses narration only, with no music or sound effects.":
-      "پانچ سیکنڈ کا بصری اقتباس۔ مکمل فلم میں صرف بیانیہ ہے، موسیقی یا صوتی اثرات کے بغیر۔",
-    "The visual language": "بصری زبان", "Retro texture": "ریٹرو ساخت", "Modern tools": "جدید اوزار",
-    "AI visuals grounded in place, movement and voice, edited for the phone screen.":
-      "اے آئی مناظر جگہ، حرکت اور آواز سے جڑے رہتے ہیں، اور ایڈٹ فون اسکرین کے لیے ہوتا ہے۔",
-    "Narration first": "پہلے بیانیہ",
-    "Narration only — visuals follow the spoken story, with no music or sound effects.":
-      "صرف بیانیہ — مناظر بولی گئی کہانی کی پیروی کرتے ہیں، موسیقی یا صوتی اثرات کے بغیر۔",
-    "35mm travel-documentary grade": "35mm سفری دستاویزی گریڈ",
-    "Subtle grain, desaturated color, soft backgrounds and naturally imperfect frames.":
-      "ہلکی گرین، مدھم رنگ، نرم پس منظر اور قدرتی طور پر نامکمل فریم۔",
-    "Handheld at 60fps": "60fps پر ہاتھ سے فلم بندی",
-    "Measured camera movement gives generated scenes a tactile, observed quality.":
-      "نپی تلی کیمرہ حرکت پیدا کردہ مناظر کو محسوس ہونے والی، مشاہداتی کیفیت دیتی ہے۔",
-    "What I": "میں کیا", "make": "بناتا ہوں",
-    "Documentary videos": "دستاویزی ویڈیوز",
-    "Narration-led documentary chapters with AI-generated visuals and a retro travel-documentary grade.":
-      "اے آئی سے بنے مناظر اور ریٹرو سفری دستاویزی گریڈ کے ساتھ بیانیہ پر مبنی دستاویزی ابواب۔",
-    "AI video ads": "اے آئی ویڈیو اشتہارات",
-    "AI-assisted ad creatives built around a clear hook, story and call to action.":
-      "واضح ہک، کہانی اور کال ٹو ایکشن کے گرد بنائی گئی اے آئی اشتہاری ویڈیوز۔",
-    "UGC ads": "یو جی سی اشتہارات",
-    "Creator-style vertical ads, framed and cut like organic posts.":
-      "تخلیق کار کے انداز کے عمودی اشتہارات، عام پوسٹس کی طرح فلمائے اور کاٹے گئے۔",
-    "Short-form editing": "شارٹ فارم ایڈیٹنگ",
-    "Tight, fast-paced edits shaped for short-form viewing.":
-      "مختصر ویڈیو دیکھنے کے لیے تیز رفتار، چست ایڈٹس۔",
-    "AI avatar videos": "اے آئی اوتار ویڈیوز",
-    "Avatar-led videos for ads, explainers and product storytelling.":
-      "اشتہارات، وضاحتوں اور پروڈکٹ کہانی کے لیے اوتار پر مبنی ویڈیوز۔",
-    "AI animation & song ads": "اے آئی اینی میشن اور گانے والے اشتہارات",
-    "Animated scenes and lyric-led song ads cut to the beat.":
-      "دھن کے ساتھ کٹے ہوئے اینی میٹڈ مناظر اور بولوں پر مبنی گانے والے اشتہارات۔",
-    "Tools I work with": "اوزار جن کے ساتھ میں کام کرتا ہوں",
-    "Editing in Premiere Pro and After Effects, with AI video generation across the tools below.":
-      "پریمیئر پرو اور آفٹر ایفیکٹس میں ایڈیٹنگ، اور نیچے دیے گئے اوزاروں سے اے آئی ویڈیو جنریشن۔",
-    "Let’s shape": "آئیے اگلی", "the next": "کہانی", "story": "بنائیں",
-    "Documentary videos, AI video ads, UGC ads, short-form editing and AI avatar videos — from Lahore, Pakistan. Reach me on WhatsApp, email, Instagram or LinkedIn.":
-      "دستاویزی ویڈیوز، اے آئی ویڈیو اشتہارات، یو جی سی اشتہارات، شارٹ فارم ایڈیٹنگ اور اے آئی اوتار ویڈیوز — لاہور، پاکستان سے۔ واٹس ایپ، ای میل، انسٹاگرام یا لنکڈ اِن پر رابطہ کریں۔",
-    "Name": "نام", "Role": "عہدہ", "Location": "مقام", "Phone / WhatsApp": "فون / واٹس ایپ",
-    "Haseeb Zahoor": "حسیب ظہور",
-    "AI Video Editor at MotionDock": "موشن ڈاک میں اے آئی ویڈیو ایڈیٹر",
-    "LinkedIn — Haseeb Zahoor": "لنکڈ اِن — حسیب ظہور",
-    "Haseeb Zahoor · AI Video Editor at MotionDock · Lahore, Pakistan":
-      "حسیب ظہور · موشن ڈاک میں اے آئی ویڈیو ایڈیٹر · لاہور، پاکستان",
-    "Selected work 2026": "منتخب کام 2026",
-    "Haseeb’s Assistant": "حسیب کا اسسٹنٹ",
-    "Portfolio / Films": "پورٹ فولیو / فلمیں", "Price / Order": "قیمت / آرڈر",
-    "Blog": "بلاگ",
-    "Cash Cow": "کیش کاؤ", "Cash Cow Videos": "کیش کاؤ ویڈیوز", "Videos": "ویڈیوز", "YouTube": "یوٹیوب",
-    "Back to Home": "ہوم پر واپس", "View all posts": "تمام پوسٹس دیکھیں",
-    "Looking for the channel work?": "چینل کا کام دیکھنا ہے؟",
-    "Faceless, narration-led documentary videos made for YouTube cash-cow channels — researched stories, AI visuals and a retro documentary grade, edited end to end. Videos here are grouped by channel name.":
-      "یوٹیوب کیش کاؤ چینلز کے لیے بنائی گئی بغیر چہرے والی، بیانیہ پر مبنی دستاویزی ویڈیوز — تحقیق شدہ کہانیاں، اے آئی مناظر اور ریٹرو دستاویزی گریڈ، شروع سے آخر تک ایڈٹ شدہ۔ یہاں ویڈیوز چینل کے نام کے مطابق گروپ کی گئی ہیں۔",
-    "YouTube · @TheSweetSpot12 · 2 videos": "یوٹیوب · @TheSweetSpot12 · 2 ویڈیوز",
-    "YouTube · @thebrilliantarmy · 10 videos": "یوٹیوب · @thebrilliantarmy · 10 ویڈیوز",
-    "Visit channel": "چینل دیکھیں",
-    "Watch on YouTube": "یوٹیوب پر دیکھیں",
-    "Google Drive · 4 videos": "گوگل ڈرائیو · 4 ویڈیوز",
-    "Google Drive · 1 video": "گوگل ڈرائیو · 1 ویڈیو",
-    "Google Drive · 3 videos": "گوگل ڈرائیو · 3 ویڈیوز",
-    "Vlogs": "ولاگز", "Talking": "ٹاکنگ", "Podcasts": "پوڈکاسٹس", "Documentary": "دستاویزی",
-    "YouTube Shorts": "یوٹیوب شارٹس", "Shorts": "شارٹس", "Vertical documentary": "عمودی دستاویزی",
-    "Vertical · 1 video": "عمودی · 1 ویڈیو", "Vertical short": "عمودی شارٹ",
-    "Vertical documentary shorts made for YouTube — a full story, hook to finish, in under a minute. Tap the video to play it with sound.":
-      "یوٹیوب کے لیے بنائی گئی عمودی دستاویزی شارٹس — مکمل کہانی، شروع سے آخر تک، ایک منٹ سے بھی کم میں۔ آواز کے ساتھ چلانے کے لیے ویڈیو پر ٹیپ کریں۔",
-    "The sprint rivalry, told as a one-minute documentary short.":
-      "دوڑ کی رقابت، ایک منٹ کی دستاویزی شارٹ کے انداز میں۔",
-    "Open folder": "فولڈر کھولیں",
-    "CashCow Drive": "کیش کاؤ ڈرائیو", "CashCow": "کیش کاؤ", "Drive": "ڈرائیو",
-    "Google Drive": "گوگل ڈرائیو", "Video Categories": "ویڈیو کیٹیگریز",
-    "Video categories": "ویڈیو کیٹیگریز", "Video": "ویڈیو", "Categories": "کیٹیگریز",
-    "Every kind of video work has its own page — YouTube cash cow, YouTube Shorts, vlogs, talking, podcasts and documentary. Tap a button to open that page.":
-      "ہر قسم کے ویڈیو کام کا اپنا صفحہ ہے — یوٹیوب کیش کاؤ، یوٹیوب شارٹس، ولاگز، ٹاکنگ، پوڈکاسٹس اور دستاویزی۔ صفحہ کھولنے کے لیے بٹن دبائیں۔",
-    "12 videos": "12 ویڈیوز", "23 videos · 40 total on site": "23 ویڈیوز · سائٹ پر کل 40", "4 videos": "4 ویڈیوز",
-    "3 videos": "3 ویڈیوز", "1 video": "1 ویڈیو",
-    "Cash-cow videos from the CashCow Drive folder — faceless, narration-led stories edited end to end.":
-      "کیش کاؤ ڈرائیو فولڈر کی کیش کاؤ ویڈیوز — بغیر چہرے والی، بیانیہ پر مبنی کہانیاں، شروع سے آخر تک ایڈٹ شدہ۔",
-    "Vlog videos edited end to end — pacing, cuts and colour, ready to publish.":
-      "ولاگز ویڈیوز شروع سے آخر تک ایڈٹ شدہ — رفتار، کٹس اور رنگ، شائع کرنے کے لیے تیار۔",
-    "Talking-head videos edited for clarity and pace — clean cuts and a tight delivery.":
-      "ٹاکنگ ویڈیوز وضاحت اور رفتار کے لیے ایڈٹ شدہ — صاف کٹس اور مضبوط پیشکش۔",
-    "Podcast episodes edited end to end — clean audio, tight pacing, ready to publish.":
-      "پوڈکاسٹ اقساط شروع سے آخر تک ایڈٹ شدہ — صاف آواز، مضبوط رفتار، شائع کرنے کے لیے تیار۔",
-    "Documentary videos edited end to end — researched stories, narration-led pacing and a retro documentary grade.":
-      "دستاویزی ویڈیوز شروع سے آخر تک ایڈٹ شدہ — تحقیق شدہ کہانیاں، بیانیہ پر مبنی رفتار اور ریٹرو دستاویزی گریڈ۔",
-    "Want a video like this for your channel?": "اپنے چینل کے لیے ایسی ویڈیو چاہیے؟",
-    "Watch on Google Drive": "گوگل ڈرائیو پر دیکھیں",
-    "Want a cash-cow video for your channel?": "اپنے چینل کے لیے کیش کاؤ ویڈیو چاہیے؟",
-    "Message on WhatsApp": "واٹس ایپ پر رابطہ کریں",
-    "Notes from": "ایڈٹ روم سے", "the edit room": "نوٹس",
-    "Short notes on AI video tools, documentary craft and ad editing — how the films and ads actually get made.":
-      "اے آئی ویڈیو اوزاروں، دستاویزی فن اور اشتہاری ایڈیٹنگ پر مختصر نوٹس — فلمیں اور اشتہارات اصل میں کیسے بنتے ہیں۔",
-    "Short notes on AI video tools, documentary craft and ad editing — how the work on this page actually gets made.":
-      "اے آئی ویڈیو اوزاروں، دستاویزی فن اور اشتہاری ایڈیٹنگ پر مختصر نوٹس — اس صفحے کا کام اصل میں کیسے بنتا ہے۔",
-    "4 posts": "4 پوسٹس", "Read the post": "پوسٹ پڑھیں",
-    "Documentary craft": "دستاویزی فن", "AI avatars": "اے آئی اوتار", "Tools": "اوزار",
-    "26 December 2026": "26 دسمبر 2026", "20 December 2026": "20 دسمبر 2026",
-    "13 December 2026": "13 دسمبر 2026", "6 December 2026": "6 دسمبر 2026",
-    "4 min read": "4 منٹ مطالعہ", "3 min read": "3 منٹ مطالعہ",
-    "How I Build a Documentary Scene with AI": "میں اے آئی سے دستاویزی سین کیسے بناتا ہوں",
-    "Narration first, one scene per line, then a retro 35mm grade in Premiere Pro and After Effects — the workflow behind my documentary films.":
-      "پہلے بیانیہ، ہر سطر کے لیے ایک سین، پھر پریمیئر پرو اور آفٹر ایفیکٹس میں ریٹرو 35mm گریڈ — میری دستاویزی فلموں کے پیچھے کا ورک فلو۔",
-    "UGC Ads That Don’t Feel Like Ads": "یو جی سی اشتہارات جو اشتہار محسوس نہ ہوں",
-    "Phone-first framing, a hook in the first seconds, and a native, creator-style feel — what makes a UGC ad belong in the feed.":
-      "فون کے لیے فریمنگ، پہلے سیکنڈوں میں ہک، اور قدرتی تخلیق کار والا انداز — یو جی سی اشتہار فیڈ کا حصہ کیسے بنتا ہے۔",
-    "AI Avatars for Brands: When They Work": "برانڈز کے لیے اے آئی اوتار: کب کارآمد ہوتے ہیں",
-    "Explainers, product storytelling and a consistent face for repeat content — where AI avatars earn their place, and where they don’t.":
-      "وضاحتیں، پروڈکٹ کہانی اور بار بار کے مواد کے لیے ایک مستقل چہرہ — اے آئی اوتار کہاں جگہ بناتے ہیں اور کہاں نہیں۔",
-    "My AI Video Toolkit in 2026": "2026 میں میرے اے آئی ویڈیو اوزار",
-    "Google Flow, Higgsfield, Kling and Seedance for generation; Premiere Pro and After Effects for the edit. What each tool is actually for.":
-      "جنریشن کے لیے گوگل فلو، ہگزفیلڈ، کلنگ اور سیڈانس؛ ایڈٹ کے لیے پریمیئر پرو اور آفٹر ایفیکٹس۔ ہر اوزار اصل میں کس کام کا ہے۔",
-    "UGC": "یو جی سی", "Ads": "اشتہارات", "Short-form ads": "شارٹ فارم اشتہارات",
-    "Creator-style, phone-first ads made to feel native in the feed. Tap any video to play it with sound.":
-      "تخلیق کار کے انداز کے، فون کے لیے بنے اشتہارات جو فیڈ میں قدرتی لگیں۔ آواز کے ساتھ چلانے کے لیے کسی بھی ویڈیو پر ٹیپ کریں۔",
-    "4 videos": "4 ویڈیوز", "Vertical ad": "عمودی اشتہار", "Play with sound": "آواز کے ساتھ چلائیں",
-    "UGC Ad 01": "یو جی سی اشتہار 01", "UGC Ad 02": "یو جی سی اشتہار 02",
-    "UGC Ad 03": "یو جی سی اشتہار 03", "UGC Ad 04": "یو جی سی اشتہار 04",
-    "Color grade": "رنگ گریڈ", "Before": "پہلے", "/ After": "/ بعد", "After": "بعد",
-    "One frame, two looks. Drag the handle to see what the grade does to a documentary scene.":
-      "ایک فریم، دو انداز۔ دستاویزی سین پر گریڈ کا اثر دیکھنے کے لیے ہینڈل کو کھینچیں۔",
-    "Drag to compare": "موازنہ کے لیے کھینچیں",
-    "Ungraded": "بغیر گریڈ", "35mm grade": "35mm گریڈ",
-    "Grade demonstration on a documentary frame": "دستاویزی فریم پر گریڈ کا مظاہرہ",
-    "— “A World Without Killers.” The flat, washed-out side simulates ungraded footage; the graded side carries the retro 35mm documentary grade: subtle grain, a muted palette and warm golden-hour contrast.":
-      "— ”قاتلوں کے بغیر دنیا“۔ مدھم، پھیکا رخ بغیر گریڈ والی فوٹیج کی نقل ہے؛ گریڈ والا رخ ریٹرو 35mm دستاویزی گریڈ لیے ہوئے ہے: ہلکی گرین، مدھم رنگ اور گرم سنہری وقت کا کنٹراسٹ۔",
-    "Retro 35mm grade": "ریٹرو 35mm گریڈ", "Subtle grain": "ہلکی گرین", "Muted palette": "مدھم رنگ",
-    "Ask a question": "سوال پوچھیں", "Send": "بھیجیں"
-  };
-  window.__tUr = T;
-
-  var A = {
-    "Haseeb Zahoor — home": "حسیب ظہور — ہوم",
-    "Scroll row back": "قطار پیچھے کریں", "Scroll row forward": "قطار آگے کریں",
-    "Page sections": "صفحے کے حصے",
-    "Showreel — play A World Without Killers, oryx herd crossing an open desert plain at golden hour":
-      "شوریل — A World Without Killers چلائیں، سنہری وقت میں کھلے صحرا کو عبور کرتا اوریکس کا ریوڑ",
-    "Showreel — play A World Without Killers": "شوریل — A World Without Killers چلائیں",
-    "Showreel — play The Drill in the Word for Skill": "شوریل — The Drill in the Word for Skill چلائیں",
-    "Showreel — play Florida’s Giant Pythons": "شوریل — Florida’s Giant Pythons چلائیں",
-    "Showreel — play Australia’s Largest Python": "شوریل — Australia’s Largest Python چلائیں",
-    "Showreel — play The Gardeners of the World": "شوریل — The Gardeners of the World چلائیں",
-    "Portfolio summary": "پورٹ فولیو کا خلاصہ",
-    "Haseeb Zahoor on social media": "سوشل میڈیا پر حسیب ظہور",
-    "Haseeb Zahoor contact details": "حسیب ظہور کے رابطے کی تفصیلات",
-    "Tools": "اوزار",
-    "Before and after comparison slider": "پہلے اور بعد کے موازنے کا سلائیڈر",
-    "Play UGC Ad 01 with sound": "یو جی سی اشتہار 01 آواز کے ساتھ چلائیں",
-    "Play UGC Ad 02 with sound": "یو جی سی اشتہار 02 آواز کے ساتھ چلائیں",
-    "Play UGC Ad 03 with sound": "یو جی سی اشتہار 03 آواز کے ساتھ چلائیں",
-    "Play UGC Ad 04 with sound": "یو جی سی اشتہار 04 آواز کے ساتھ چلائیں",
-    "UGC Ad 01": "یو جی سی اشتہار 01", "UGC Ad 02": "یو جی سی اشتہار 02",
-    "UGC Ad 03": "یو جی سی اشتہار 03", "UGC Ad 04": "یو جی سی اشتہار 04",
-    "Close video": "ویڈیو بند کریں",
-    "Close post": "پوسٹ بند کریں",
-    "Close chat": "چیٹ بند کریں",
-    "Chat with Haseeb's assistant": "حسیب کے اسسٹنٹ سے چیٹ کریں",
-    "Quick questions": "فوری سوالات",
-    "Ask about services, films, price…": "سوال پوچھیں…",
-    "WhatsApp — 03224140371": "واٹس ایپ — 03224140371",
-    "WhatsApp · 03224140371": "واٹس ایپ · 03224140371",
-    "LinkedIn — Haseeb Zahoor": "لنکڈ اِن — حسیب ظہور",
-    "LinkedIn · Haseeb Zahoor": "لنکڈ اِن · حسیب ظہور",
-    "Instagram — @haseebzahoorofficial": "انسٹاگرام — @haseebzahoorofficial",
-    "Instagram · @haseebzahoorofficial": "انسٹاگرام · @haseebzahoorofficial",
-    "Email — Mianji315@gmail.com": "ای میل — Mianji315@gmail.com",
-    "Email · Mianji315@gmail.com": "ای میل · Mianji315@gmail.com",
-    "WhatsApp": "واٹس ایپ", "LinkedIn": "لنکڈ اِن", "Instagram": "انسٹاگرام", "Email": "ای میل"
-  };
+  var TEXT = {"es": {"AI Video Editor · Lahore": "Editor de video con IA · Lahore", "About": "Sobre mí", "Work": "Trabajo", "Services": "Servicios", "Contact": "Contacto", "Email": "Correo", "Showreel": "Showreel", "AI Video Editor at MotionDock · Lahore, Pakistan": "Editor de video con IA en MotionDock · Lahore, Pakistán", "AI Video Editor at MotionDock · Lahore": "Editor de video con IA en MotionDock · Lahore", "Documentary Films": "Películas documentales", "AI Video Ads": "Anuncios de video con IA", "I make AI-assisted ad creatives at MotionDock in Lahore — UGC-style ads, AI avatars, AI animation and AI song ads — alongside narration-led documentary films.": "Creo anuncios asistidos por IA en MotionDock, en Lahore — anuncios estilo UGC, avatares con IA, animación con IA y anuncios musicales con IA — junto a películas documentales guiadas por la narración.", "Watch the work": "Ver el trabajo", "Get in touch": "Contactar", "Watch Showreel": "Ver showreel", "AI Video Editor": "Editor de video con IA", "Documentary Filmmaker": "Cineasta documental", "Documentary films": "Películas documentales", "Documentary films · 40 videos total": "Películas documentales · 40 videos en total", "Core services": "Servicios principales", "Video editor since": "Editor de video desde", "Nov 2020": "nov. 2020", "Videos": "Videos", "Documentary · AI Video Ads · UGC Ads · AI Avatars · AI Animation · Short-Form Editing": "Documentales · Anuncios de video con IA · Anuncios UGC · Avatares con IA · Animación con IA · Edición de formato corto", "Lahore-based editor": "Editor en Lahore", "Documentary storyteller": "Narrador documental", "Alongside that, I’m a documentary-video creator: long-form, narration-led films built scene by scene with AI visuals, a retro 35mm grade, and editing in Premiere Pro and After Effects. This site holds": "Además, soy creador de videos documentales: películas largas guiadas por la narración, construidas escena a escena con imágenes de IA, una gradación retro de 35 mm y edición en Premiere Pro y After Effects. Este sitio reúne", "40 videos in total": "40 videos en total", "— 13 documentary films, 4 UGC ads, and 23 more across Cash Cow, YouTube Shorts, vlogs, talking, podcasts and documentary.": "— 13 películas documentales, 4 anuncios UGC y 23 más entre Cash Cow, YouTube Shorts, vlogs, talking, podcasts y documentales.", "Current role": "Puesto actual", "Based in": "Ubicación", "Focus": "Enfoque", "At MotionDock": "En MotionDock", "AI Video Editor — MotionDock (since November 2026)": "Editor de video con IA — MotionDock (desde noviembre de 2026)", "Lahore, Pakistan": "Lahore, Pakistán", "AI ad creatives & documentary video": "Anuncios con IA y video documental", "UGC-style ads · AI avatars · AI animation · AI song ads": "Anuncios estilo UGC · Avatares con IA · Animación con IA · Anuncios musicales con IA", "Videos on this site": "Videos en este sitio", "40 total · 13 documentary films · 4 UGC ads · 23 more": "40 en total · 13 películas documentales · 4 anuncios UGC · 23 más", "Experience": "Experiencia", "Nov 2026 — Present": "nov. 2026 — Actualidad", "Nov 2025 — Oct 2026": "nov. 2025 — oct. 2026", "Nov 2020 — Oct 2025": "nov. 2020 — oct. 2025", "Video Editor": "Editor de video", "Featured film": "Película destacada", "Play the film": "Reproducir la película", "Selected work": "Trabajo seleccionado", "Documentary": "Películas", "Films": "documentales", "Oryx Series": "Serie Oryx", "Ancient Tools Series": "Serie de herramientas antiguas", "Python Series": "Serie Pitones", "Programme Strand": "Sección del programa", "From desert ecology and ancient engineering to Florida wetlands — each film is built around a clear story. Tap any film to play it.": "De la ecología del desierto y la ingeniería antigua a los humedales de Florida: cada película se construye en torno a una historia clara. Toca cualquier película para reproducirla.", "13 documentary films · 40 videos total": "13 películas documentales · 40 videos en total", "Film": "Película", "Full film.": "Película completa.", "Five-second visual excerpt. The finished film uses narration only, with no music or sound effects.": "Extracto visual de cinco segundos. La película terminada usa solo narración, sin música ni efectos de sonido.", "Oryx / Chapter 01": "Oryx / Capítulo 01", "Oryx / Chapter 02": "Oryx / Capítulo 02", "Oryx / Chapter 03": "Oryx / Capítulo 03", "Oryx / Chapter 04": "Oryx / Capítulo 04", "Oryx / Chapter 05": "Oryx / Capítulo 05", "Oryx / Chapter 06": "Oryx / Capítulo 06", "Ancient tools / Chapter 01": "Herramientas antiguas / Capítulo 01", "Ancient tools / Chapter 02": "Herramientas antiguas / Capítulo 02", "Ancient tools / Chapter 03": "Herramientas antiguas / Capítulo 03", "Ancient tools / Chapter 04": "Herramientas antiguas / Capítulo 04", "Florida pythons / Chapter 01": "Pitones de Florida / Capítulo 01", "Florida pythons / Chapter 02": "Pitones de Florida / Capítulo 02", "Daintree finale": "Final de Daintree", "Acclimatization societies, runaway rabbits, imported starlings, and the myths that followed.": "Sociedades de aclimatación, conejos fugados, estorninos importados y los mitos que siguieron.", "From an 1856 Texas landing to Beale’s caravan, the Civil War, circuses, and the Red Ghost legend.": "Desde un desembarco en Texas en 1856 hasta la caravana de Beale, la Guerra Civil, los circos y la leyenda del Fantasma Rojo.", "Hibben’s Chihuahuan “empty room,” exotic game, and the capture and release of 95 oryx.": "La «habitación vacía» de Hibben en Chihuahua, la caza exótica y la captura y liberación de 95 órix.", "Sandia Man, disputed evidence, NMSU researchers, and three predictions put to the test.": "El Hombre de Sandia, pruebas disputadas, investigadores de la NMSU y tres predicciones puestas a prueba.", "Desert heat, water from food, a brain-cooling system, and an animal engineered to persist.": "Calor del desierto, agua de los alimentos, un sistema para enfriar el cerebro y un animal diseñado para persistir.", "African pack hunters, one mountain lion, and a protected herd that surged to 6,000.": "Cazadores africanos en manada, un puma y una manada protegida que creció hasta 6.000.", "Petrie’s arrival, theodolite surveys, saw cuts, tube-drill rings, and diorite fragments.": "La llegada de Petrie, levantamientos con teodolito, cortes de sierra, anillos de taladro tubular y fragmentos de diorita.", "A pink granite core, a spiral groove through quartz, and an ancient-versus-modern cutting puzzle.": "Un núcleo de granito rosa, una ranura en espiral a través del cuarzo y un enigma de corte antiguo contra moderno.", "Hieroglyph walls, the U24 drill sign, Old Kingdom workshops, and a crew-sized rig.": "Muros de jeroglíficos, el signo del taladro U24, talleres del Reino Antiguo y un equipo del tamaño de una cuadrilla.", "Copper, water and sand; Petrie’s rebuttal; and a 1983 laboratory test at Stony Brook.": "Cobre, agua y arena; la réplica de Petrie; y una prueba de laboratorio de 1983 en Stony Brook.", "The documentary opener to an investigation into what is killing Florida’s giant pythons.": "La apertura documental de una investigación sobre qué está matando a las pitones gigantes de Florida.", "Alligators and other native predators begin to turn the pressure back on the invasive snakes.": "Los caimanes y otros depredadores nativos empiezan a devolver la presión a las serpientes invasoras.", "A four-minute finale tracing the Daintree images and the expert reactions they triggered.": "Un final de cuatro minutos que sigue las imágenes de Daintree y las reacciones de los expertos que provocaron.", "The visual language": "El lenguaje visual", "Retro texture": "Textura retro", "Modern tools": "Herramientas modernas", "AI visuals grounded in place, movement and voice, edited for the phone screen.": "Imágenes de IA arraigadas en el lugar, el movimiento y la voz, editadas para la pantalla del teléfono.", "Narration first": "Primero la narración", "Narration only — visuals follow the spoken story, with no music or sound effects.": "Solo narración: las imágenes siguen la historia hablada, sin música ni efectos de sonido.", "35mm travel-documentary grade": "Gradación de documental de viaje de 35 mm", "Subtle grain, desaturated color, soft backgrounds and naturally imperfect frames.": "Grano sutil, color desaturado, fondos suaves y encuadres naturalmente imperfectos.", "Handheld at 60fps": "Cámara en mano a 60 fps", "Measured camera movement gives generated scenes a tactile, observed quality.": "El movimiento medido de la cámara da a las escenas generadas una cualidad táctil y observada.", "What I": "Lo que", "make": "creo", "Documentary videos": "Videos documentales", "Narration-led documentary chapters with AI-generated visuals and a retro travel-documentary grade.": "Capítulos documentales guiados por la narración, con imágenes generadas por IA y una gradación retro de documental de viaje.", "AI video ads": "Anuncios de video con IA", "AI-assisted ad creatives built around a clear hook, story and call to action.": "Anuncios asistidos por IA construidos en torno a un gancho claro, una historia y una llamada a la acción.", "UGC ads": "Anuncios UGC", "Creator-style vertical ads, framed and cut like organic posts.": "Anuncios verticales estilo creador, encuadrados y cortados como publicaciones orgánicas.", "Short-form editing": "Edición de formato corto", "Tight, fast-paced edits shaped for short-form viewing.": "Ediciones ajustadas y de ritmo rápido, pensadas para ver en formato corto.", "AI avatar videos": "Videos con avatares de IA", "Avatar-led videos for ads, explainers and product storytelling.": "Videos presentados por avatares para anuncios, explicaciones y narrativa de producto.", "AI animation & song ads": "Animación con IA y anuncios musicales", "Animated scenes and lyric-led song ads cut to the beat.": "Escenas animadas y anuncios musicales guiados por la letra, cortados al ritmo.", "Tools I work with": "Herramientas con las que trabajo", "Editing in Premiere Pro and After Effects, with AI video generation across the tools below.": "Edición en Premiere Pro y After Effects, con generación de video con IA en las herramientas siguientes.", "Let’s shape": "Demos forma a", "the next": "la próxima", "story": "historia", "Documentary videos, AI video ads, UGC ads, short-form editing and AI avatar videos — from Lahore, Pakistan. Reach me on WhatsApp, email, Instagram or LinkedIn.": "Videos documentales, anuncios de video con IA, anuncios UGC, edición de formato corto y videos con avatares de IA, desde Lahore, Pakistán. Escríbeme por WhatsApp, correo, Instagram o LinkedIn.", "Name": "Nombre", "Role": "Puesto", "Location": "Ubicación", "Phone / WhatsApp": "Teléfono / WhatsApp", "AI Video Editor at MotionDock": "Editor de video con IA en MotionDock", "LinkedIn — Haseeb Zahoor": "LinkedIn — Haseeb Zahoor", "Haseeb Zahoor · AI Video Editor at MotionDock · Lahore, Pakistan": "Haseeb Zahoor · Editor de video con IA en MotionDock · Lahore, Pakistán", "Selected work 2026": "Trabajo seleccionado 2026", "Haseeb’s Assistant": "Asistente de Haseeb", "Portfolio / Films": "Portafolio / Películas", "Price / Order": "Precio / Pedido", "Ask a question": "Haz una pregunta", "Send": "Enviar", "Blog": "Blog", "Cash Cow": "Cash Cow", "Cash Cow Videos": "Videos Cash Cow", "Back to Home": "Volver al inicio", "View all posts": "Ver todas las entradas", "Looking for the channel work?": "¿Buscas el trabajo de canales?", "Faceless, narration-led documentary videos made for YouTube cash-cow channels — researched stories, AI visuals and a retro documentary grade, edited end to end. Videos here are grouped by channel name.": "Videos documentales sin rostro, guiados por la narración, hechos para canales cash-cow de YouTube: historias investigadas, imágenes de IA y una gradación documental retro, editados de principio a fin. Los videos aquí están agrupados por nombre de canal.", "YouTube · @TheSweetSpot12 · 2 videos": "YouTube · @TheSweetSpot12 · 2 videos", "YouTube · @thebrilliantarmy · 10 videos": "YouTube · @thebrilliantarmy · 10 videos", "Visit channel": "Visitar canal", "Watch on YouTube": "Ver en YouTube", "Google Drive · 4 videos": "Google Drive · 4 videos", "Google Drive · 1 video": "Google Drive · 1 video", "Google Drive · 3 videos": "Google Drive · 3 videos", "Vlogs": "Vlogs", "Talking": "Talking", "Podcasts": "Podcasts", "YouTube Shorts": "YouTube Shorts", "Shorts": "Shorts", "Vertical documentary": "Documental vertical", "Vertical · 1 video": "Vertical · 1 video", "Vertical short": "Short vertical", "Vertical documentary shorts made for YouTube — a full story, hook to finish, in under a minute. Tap the video to play it with sound.": "Shorts documentales verticales hechos para YouTube: una historia completa, del gancho al final, en menos de un minuto. Toca el video para reproducirlo con sonido.", "The sprint rivalry, told as a one-minute documentary short.": "La rivalidad en el sprint, contada como un corto documental de un minuto.", "Open folder": "Abrir carpeta", "CashCow Drive": "CashCow Drive", "CashCow": "CashCow", "Drive": "Drive", "Video Categories": "Categorías de video", "Video": "Categorías de", "Categories": "video", "Every kind of video work has its own page — YouTube cash cow, YouTube Shorts, vlogs, talking, podcasts and documentary. Tap a button to open that page.": "Cada tipo de trabajo en video tiene su propia página: cash cow de YouTube, YouTube Shorts, vlogs, talking, podcasts y documentales. Toca un botón para abrir esa página.", "12 videos": "12 videos", "23 videos · 40 total on site": "23 videos · 40 en total en el sitio", "4 videos": "4 videos", "3 videos": "3 videos", "1 video": "1 video", "Cash-cow videos from the CashCow Drive folder — faceless, narration-led stories edited end to end.": "Videos cash-cow de la carpeta CashCow Drive: historias sin rostro, guiadas por la narración, editadas de principio a fin.", "Vlog videos edited end to end — pacing, cuts and colour, ready to publish.": "Videos de vlog editados de principio a fin: ritmo, cortes y color, listos para publicar.", "Talking-head videos edited for clarity and pace — clean cuts and a tight delivery.": "Videos talking-head editados para claridad y ritmo: cortes limpios y una presentación ajustada.", "Podcast episodes edited end to end — clean audio, tight pacing, ready to publish.": "Episodios de podcast editados de principio a fin: audio limpio, ritmo ajustado, listos para publicar.", "Documentary videos edited end to end — researched stories, narration-led pacing and a retro documentary grade.": "Videos documentales editados de principio a fin: historias investigadas, ritmo guiado por la narración y una gradación documental retro.", "Want a video like this for your channel?": "¿Quieres un video así para tu canal?", "Watch on Google Drive": "Ver en Google Drive", "Want a cash-cow video for your channel?": "¿Quieres un video cash-cow para tu canal?", "Message on WhatsApp": "Escribir por WhatsApp", "Notes from": "Notas desde", "the edit room": "la sala de edición", "Short notes on AI video tools, documentary craft and ad editing — how the films and ads actually get made.": "Notas breves sobre herramientas de video con IA, oficio documental y edición de anuncios: cómo se hacen realmente las películas y los anuncios.", "Short notes on AI video tools, documentary craft and ad editing — how the work on this page actually gets made.": "Notas breves sobre herramientas de video con IA, oficio documental y edición de anuncios: cómo se hace realmente el trabajo de esta página.", "4 posts": "4 entradas", "Read the post": "Leer la entrada", "Documentary craft": "Oficio documental", "AI avatars": "Avatares con IA", "Tools": "Herramientas", "26 December 2026": "26 de diciembre de 2026", "20 December 2026": "20 de diciembre de 2026", "13 December 2026": "13 de diciembre de 2026", "6 December 2026": "6 de diciembre de 2026", "4 min read": "4 min de lectura", "3 min read": "3 min de lectura", "How I Build a Documentary Scene with AI": "Cómo construyo una escena documental con IA", "Narration first, one scene per line, then a retro 35mm grade in Premiere Pro and After Effects — the workflow behind my documentary films.": "Primero la narración, una escena por línea, luego una gradación retro de 35 mm en Premiere Pro y After Effects: el flujo de trabajo detrás de mis películas documentales.", "UGC Ads That Don’t Feel Like Ads": "Anuncios UGC que no se sienten como anuncios", "Phone-first framing, a hook in the first seconds, and a native, creator-style feel — what makes a UGC ad belong in the feed.": "Encuadre pensado para el teléfono, un gancho en los primeros segundos y una sensación nativa estilo creador: lo que hace que un anuncio UGC pertenezca al feed.", "AI Avatars for Brands: When They Work": "Avatares con IA para marcas: cuándo funcionan", "Explainers, product storytelling and a consistent face for repeat content — where AI avatars earn their place, and where they don’t.": "Explicaciones, narrativa de producto y un rostro constante para contenido repetido: dónde los avatares con IA se ganan su lugar y dónde no.", "My AI Video Toolkit in 2026": "Mis herramientas de video con IA en 2026", "Google Flow, Higgsfield, Kling and Seedance for generation; Premiere Pro and After Effects for the edit. What each tool is actually for.": "Google Flow, Higgsfield, Kling y Seedance para generar; Premiere Pro y After Effects para editar. Para qué sirve realmente cada herramienta.", "Ads": "Anuncios", "Short-form ads": "Anuncios de formato corto", "Creator-style, phone-first ads made to feel native in the feed. Tap any video to play it with sound.": "Anuncios estilo creador, pensados para el teléfono, hechos para sentirse nativos en el feed. Toca cualquier video para reproducirlo con sonido.", "Vertical ad": "Anuncio vertical", "Play with sound": "Reproducir con sonido", "UGC Ad 01": "Anuncio UGC 01", "UGC Ad 02": "Anuncio UGC 02", "UGC Ad 03": "Anuncio UGC 03", "UGC Ad 04": "Anuncio UGC 04", "Color grade": "Gradación de color", "Before": "Antes", "/ After": "/ Después", "After": "Después", "One frame, two looks. Drag the handle to see what the grade does to a documentary scene.": "Un fotograma, dos aspectos. Arrastra el control para ver qué hace la gradación en una escena documental.", "Drag to compare": "Arrastra para comparar", "Ungraded": "Sin gradación", "35mm grade": "Gradación 35 mm", "Grade demonstration on a documentary frame": "Demostración de gradación en un fotograma documental", "— “A World Without Killers.” The flat, washed-out side simulates ungraded footage; the graded side carries the retro 35mm documentary grade: subtle grain, a muted palette and warm golden-hour contrast.": "— «A World Without Killers». El lado plano y lavado simula material sin gradación; el lado graduado lleva la gradación documental retro de 35 mm: grano sutil, paleta atenuada y cálido contraste de hora dorada.", "Retro 35mm grade": "Gradación retro 35 mm", "Subtle grain": "Grano sutil", "Muted palette": "Paleta atenuada", "Language": "Idioma"}, "fr": {"AI Video Editor · Lahore": "Monteur vidéo IA · Lahore", "About": "À propos", "Work": "Travaux", "Services": "Services", "Contact": "Contact", "Email": "E-mail", "Showreel": "Showreel", "AI Video Editor at MotionDock · Lahore, Pakistan": "Monteur vidéo IA chez MotionDock · Lahore, Pakistan", "AI Video Editor at MotionDock · Lahore": "Monteur vidéo IA chez MotionDock · Lahore", "Documentary Films": "Films documentaires", "AI Video Ads": "Publicités vidéo IA", "I make AI-assisted ad creatives at MotionDock in Lahore — UGC-style ads, AI avatars, AI animation and AI song ads — alongside narration-led documentary films.": "Je crée des publicités assistées par IA chez MotionDock à Lahore — publicités de type UGC, avatars IA, animation IA et publicités musicales IA — ainsi que des films documentaires portés par la narration.", "Watch the work": "Voir les travaux", "Get in touch": "Me contacter", "Watch Showreel": "Voir le showreel", "AI Video Editor": "Monteur vidéo IA", "Documentary Filmmaker": "Réalisateur documentaire", "Documentary films": "Films documentaires", "Documentary films · 40 videos total": "Films documentaires · 40 vidéos au total", "Core services": "Services principaux", "Video editor since": "Monteur vidéo depuis", "Nov 2020": "nov. 2020", "Videos": "Vidéos", "Documentary · AI Video Ads · UGC Ads · AI Avatars · AI Animation · Short-Form Editing": "Documentaires · Publicités vidéo IA · Publicités UGC · Avatars IA · Animation IA · Montage de formats courts", "Lahore-based editor": "Monteur basé à Lahore", "Documentary storyteller": "Conteur documentaire", "Alongside that, I’m a documentary-video creator: long-form, narration-led films built scene by scene with AI visuals, a retro 35mm grade, and editing in Premiere Pro and After Effects. This site holds": "En parallèle, je suis créateur de vidéos documentaires : des films longs portés par la narration, construits scène par scène avec des visuels IA, un étalonnage rétro 35 mm et un montage dans Premiere Pro et After Effects. Ce site compte", "40 videos in total": "40 vidéos au total", "— 13 documentary films, 4 UGC ads, and 23 more across Cash Cow, YouTube Shorts, vlogs, talking, podcasts and documentary.": "— 13 films documentaires, 4 publicités UGC et 23 autres vidéos réparties entre Cash Cow, YouTube Shorts, vlogs, talking, podcasts et documentaires.", "Current role": "Poste actuel", "Based in": "Basé à", "Focus": "Spécialité", "At MotionDock": "Chez MotionDock", "AI Video Editor — MotionDock (since November 2026)": "Monteur vidéo IA — MotionDock (depuis novembre 2026)", "Lahore, Pakistan": "Lahore, Pakistan", "AI ad creatives & documentary video": "Publicités IA et vidéo documentaire", "UGC-style ads · AI avatars · AI animation · AI song ads": "Publicités de type UGC · Avatars IA · Animation IA · Publicités musicales IA", "Videos on this site": "Vidéos sur ce site", "40 total · 13 documentary films · 4 UGC ads · 23 more": "40 au total · 13 films documentaires · 4 publicités UGC · 23 autres", "Experience": "Expérience", "Nov 2026 — Present": "nov. 2026 — Aujourd’hui", "Nov 2025 — Oct 2026": "nov. 2025 — oct. 2026", "Nov 2020 — Oct 2025": "nov. 2020 — oct. 2025", "Video Editor": "Monteur vidéo", "Featured film": "Film à la une", "Play the film": "Lire le film", "Selected work": "Travaux sélectionnés", "Documentary": "Films", "Films": "documentaires", "Oryx Series": "Série Oryx", "Ancient Tools Series": "Série des outils anciens", "Python Series": "Série Pythons", "Programme Strand": "Section du programme", "From desert ecology and ancient engineering to Florida wetlands — each film is built around a clear story. Tap any film to play it.": "De l’écologie du désert et de l’ingénierie antique aux zones humides de Floride — chaque film est construit autour d’une histoire claire. Touchez un film pour le lire.", "13 documentary films · 40 videos total": "13 films documentaires · 40 vidéos au total", "Film": "Film", "Full film.": "Film complet.", "Five-second visual excerpt. The finished film uses narration only, with no music or sound effects.": "Extrait visuel de cinq secondes. Le film terminé n’utilise que la narration, sans musique ni effets sonores.", "Oryx / Chapter 01": "Oryx / Chapitre 01", "Oryx / Chapter 02": "Oryx / Chapitre 02", "Oryx / Chapter 03": "Oryx / Chapitre 03", "Oryx / Chapter 04": "Oryx / Chapitre 04", "Oryx / Chapter 05": "Oryx / Chapitre 05", "Oryx / Chapter 06": "Oryx / Chapitre 06", "Ancient tools / Chapter 01": "Outils anciens / Chapitre 01", "Ancient tools / Chapter 02": "Outils anciens / Chapitre 02", "Ancient tools / Chapter 03": "Outils anciens / Chapitre 03", "Ancient tools / Chapter 04": "Outils anciens / Chapitre 04", "Florida pythons / Chapter 01": "Pythons de Floride / Chapitre 01", "Florida pythons / Chapter 02": "Pythons de Floride / Chapitre 02", "Daintree finale": "Finale Daintree", "Acclimatization societies, runaway rabbits, imported starlings, and the myths that followed.": "Sociétés d’acclimatation, lapins en fuite, étourneaux importés et les mythes qui ont suivi.", "From an 1856 Texas landing to Beale’s caravan, the Civil War, circuses, and the Red Ghost legend.": "D’un débarquement au Texas en 1856 à la caravane de Beale, la guerre de Sécession, les cirques et la légende du Fantôme Rouge.", "Hibben’s Chihuahuan “empty room,” exotic game, and the capture and release of 95 oryx.": "La « pièce vide » de Hibben au Chihuahua, le gibier exotique et la capture puis la libération de 95 oryx.", "Sandia Man, disputed evidence, NMSU researchers, and three predictions put to the test.": "L’Homme de Sandia, des preuves contestées, des chercheurs de la NMSU et trois prédictions mises à l’épreuve.", "Desert heat, water from food, a brain-cooling system, and an animal engineered to persist.": "Chaleur du désert, eau tirée de la nourriture, un système de refroidissement du cerveau et un animal conçu pour durer.", "African pack hunters, one mountain lion, and a protected herd that surged to 6,000.": "Chasseurs africains en meute, un puma et un troupeau protégé qui a bondi à 6 000 têtes.", "Petrie’s arrival, theodolite surveys, saw cuts, tube-drill rings, and diorite fragments.": "L’arrivée de Petrie, des relevés au théodolite, des traits de scie, des anneaux de forage tubulaire et des fragments de diorite.", "A pink granite core, a spiral groove through quartz, and an ancient-versus-modern cutting puzzle.": "Une carotte de granit rose, une rainure en spirale dans le quartz et une énigme de coupe antique contre moderne.", "Hieroglyph walls, the U24 drill sign, Old Kingdom workshops, and a crew-sized rig.": "Des murs de hiéroglyphes, le signe de foret U24, des ateliers de l’Ancien Empire et un dispositif à taille d’équipe.", "Copper, water and sand; Petrie’s rebuttal; and a 1983 laboratory test at Stony Brook.": "Cuivre, eau et sable ; la réfutation de Petrie ; et un test en laboratoire en 1983 à Stony Brook.", "The documentary opener to an investigation into what is killing Florida’s giant pythons.": "L’ouverture documentaire d’une enquête sur ce qui tue les pythons géants de Floride.", "Alligators and other native predators begin to turn the pressure back on the invasive snakes.": "Les alligators et d’autres prédateurs natifs commencent à retourner la pression contre les serpents invasifs.", "A four-minute finale tracing the Daintree images and the expert reactions they triggered.": "Un finale de quatre minutes qui retrace les images de Daintree et les réactions d’experts qu’elles ont déclenchées.", "The visual language": "Le langage visuel", "Retro texture": "Texture rétro", "Modern tools": "Outils modernes", "AI visuals grounded in place, movement and voice, edited for the phone screen.": "Des visuels IA ancrés dans le lieu, le mouvement et la voix, montés pour l’écran du téléphone.", "Narration first": "La narration d’abord", "Narration only — visuals follow the spoken story, with no music or sound effects.": "Narration seule — les visuels suivent l’histoire racontée, sans musique ni effets sonores.", "35mm travel-documentary grade": "Étalonnage documentaire de voyage 35 mm", "Subtle grain, desaturated color, soft backgrounds and naturally imperfect frames.": "Grain subtil, couleur désaturée, arrière-plans doux et cadres naturellement imparfaits.", "Handheld at 60fps": "Caméra à la main à 60 ips", "Measured camera movement gives generated scenes a tactile, observed quality.": "Un mouvement de caméra mesuré donne aux scènes générées une qualité tactile et observée.", "What I": "Ce que je", "make": "crée", "Documentary videos": "Vidéos documentaires", "Narration-led documentary chapters with AI-generated visuals and a retro travel-documentary grade.": "Des chapitres documentaires portés par la narration, avec des visuels générés par IA et un étalonnage rétro de documentaire de voyage.", "AI video ads": "Publicités vidéo IA", "AI-assisted ad creatives built around a clear hook, story and call to action.": "Des publicités assistées par IA construites autour d’une accroche claire, d’une histoire et d’un appel à l’action.", "UGC ads": "Publicités UGC", "Creator-style vertical ads, framed and cut like organic posts.": "Des publicités verticales de type créateur, cadrées et montées comme des publications organiques.", "Short-form editing": "Montage de formats courts", "Tight, fast-paced edits shaped for short-form viewing.": "Des montages serrés et rythmés, pensés pour le visionnage en format court.", "AI avatar videos": "Vidéos d’avatars IA", "Avatar-led videos for ads, explainers and product storytelling.": "Des vidéos présentées par des avatars pour les publicités, les explicatifs et le récit produit.", "AI animation & song ads": "Animation IA et publicités musicales", "Animated scenes and lyric-led song ads cut to the beat.": "Des scènes animées et des publicités musicales portées par les paroles, montées au rythme.", "Tools I work with": "Outils avec lesquels je travaille", "Editing in Premiere Pro and After Effects, with AI video generation across the tools below.": "Montage dans Premiere Pro et After Effects, avec génération vidéo IA sur les outils ci-dessous.", "Let’s shape": "Donnons forme à", "the next": "la prochaine", "story": "histoire", "Documentary videos, AI video ads, UGC ads, short-form editing and AI avatar videos — from Lahore, Pakistan. Reach me on WhatsApp, email, Instagram or LinkedIn.": "Vidéos documentaires, publicités vidéo IA, publicités UGC, montage de formats courts et vidéos d’avatars IA — depuis Lahore, au Pakistan. Contactez-moi sur WhatsApp, par e-mail, Instagram ou LinkedIn.", "Name": "Nom", "Role": "Rôle", "Location": "Lieu", "Phone / WhatsApp": "Téléphone / WhatsApp", "AI Video Editor at MotionDock": "Monteur vidéo IA chez MotionDock", "LinkedIn — Haseeb Zahoor": "LinkedIn — Haseeb Zahoor", "Haseeb Zahoor · AI Video Editor at MotionDock · Lahore, Pakistan": "Haseeb Zahoor · Monteur vidéo IA chez MotionDock · Lahore, Pakistan", "Selected work 2026": "Travaux sélectionnés 2026", "Haseeb’s Assistant": "Assistant de Haseeb", "Portfolio / Films": "Portfolio / Films", "Price / Order": "Prix / Commande", "Ask a question": "Posez une question", "Send": "Envoyer", "Blog": "Blog", "Cash Cow": "Cash Cow", "Cash Cow Videos": "Vidéos Cash Cow", "Back to Home": "Retour à l’accueil", "View all posts": "Voir tous les articles", "Looking for the channel work?": "Vous cherchez le travail pour les chaînes ?", "Faceless, narration-led documentary videos made for YouTube cash-cow channels — researched stories, AI visuals and a retro documentary grade, edited end to end. Videos here are grouped by channel name.": "Des vidéos documentaires sans visage, portées par la narration, réalisées pour des chaînes cash-cow YouTube — histoires documentées, visuels IA et étalonnage documentaire rétro, montées de bout en bout. Les vidéos ici sont regroupées par nom de chaîne.", "YouTube · @TheSweetSpot12 · 2 videos": "YouTube · @TheSweetSpot12 · 2 vidéos", "YouTube · @thebrilliantarmy · 10 videos": "YouTube · @thebrilliantarmy · 10 vidéos", "Visit channel": "Visiter la chaîne", "Watch on YouTube": "Regarder sur YouTube", "Google Drive · 4 videos": "Google Drive · 4 vidéos", "Google Drive · 1 video": "Google Drive · 1 vidéo", "Google Drive · 3 videos": "Google Drive · 3 vidéos", "Vlogs": "Vlogs", "Talking": "Talking", "Podcasts": "Podcasts", "YouTube Shorts": "YouTube Shorts", "Shorts": "Shorts", "Vertical documentary": "Documentaire vertical", "Vertical · 1 video": "Vertical · 1 vidéo", "Vertical short": "Short vertical", "Vertical documentary shorts made for YouTube — a full story, hook to finish, in under a minute. Tap the video to play it with sound.": "Des shorts documentaires verticaux réalisés pour YouTube — une histoire complète, de l’accroche à la fin, en moins d’une minute. Touchez la vidéo pour la lire avec le son.", "The sprint rivalry, told as a one-minute documentary short.": "La rivalité du sprint, racontée comme un court documentaire d’une minute.", "Open folder": "Ouvrir le dossier", "CashCow Drive": "CashCow Drive", "CashCow": "CashCow", "Drive": "Drive", "Video Categories": "Catégories de vidéos", "Video": "Catégories de", "Categories": "vidéos", "Every kind of video work has its own page — YouTube cash cow, YouTube Shorts, vlogs, talking, podcasts and documentary. Tap a button to open that page.": "Chaque type de travail vidéo a sa propre page — cash cow YouTube, YouTube Shorts, vlogs, talking, podcasts et documentaires. Touchez un bouton pour ouvrir cette page.", "12 videos": "12 vidéos", "23 videos · 40 total on site": "23 vidéos · 40 au total sur le site", "4 videos": "4 vidéos", "3 videos": "3 vidéos", "1 video": "1 vidéo", "Cash-cow videos from the CashCow Drive folder — faceless, narration-led stories edited end to end.": "Vidéos cash-cow du dossier CashCow Drive — des histoires sans visage, portées par la narration, montées de bout en bout.", "Vlog videos edited end to end — pacing, cuts and colour, ready to publish.": "Vidéos de vlog montées de bout en bout — rythme, coupes et couleur, prêtes à publier.", "Talking-head videos edited for clarity and pace — clean cuts and a tight delivery.": "Vidéos talking-head montées pour la clarté et le rythme — coupes nettes et présentation serrée.", "Podcast episodes edited end to end — clean audio, tight pacing, ready to publish.": "Épisodes de podcast montés de bout en bout — audio propre, rythme serré, prêts à publier.", "Documentary videos edited end to end — researched stories, narration-led pacing and a retro documentary grade.": "Vidéos documentaires montées de bout en bout — histoires documentées, rythme porté par la narration et étalonnage documentaire rétro.", "Want a video like this for your channel?": "Vous voulez une vidéo comme celle-ci pour votre chaîne ?", "Watch on Google Drive": "Regarder sur Google Drive", "Want a cash-cow video for your channel?": "Vous voulez une vidéo cash-cow pour votre chaîne ?", "Message on WhatsApp": "Écrire sur WhatsApp", "Notes from": "Notes de", "the edit room": "la salle de montage", "Short notes on AI video tools, documentary craft and ad editing — how the films and ads actually get made.": "Notes courtes sur les outils vidéo IA, le métier documentaire et le montage publicitaire — comment les films et les publicités sont réellement fabriqués.", "Short notes on AI video tools, documentary craft and ad editing — how the work on this page actually gets made.": "Notes courtes sur les outils vidéo IA, le métier documentaire et le montage publicitaire — comment le travail de cette page est réellement fabriqué.", "4 posts": "4 articles", "Read the post": "Lire l’article", "Documentary craft": "Métier documentaire", "AI avatars": "Avatars IA", "Tools": "Outils", "26 December 2026": "26 décembre 2026", "20 December 2026": "20 décembre 2026", "13 December 2026": "13 décembre 2026", "6 December 2026": "6 décembre 2026", "4 min read": "4 min de lecture", "3 min read": "3 min de lecture", "How I Build a Documentary Scene with AI": "Comment je construis une scène documentaire avec l’IA", "Narration first, one scene per line, then a retro 35mm grade in Premiere Pro and After Effects — the workflow behind my documentary films.": "La narration d’abord, une scène par ligne, puis un étalonnage rétro 35 mm dans Premiere Pro et After Effects — le flux de travail derrière mes films documentaires.", "UGC Ads That Don’t Feel Like Ads": "Des publicités UGC qui ne ressemblent pas à des publicités", "Phone-first framing, a hook in the first seconds, and a native, creator-style feel — what makes a UGC ad belong in the feed.": "Cadrage pensé pour le téléphone, une accroche dans les premières secondes et un rendu natif de type créateur — ce qui fait qu’une publicité UGC a sa place dans le fil.", "AI Avatars for Brands: When They Work": "Avatars IA pour les marques : quand ils fonctionnent", "Explainers, product storytelling and a consistent face for repeat content — where AI avatars earn their place, and where they don’t.": "Explicatifs, récit produit et un visage constant pour les contenus récurrents — où les avatars IA gagnent leur place, et où ils ne la gagnent pas.", "My AI Video Toolkit in 2026": "Ma boîte à outils vidéo IA en 2026", "Google Flow, Higgsfield, Kling and Seedance for generation; Premiere Pro and After Effects for the edit. What each tool is actually for.": "Google Flow, Higgsfield, Kling et Seedance pour la génération ; Premiere Pro et After Effects pour le montage. À quoi sert réellement chaque outil.", "Ads": "Publicités", "Short-form ads": "Publicités en format court", "Creator-style, phone-first ads made to feel native in the feed. Tap any video to play it with sound.": "Des publicités de type créateur, pensées pour le téléphone, faites pour sembler natives dans le fil. Touchez une vidéo pour la lire avec le son.", "Vertical ad": "Publicité verticale", "Play with sound": "Lire avec le son", "UGC Ad 01": "Publicité UGC 01", "UGC Ad 02": "Publicité UGC 02", "UGC Ad 03": "Publicité UGC 03", "UGC Ad 04": "Publicité UGC 04", "Color grade": "Étalonnage", "Before": "Avant", "/ After": "/ Après", "After": "Après", "One frame, two looks. Drag the handle to see what the grade does to a documentary scene.": "Une image, deux rendus. Faites glisser la poignée pour voir ce que l’étalonnage fait à une scène documentaire.", "Drag to compare": "Glisser pour comparer", "Ungraded": "Non étalonné", "35mm grade": "Étalonnage 35 mm", "Grade demonstration on a documentary frame": "Démonstration d’étalonnage sur une image documentaire", "— “A World Without Killers.” The flat, washed-out side simulates ungraded footage; the graded side carries the retro 35mm documentary grade: subtle grain, a muted palette and warm golden-hour contrast.": "— « A World Without Killers ». Le côté plat et délavé simule des images non étalonnées ; le côté étalonné porte l’étalonnage documentaire rétro 35 mm : grain subtil, palette atténuée et contraste chaud de l’heure dorée.", "Retro 35mm grade": "Étalonnage rétro 35 mm", "Subtle grain": "Grain subtil", "Muted palette": "Palette atténuée", "Language": "Langue"}, "de": {"AI Video Editor · Lahore": "KI-Videoeditor · Lahore", "About": "Über mich", "Work": "Arbeiten", "Services": "Leistungen", "Contact": "Kontakt", "Email": "E-Mail", "Showreel": "Showreel", "AI Video Editor at MotionDock · Lahore, Pakistan": "KI-Videoeditor bei MotionDock · Lahore, Pakistan", "AI Video Editor at MotionDock · Lahore": "KI-Videoeditor bei MotionDock · Lahore", "Documentary Films": "Dokumentarfilme", "AI Video Ads": "KI-Videoanzeigen", "I make AI-assisted ad creatives at MotionDock in Lahore — UGC-style ads, AI avatars, AI animation and AI song ads — alongside narration-led documentary films.": "Ich erstelle bei MotionDock in Lahore KI-gestützte Werbevideos — UGC-Anzeigen, KI-Avatare, KI-Animation und KI-Song-Anzeigen — neben narrationsgeführten Dokumentarfilmen.", "Watch the work": "Arbeiten ansehen", "Get in touch": "Kontakt aufnehmen", "Watch Showreel": "Showreel ansehen", "AI Video Editor": "KI-Videoeditor", "Documentary Filmmaker": "Dokumentarfilmer", "Documentary films": "Dokumentarfilme", "Documentary films · 40 videos total": "Dokumentarfilme · 40 Videos insgesamt", "Core services": "Kernleistungen", "Video editor since": "Videoeditor seit", "Nov 2020": "Nov. 2020", "Videos": "Videos", "Documentary · AI Video Ads · UGC Ads · AI Avatars · AI Animation · Short-Form Editing": "Dokumentarfilme · KI-Videoanzeigen · UGC-Anzeigen · KI-Avatare · KI-Animation · Kurzformat-Schnitt", "Lahore-based editor": "Editor aus Lahore", "Documentary storyteller": "Dokumentarischer Geschichtenerzähler", "Alongside that, I’m a documentary-video creator: long-form, narration-led films built scene by scene with AI visuals, a retro 35mm grade, and editing in Premiere Pro and After Effects. This site holds": "Daneben bin ich Dokumentarvideo-Creator: lange, narrationsgeführte Filme, Szene für Szene mit KI-Bildern gebaut, mit Retro-35-mm-Grading und Schnitt in Premiere Pro und After Effects. Diese Website enthält", "40 videos in total": "40 Videos insgesamt", "— 13 documentary films, 4 UGC ads, and 23 more across Cash Cow, YouTube Shorts, vlogs, talking, podcasts and documentary.": "— 13 Dokumentarfilme, 4 UGC-Anzeigen und 23 weitere aus Cash Cow, YouTube Shorts, Vlogs, Talking, Podcasts und Dokumentationen.", "Current role": "Aktuelle Rolle", "Based in": "Standort", "Focus": "Schwerpunkt", "At MotionDock": "Bei MotionDock", "AI Video Editor — MotionDock (since November 2026)": "KI-Videoeditor — MotionDock (seit November 2026)", "Lahore, Pakistan": "Lahore, Pakistan", "AI ad creatives & documentary video": "KI-Werbevideos & Dokumentarvideo", "UGC-style ads · AI avatars · AI animation · AI song ads": "UGC-Anzeigen · KI-Avatare · KI-Animation · KI-Song-Anzeigen", "Videos on this site": "Videos auf dieser Website", "40 total · 13 documentary films · 4 UGC ads · 23 more": "40 insgesamt · 13 Dokumentarfilme · 4 UGC-Anzeigen · 23 weitere", "Experience": "Erfahrung", "Nov 2026 — Present": "Nov. 2026 — heute", "Nov 2025 — Oct 2026": "Nov. 2025 — Okt. 2026", "Nov 2020 — Oct 2025": "Nov. 2020 — Okt. 2025", "Video Editor": "Videoeditor", "Featured film": "Ausgewählter Film", "Play the film": "Film abspielen", "Selected work": "Ausgewählte Arbeiten", "Documentary": "Dokumentar-", "Films": "filme", "Oryx Series": "Oryx-Serie", "Ancient Tools Series": "Serie Antike Werkzeuge", "Python Series": "Python-Serie", "Programme Strand": "Programmreihe", "From desert ecology and ancient engineering to Florida wetlands — each film is built around a clear story. Tap any film to play it.": "Von Wüstenökologie und antiker Ingenieurskunst bis zu den Feuchtgebieten Floridas — jeder Film ist um eine klare Geschichte gebaut. Tippen Sie auf einen Film, um ihn abzuspielen.", "13 documentary films · 40 videos total": "13 Dokumentarfilme · 40 Videos insgesamt", "Film": "Film", "Full film.": "Vollständiger Film.", "Five-second visual excerpt. The finished film uses narration only, with no music or sound effects.": "Fünfsekündiger Bildausschnitt. Der fertige Film nutzt nur Narration, ohne Musik oder Soundeffekte.", "Oryx / Chapter 01": "Oryx / Kapitel 01", "Oryx / Chapter 02": "Oryx / Kapitel 02", "Oryx / Chapter 03": "Oryx / Kapitel 03", "Oryx / Chapter 04": "Oryx / Kapitel 04", "Oryx / Chapter 05": "Oryx / Kapitel 05", "Oryx / Chapter 06": "Oryx / Kapitel 06", "Ancient tools / Chapter 01": "Antike Werkzeuge / Kapitel 01", "Ancient tools / Chapter 02": "Antike Werkzeuge / Kapitel 02", "Ancient tools / Chapter 03": "Antike Werkzeuge / Kapitel 03", "Ancient tools / Chapter 04": "Antike Werkzeuge / Kapitel 04", "Florida pythons / Chapter 01": "Florida-Pythons / Kapitel 01", "Florida pythons / Chapter 02": "Florida-Pythons / Kapitel 02", "Daintree finale": "Daintree-Finale", "Acclimatization societies, runaway rabbits, imported starlings, and the myths that followed.": "Akklimatisationsgesellschaften, entlaufene Kaninchen, importierte Stare und die Mythen, die folgten.", "From an 1856 Texas landing to Beale’s caravan, the Civil War, circuses, and the Red Ghost legend.": "Von einer Landung in Texas 1856 über Beales Karawane und den Bürgerkrieg bis zu Zirkussen und der Legende vom Roten Geist.", "Hibben’s Chihuahuan “empty room,” exotic game, and the capture and release of 95 oryx.": "Hibbens „leerer Raum“ in Chihuahua, exotisches Wild und der Fang und die Freilassung von 95 Oryx.", "Sandia Man, disputed evidence, NMSU researchers, and three predictions put to the test.": "Der Sandia-Mensch, umstrittene Beweise, NMSU-Forscher und drei Vorhersagen auf dem Prüfstand.", "Desert heat, water from food, a brain-cooling system, and an animal engineered to persist.": "Wüstenhitze, Wasser aus Nahrung, ein System zur Kühlung des Gehirns und ein Tier, gebaut zum Durchhalten.", "African pack hunters, one mountain lion, and a protected herd that surged to 6,000.": "Afrikanische Rudeljäger, ein Puma und eine geschützte Herde, die auf 6.000 anwuchs.", "Petrie’s arrival, theodolite surveys, saw cuts, tube-drill rings, and diorite fragments.": "Petries Ankunft, Theodolit-Vermessungen, Sägeschnitte, Rohrbohrer-Ringe und Diorit-Fragmente.", "A pink granite core, a spiral groove through quartz, and an ancient-versus-modern cutting puzzle.": "Ein rosa Granitkern, eine Spiralnut durch Quarz und ein Rätsel: antikes gegen modernes Schneiden.", "Hieroglyph walls, the U24 drill sign, Old Kingdom workshops, and a crew-sized rig.": "Hieroglyphenwände, das U24-Bohrerzeichen, Werkstätten des Alten Reichs und ein Gerät in Mannschaftsgröße.", "Copper, water and sand; Petrie’s rebuttal; and a 1983 laboratory test at Stony Brook.": "Kupfer, Wasser und Sand; Petries Widerlegung; und ein Labortest von 1983 in Stony Brook.", "The documentary opener to an investigation into what is killing Florida’s giant pythons.": "Der dokumentarische Auftakt einer Untersuchung, was Floridas Riesenpythons tötet.", "Alligators and other native predators begin to turn the pressure back on the invasive snakes.": "Alligatoren und andere einheimische Räuber beginnen, den Druck auf die invasiven Schlangen zurückzugeben.", "A four-minute finale tracing the Daintree images and the expert reactions they triggered.": "Ein vierminütiges Finale, das die Daintree-Bilder und die Expertenreaktionen darauf nachzeichnet.", "The visual language": "Die visuelle Sprache", "Retro texture": "Retro-Textur", "Modern tools": "Moderne Werkzeuge", "AI visuals grounded in place, movement and voice, edited for the phone screen.": "KI-Bilder, verwurzelt in Ort, Bewegung und Stimme, geschnitten für den Handybildschirm.", "Narration first": "Narration zuerst", "Narration only — visuals follow the spoken story, with no music or sound effects.": "Nur Narration — die Bilder folgen der gesprochenen Geschichte, ohne Musik oder Soundeffekte.", "35mm travel-documentary grade": "35-mm-Reisedokumentar-Grading", "Subtle grain, desaturated color, soft backgrounds and naturally imperfect frames.": "Feines Korn, entsättigte Farbe, weiche Hintergründe und natürlich unvollkommene Bildausschnitte.", "Handheld at 60fps": "Handkamera mit 60 fps", "Measured camera movement gives generated scenes a tactile, observed quality.": "Gemessene Kamerabewegung gibt generierten Szenen eine greifbare, beobachtete Qualität.", "What I": "Was ich", "make": "mache", "Documentary videos": "Dokumentarvideos", "Narration-led documentary chapters with AI-generated visuals and a retro travel-documentary grade.": "Narrationsgeführte Dokumentarkapitel mit KI-generierten Bildern und Retro-Reisedokumentar-Grading.", "AI video ads": "KI-Videoanzeigen", "AI-assisted ad creatives built around a clear hook, story and call to action.": "KI-gestützte Werbevideos, gebaut um einen klaren Hook, eine Geschichte und einen Call-to-Action.", "UGC ads": "UGC-Anzeigen", "Creator-style vertical ads, framed and cut like organic posts.": "Vertikale Anzeigen im Creator-Stil, kadriert und geschnitten wie organische Posts.", "Short-form editing": "Kurzformat-Schnitt", "Tight, fast-paced edits shaped for short-form viewing.": "Straffe, schnelle Schnitte, geformt für Kurzformat-Ansehen.", "AI avatar videos": "KI-Avatar-Videos", "Avatar-led videos for ads, explainers and product storytelling.": "Avatar-geführte Videos für Anzeigen, Erklärungen und Produktgeschichten.", "AI animation & song ads": "KI-Animation & Song-Anzeigen", "Animated scenes and lyric-led song ads cut to the beat.": "Animierte Szenen und textgeführte Song-Anzeigen, auf den Beat geschnitten.", "Tools I work with": "Werkzeuge, mit denen ich arbeite", "Editing in Premiere Pro and After Effects, with AI video generation across the tools below.": "Schnitt in Premiere Pro und After Effects, mit KI-Videogenerierung über die Werkzeuge unten.", "Let’s shape": "Formen wir", "the next": "die nächste", "story": "Geschichte", "Documentary videos, AI video ads, UGC ads, short-form editing and AI avatar videos — from Lahore, Pakistan. Reach me on WhatsApp, email, Instagram or LinkedIn.": "Dokumentarvideos, KI-Videoanzeigen, UGC-Anzeigen, Kurzformat-Schnitt und KI-Avatar-Videos — aus Lahore, Pakistan. Erreichen Sie mich über WhatsApp, E-Mail, Instagram oder LinkedIn.", "Name": "Name", "Role": "Rolle", "Location": "Standort", "Phone / WhatsApp": "Telefon / WhatsApp", "AI Video Editor at MotionDock": "KI-Videoeditor bei MotionDock", "LinkedIn — Haseeb Zahoor": "LinkedIn — Haseeb Zahoor", "Haseeb Zahoor · AI Video Editor at MotionDock · Lahore, Pakistan": "Haseeb Zahoor · KI-Videoeditor bei MotionDock · Lahore, Pakistan", "Selected work 2026": "Ausgewählte Arbeiten 2026", "Haseeb’s Assistant": "Haseebs Assistent", "Portfolio / Films": "Portfolio / Filme", "Price / Order": "Preis / Bestellung", "Ask a question": "Stellen Sie eine Frage", "Send": "Senden", "Blog": "Blog", "Cash Cow": "Cash Cow", "Cash Cow Videos": "Cash-Cow-Videos", "Back to Home": "Zurück zur Startseite", "View all posts": "Alle Beiträge ansehen", "Looking for the channel work?": "Suchen Sie die Kanal-Arbeiten?", "Faceless, narration-led documentary videos made for YouTube cash-cow channels — researched stories, AI visuals and a retro documentary grade, edited end to end. Videos here are grouped by channel name.": "Gesichtslose, narrationsgeführte Dokumentarvideos für YouTube-Cash-Cow-Kanäle — recherchierte Geschichten, KI-Bilder und Retro-Dokumentar-Grading, von Anfang bis Ende geschnitten. Die Videos hier sind nach Kanalname gruppiert.", "YouTube · @TheSweetSpot12 · 2 videos": "YouTube · @TheSweetSpot12 · 2 Videos", "YouTube · @thebrilliantarmy · 10 videos": "YouTube · @thebrilliantarmy · 10 Videos", "Visit channel": "Kanal besuchen", "Watch on YouTube": "Auf YouTube ansehen", "Google Drive · 4 videos": "Google Drive · 4 Videos", "Google Drive · 1 video": "Google Drive · 1 Video", "Google Drive · 3 videos": "Google Drive · 3 Videos", "Vlogs": "Vlogs", "Talking": "Talking", "Podcasts": "Podcasts", "YouTube Shorts": "YouTube Shorts", "Shorts": "Shorts", "Vertical documentary": "Vertikale Dokumentation", "Vertical · 1 video": "Vertikal · 1 Video", "Vertical short": "Vertikaler Short", "Vertical documentary shorts made for YouTube — a full story, hook to finish, in under a minute. Tap the video to play it with sound.": "Vertikale Dokumentar-Shorts für YouTube — eine vollständige Geschichte, vom Hook bis zum Ende, in unter einer Minute. Tippen Sie auf das Video, um es mit Ton abzuspielen.", "The sprint rivalry, told as a one-minute documentary short.": "Die Sprint-Rivalität, erzählt als einminütiger Dokumentar-Short.", "Open folder": "Ordner öffnen", "CashCow Drive": "CashCow Drive", "CashCow": "CashCow", "Drive": "Drive", "Video Categories": "Videokategorien", "Video": "Video-", "Categories": "Kategorien", "Every kind of video work has its own page — YouTube cash cow, YouTube Shorts, vlogs, talking, podcasts and documentary. Tap a button to open that page.": "Jede Art von Videoarbeit hat ihre eigene Seite — YouTube Cash Cow, YouTube Shorts, Vlogs, Talking, Podcasts und Dokumentationen. Tippen Sie auf eine Schaltfläche, um diese Seite zu öffnen.", "12 videos": "12 Videos", "23 videos · 40 total on site": "23 Videos · 40 insgesamt auf der Website", "4 videos": "4 Videos", "3 videos": "3 Videos", "1 video": "1 Video", "Cash-cow videos from the CashCow Drive folder — faceless, narration-led stories edited end to end.": "Cash-Cow-Videos aus dem CashCow-Drive-Ordner — gesichtslose, narrationsgeführte Geschichten, von Anfang bis Ende geschnitten.", "Vlog videos edited end to end — pacing, cuts and colour, ready to publish.": "Vlog-Videos von Anfang bis Ende geschnitten — Tempo, Schnitte und Farbe, bereit zur Veröffentlichung.", "Talking-head videos edited for clarity and pace — clean cuts and a tight delivery.": "Talking-Head-Videos für Klarheit und Tempo geschnitten — saubere Schnitte und straffe Darbietung.", "Podcast episodes edited end to end — clean audio, tight pacing, ready to publish.": "Podcast-Episoden von Anfang bis Ende geschnitten — sauberer Ton, straffes Tempo, bereit zur Veröffentlichung.", "Documentary videos edited end to end — researched stories, narration-led pacing and a retro documentary grade.": "Dokumentarvideos von Anfang bis Ende geschnitten — recherchierte Geschichten, narrationsgeführtes Tempo und Retro-Dokumentar-Grading.", "Want a video like this for your channel?": "Möchten Sie ein solches Video für Ihren Kanal?", "Watch on Google Drive": "Auf Google Drive ansehen", "Want a cash-cow video for your channel?": "Möchten Sie ein Cash-Cow-Video für Ihren Kanal?", "Message on WhatsApp": "Auf WhatsApp schreiben", "Notes from": "Notizen aus", "the edit room": "dem Schnittraum", "Short notes on AI video tools, documentary craft and ad editing — how the films and ads actually get made.": "Kurze Notizen zu KI-Videowerkzeugen, Dokumentarhandwerk und Anzeigenschnitt — wie die Filme und Anzeigen tatsächlich entstehen.", "Short notes on AI video tools, documentary craft and ad editing — how the work on this page actually gets made.": "Kurze Notizen zu KI-Videowerkzeugen, Dokumentarhandwerk und Anzeigenschnitt — wie die Arbeit auf dieser Seite tatsächlich entsteht.", "4 posts": "4 Beiträge", "Read the post": "Beitrag lesen", "Documentary craft": "Dokumentarhandwerk", "AI avatars": "KI-Avatare", "Tools": "Werkzeuge", "26 December 2026": "26. Dezember 2026", "20 December 2026": "20. Dezember 2026", "13 December 2026": "13. Dezember 2026", "6 December 2026": "6. Dezember 2026", "4 min read": "4 Min. Lesezeit", "3 min read": "3 Min. Lesezeit", "How I Build a Documentary Scene with AI": "Wie ich eine Dokumentarszene mit KI baue", "Narration first, one scene per line, then a retro 35mm grade in Premiere Pro and After Effects — the workflow behind my documentary films.": "Narration zuerst, eine Szene pro Zeile, dann ein Retro-35-mm-Grading in Premiere Pro und After Effects — der Arbeitsablauf hinter meinen Dokumentarfilmen.", "UGC Ads That Don’t Feel Like Ads": "UGC-Anzeigen, die sich nicht wie Anzeigen anfühlen", "Phone-first framing, a hook in the first seconds, and a native, creator-style feel — what makes a UGC ad belong in the feed.": "Handy-zuerst-Kadrierung, ein Hook in den ersten Sekunden und ein natives Creator-Gefühl — was eine UGC-Anzeige in den Feed gehören lässt.", "AI Avatars for Brands: When They Work": "KI-Avatare für Marken: Wann sie funktionieren", "Explainers, product storytelling and a consistent face for repeat content — where AI avatars earn their place, and where they don’t.": "Erklärvideos, Produktgeschichten und ein konstantes Gesicht für wiederkehrende Inhalte — wo KI-Avatare ihren Platz verdienen und wo nicht.", "My AI Video Toolkit in 2026": "Mein KI-Video-Toolkit 2026", "Google Flow, Higgsfield, Kling and Seedance for generation; Premiere Pro and After Effects for the edit. What each tool is actually for.": "Google Flow, Higgsfield, Kling und Seedance für die Generierung; Premiere Pro und After Effects für den Schnitt. Wofür jedes Werkzeug tatsächlich da ist.", "Ads": "Anzeigen", "Short-form ads": "Kurzformat-Anzeigen", "Creator-style, phone-first ads made to feel native in the feed. Tap any video to play it with sound.": "Anzeigen im Creator-Stil, handy-zuerst, gemacht, um sich im Feed nativ anzufühlen. Tippen Sie auf ein Video, um es mit Ton abzuspielen.", "Vertical ad": "Vertikale Anzeige", "Play with sound": "Mit Ton abspielen", "UGC Ad 01": "UGC-Anzeige 01", "UGC Ad 02": "UGC-Anzeige 02", "UGC Ad 03": "UGC-Anzeige 03", "UGC Ad 04": "UGC-Anzeige 04", "Color grade": "Farbgrading", "Before": "Vorher", "/ After": "/ Nachher", "After": "Nachher", "One frame, two looks. Drag the handle to see what the grade does to a documentary scene.": "Ein Bild, zwei Looks. Ziehen Sie den Griff, um zu sehen, was das Grading mit einer Dokumentarszene macht.", "Drag to compare": "Ziehen zum Vergleichen", "Ungraded": "Ohne Grading", "35mm grade": "35-mm-Grading", "Grade demonstration on a documentary frame": "Grading-Demonstration an einem Dokumentarbild", "— “A World Without Killers.” The flat, washed-out side simulates ungraded footage; the graded side carries the retro 35mm documentary grade: subtle grain, a muted palette and warm golden-hour contrast.": "— „A World Without Killers“. Die flache, ausgewaschene Seite simuliert Material ohne Grading; die gegradete Seite trägt das Retro-35-mm-Dokumentar-Grading: feines Korn, gedämpfte Palette und warmer Golden-Hour-Kontrast.", "Retro 35mm grade": "Retro-35-mm-Grading", "Subtle grain": "Feines Korn", "Muted palette": "Gedämpfte Palette", "Language": "Sprache"}};
+  var ATTRS = {"es": {"Haseeb Zahoor — home": "Haseeb Zahoor — inicio", "Page sections": "Secciones de la página", "Showreel — play A World Without Killers, oryx herd crossing an open desert plain at golden hour": "Showreel — reproducir A World Without Killers, manada de órix cruzando una llanura desértica abierta a la hora dorada", "Portfolio summary": "Resumen del portafolio", "Haseeb Zahoor on social media": "Haseeb Zahoor en redes sociales", "Haseeb Zahoor contact details": "Datos de contacto de Haseeb Zahoor", "Before and after comparison slider": "Control de comparación antes y después", "Close video": "Cerrar video", "Close post": "Cerrar entrada", "Close chat": "Cerrar chat", "Chat with Haseeb's assistant": "Chatear con el asistente de Haseeb", "Chat with Haseeb’s assistant": "Chatear con el asistente de Haseeb", "Open chat with Haseeb's assistant": "Abrir chat con el asistente de Haseeb", "Quick questions": "Preguntas rápidas", "Ask about services, films, price…": "Pregunta por servicios, películas, precio…", "Video categories": "Categorías de video", "Scroll row back": "Desplazar fila atrás", "Scroll row forward": "Desplazar fila adelante", "Email — Mianji315@gmail.com": "Correo — Mianji315@gmail.com", "Email · Mianji315@gmail.com": "Correo · Mianji315@gmail.com", "Play UGC Ad 01 with sound": "Reproducir anuncio UGC 01 con sonido", "Play UGC Ad 02 with sound": "Reproducir anuncio UGC 02 con sonido", "Play UGC Ad 03 with sound": "Reproducir anuncio UGC 03 con sonido", "Play UGC Ad 04 with sound": "Reproducir anuncio UGC 04 con sonido", "Play Usain Bolt vs Justin Gatlin with sound": "Reproducir Usain Bolt vs Justin Gatlin con sonido", "Usain Bolt vs Justin Gatlin — YouTube Short": "Usain Bolt vs Justin Gatlin — YouTube Short"}, "fr": {"Haseeb Zahoor — home": "Haseeb Zahoor — accueil", "Page sections": "Sections de la page", "Showreel — play A World Without Killers, oryx herd crossing an open desert plain at golden hour": "Showreel — lire A World Without Killers, troupeau d’oryx traversant une plaine désertique ouverte à l’heure dorée", "Portfolio summary": "Résumé du portfolio", "Haseeb Zahoor on social media": "Haseeb Zahoor sur les réseaux sociaux", "Haseeb Zahoor contact details": "Coordonnées de Haseeb Zahoor", "Before and after comparison slider": "Curseur de comparaison avant et après", "Close video": "Fermer la vidéo", "Close post": "Fermer l’article", "Close chat": "Fermer le chat", "Chat with Haseeb's assistant": "Discuter avec l’assistant de Haseeb", "Chat with Haseeb’s assistant": "Discuter avec l’assistant de Haseeb", "Open chat with Haseeb's assistant": "Ouvrir le chat avec l’assistant de Haseeb", "Quick questions": "Questions rapides", "Ask about services, films, price…": "Posez une question sur les services, les films, le prix…", "Video categories": "Catégories de vidéos", "Scroll row back": "Faire défiler la rangée en arrière", "Scroll row forward": "Faire défiler la rangée en avant", "Email — Mianji315@gmail.com": "E-mail — Mianji315@gmail.com", "Email · Mianji315@gmail.com": "E-mail · Mianji315@gmail.com", "Play UGC Ad 01 with sound": "Lire la publicité UGC 01 avec le son", "Play UGC Ad 02 with sound": "Lire la publicité UGC 02 avec le son", "Play UGC Ad 03 with sound": "Lire la publicité UGC 03 avec le son", "Play UGC Ad 04 with sound": "Lire la publicité UGC 04 avec le son", "Play Usain Bolt vs Justin Gatlin with sound": "Lire Usain Bolt vs Justin Gatlin avec le son", "Usain Bolt vs Justin Gatlin — YouTube Short": "Usain Bolt vs Justin Gatlin — YouTube Short"}, "de": {"Haseeb Zahoor — home": "Haseeb Zahoor — Startseite", "Page sections": "Seitenabschnitte", "Showreel — play A World Without Killers, oryx herd crossing an open desert plain at golden hour": "Showreel — A World Without Killers abspielen, Oryxherde überquert eine offene Wüstenebene zur goldenen Stunde", "Portfolio summary": "Portfolio-Zusammenfassung", "Haseeb Zahoor on social media": "Haseeb Zahoor in sozialen Medien", "Haseeb Zahoor contact details": "Kontaktdaten von Haseeb Zahoor", "Before and after comparison slider": "Vorher-Nachher-Vergleichsregler", "Close video": "Video schließen", "Close post": "Beitrag schließen", "Close chat": "Chat schließen", "Chat with Haseeb's assistant": "Mit Haseebs Assistenten chatten", "Chat with Haseeb’s assistant": "Mit Haseebs Assistenten chatten", "Open chat with Haseeb's assistant": "Chat mit Haseebs Assistenten öffnen", "Quick questions": "Schnellfragen", "Ask about services, films, price…": "Fragen zu Leistungen, Filmen, Preis…", "Video categories": "Videokategorien", "Scroll row back": "Reihe zurückscrollen", "Scroll row forward": "Reihe vorwärtsscrollen", "Email — Mianji315@gmail.com": "E-Mail — Mianji315@gmail.com", "Email · Mianji315@gmail.com": "E-Mail · Mianji315@gmail.com", "Play UGC Ad 01 with sound": "UGC-Anzeige 01 mit Ton abspielen", "Play UGC Ad 02 with sound": "UGC-Anzeige 02 mit Ton abspielen", "Play UGC Ad 03 with sound": "UGC-Anzeige 03 mit Ton abspielen", "Play UGC Ad 04 with sound": "UGC-Anzeige 04 mit Ton abspielen", "Play Usain Bolt vs Justin Gatlin with sound": "Usain Bolt vs Justin Gatlin mit Ton abspielen", "Usain Bolt vs Justin Gatlin — YouTube Short": "Usain Bolt vs Justin Gatlin — YouTube Short"}};
+  var PREFIX = {"es": {"Play excerpt from ": "Reproducir extracto de ", "Play video: ": "Reproducir video: ", "Read: ": "Leer: ", "Showreel — play ": "Showreel — reproducir "}, "fr": {"Play excerpt from ": "Lire l’extrait de ", "Play video: ": "Lire la vidéo : ", "Read: ": "Lire : ", "Showreel — play ": "Showreel — lire "}, "de": {"Play excerpt from ": "Ausschnitt abspielen: ", "Play video: ": "Video abspielen: ", "Read: ": "Lesen: ", "Showreel — play ": "Showreel — abspielen: "}};
+  var LEAD = {"es": "Desde <strong>noviembre de 2026</strong>, trabajo como <strong>editor de video con IA en MotionDock en Lahore, Pakistán</strong>, creando anuncios asistidos por IA para equipos de publicidad y rendimiento, incluidos anuncios estilo UGC, avatares con IA, animación con IA y anuncios musicales con IA. Antes fui <strong>editor de video en Videos Geeks de noviembre de 2025 a octubre de 2026</strong>, y antes <strong>editor de video en Kyaas Group of Companies de noviembre de 2020 a octubre de 2025</strong>.", "fr": "Depuis <strong>novembre 2026</strong>, je travaille comme <strong>monteur vidéo IA chez MotionDock à Lahore, au Pakistan</strong>, où je crée des publicités assistées par IA pour des équipes publicitaires et performance — publicités de type UGC, avatars IA, animation IA et publicités musicales IA. Avant cela, j’étais <strong>monteur vidéo chez Videos Geeks de novembre 2025 à octobre 2026</strong>, et avant encore <strong>monteur vidéo chez Kyaas Group of Companies de novembre 2020 à octobre 2025</strong>.", "de": "Seit <strong>November 2026</strong> arbeite ich als <strong>KI-Videoeditor bei MotionDock in Lahore, Pakistan</strong> und erstelle KI-gestützte Werbevideos für Werbe- und Performance-Teams — darunter UGC-Anzeigen, KI-Avatare, KI-Animation und KI-Song-Anzeigen. Davor war ich <strong>Videoeditor bei Videos Geeks von November 2025 bis Oktober 2026</strong> und davor <strong>Videoeditor bei Kyaas Group of Companies von November 2020 bis Oktober 2025</strong>."};
+  var TITLES_I18N = {"es": "Haseeb Zahoor — Editor de video con IA y creador documental, Lahore", "fr": "Haseeb Zahoor — Monteur vidéo IA et créateur documentaire, Lahore", "de": "Haseeb Zahoor — KI-Videoeditor & Dokumentar-Creator, Lahore"};
+  var META_I18N = {"es": "Haseeb Zahoor — Editor de video con IA en MotionDock, Lahore, Pakistán. 13 películas documentales y 40 videos en total: anuncios de video con IA, anuncios UGC, videos con avatares de IA y edición de formato corto.", "fr": "Haseeb Zahoor — Monteur vidéo IA chez MotionDock, Lahore, Pakistan. 13 films documentaires et 40 vidéos au total — publicités vidéo IA, publicités UGC, vidéos d’avatars IA et montage de formats courts.", "de": "Haseeb Zahoor — KI-Videoeditor bei MotionDock, Lahore, Pakistan. 13 Dokumentarfilme und 40 Videos insgesamt — KI-Videoanzeigen, UGC-Anzeigen, KI-Avatar-Videos und Kurzformat-Schnitt."};
+  var CAT_DOC = {"es": "Documentales", "fr": "Documentaires", "de": "Dokumentationen"};
+  var NAMES = { en: "English", es: "Español", fr: "Français", de: "Deutsch" };
+  window.__hzT = TEXT;
 
   var lead1 = document.querySelector(".about-copy .lead");
   var lead1En = lead1 ? lead1.innerHTML : "";
-  var lead1Ur = "نومبر <strong>2026</strong> سے میں <strong>لاہور، پاکستان میں موشن ڈاک میں اے آئی ویڈیو ایڈیٹر</strong> کے طور پر کام کر رہا ہوں، جہاں اشتہارات اور پرفارمنس ٹیموں کے لیے اے آئی کی مدد سے اشتہاری ویڈیوز بناتا ہوں — جن میں یو جی سی طرز کے اشتہارات، اے آئی اوتار، اے آئی اینی میشن اور اے آئی گانے والے اشتہارات شامل ہیں۔ اس سے پہلے میں <strong>نومبر 2025 سے اکتوبر 2026 تک ویڈیوز گیکس میں ویڈیو ایڈیٹر</strong> تھا، اور اس سے پہلے <strong>نومبر 2020 سے اکتوبر 2025 تک کیاس گروپ آف کمپنیز میں ویڈیو ایڈیٹر</strong> تھا۔";
-
   var textOriginals = new Map();
   var attrOriginals = new Map();
   var titleEn = document.title;
   var meta = document.querySelector('meta[name="description"]');
   var metaEn = meta ? meta.getAttribute("content") : "";
 
-  function translateAttrValue(v) {
-    if (A[v]) return A[v];
-    if (v.indexOf("Play excerpt from ") === 0) return "چلائیں: " + v.slice(18);
-    if (v.indexOf("Read: ") === 0) { var t = v.slice(6).replace(/’/g, "’"); return "پڑھیں: " + (T[t] || T[t.replace("'", "’")] || t); }
-    return null;
-  }
-
-  function applyUr() {
-    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-      acceptNode: function (node) {
-        var tag = node.parentElement && node.parentElement.tagName;
-        if (tag === "SCRIPT" || tag === "STYLE") return NodeFilter.FILTER_REJECT;
-        if (node.parentElement && node.parentElement.closest("#botMessages, #playerDialog, #blogDialog")) return NodeFilter.FILTER_REJECT;
-        return NodeFilter.FILTER_ACCEPT;
-      }
-    });
-    var nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    nodes.forEach(function (node) {
-      var key = node.nodeValue.trim();
-      if (key && T[key]) {
-        if (!textOriginals.has(node)) textOriginals.set(node, node.nodeValue);
-        node.nodeValue = node.nodeValue.replace(key, T[key]);
-      }
-    });
-    if (lead1) lead1.innerHTML = lead1Ur;
-    document.querySelectorAll("[aria-label],[title],[data-label],[placeholder]").forEach(function (el) {
-      if (el.id === "botToggle" || el.id === "langEn" || el.id === "langUr") return;
-      ["aria-label", "title", "data-label", "placeholder"].forEach(function (attr) {
-        var v = el.getAttribute(attr);
-        if (!v) return;
-        var tr = translateAttrValue(v);
-        if (!tr) return;
-        if (!attrOriginals.has(el)) attrOriginals.set(el, {});
-        if (!(attr in attrOriginals.get(el))) attrOriginals.get(el)[attr] = v;
-        el.setAttribute(attr, tr);
-      });
-    });
-    document.title = "حسیب ظہور — اے آئی ویڈیو ایڈیٹر اور دستاویزی تخلیق کار، لاہور";
-    if (meta) meta.setAttribute("content", "حسیب ظہور — لاہور، پاکستان میں موشن ڈاک کے اے آئی ویڈیو ایڈیٹر۔ 13 دستاویزی فلمیں اور مجموعی طور پر 40 ویڈیوز — اے آئی ویڈیو اشتہارات، یو جی سی اشتہارات، اے آئی اوتار ویڈیوز اور شارٹ فارم ایڈیٹنگ۔");
-  }
-
-  function applyEn() {
+  function restore() {
     textOriginals.forEach(function (v, node) { node.nodeValue = v; });
     attrOriginals.forEach(function (attrs, el) {
       Object.keys(attrs).forEach(function (attr) { el.setAttribute(attr, attrs[attr]); });
@@ -4177,24 +3759,147 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
     if (meta) meta.setAttribute("content", metaEn);
   }
 
-  var btnEn = document.getElementById("langEn");
-  var btnUr = document.getElementById("langUr");
+  function translateAttrValue(v, lang) {
+    var a = ATTRS[lang] || {}, t = TEXT[lang] || {}, p = PREFIX[lang] || {};
+    if (a[v]) return a[v];
+    if (t[v]) return t[v];
+    var prefixes = Object.keys(p);
+    for (var i = 0; i < prefixes.length; i++) {
+      var pre = prefixes[i];
+      if (v.indexOf(pre) === 0) {
+        var rest = v.slice(pre.length);
+        if (pre === "Read: " && t[rest]) rest = t[rest];
+        return p[pre] + rest;
+      }
+    }
+    return null;
+  }
+
+  function applyLang(lang) {
+    restore();
+    if (lang === "en" || !TEXT[lang]) return;
+    var dict = TEXT[lang];
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        var el = node.parentElement;
+        if (!el) return NodeFilter.FILTER_REJECT;
+        if (el.tagName === "SCRIPT" || el.tagName === "STYLE") return NodeFilter.FILTER_REJECT;
+        if (el.closest("#botMessages, #playerDialog, #blogDialog, #langWrap")) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var key = node.nodeValue.trim();
+      if (!key) return;
+      var tr = null;
+      if (key === "Documentary" && node.parentElement.closest(".cat-btn, .mobile-nav, nav.main, .channel-head")) {
+        tr = CAT_DOC[lang];
+      } else if (key === "Documentary" && node.parentElement.closest("#documentary-title")) {
+        tr = { es: "Videos", fr: "Vidéos", de: "Dokumentar-" }[lang];
+      } else if (key === "Videos" && node.parentElement.closest("#documentary-title")) {
+        tr = { es: "documentales", fr: "documentaires", de: "videos" }[lang];
+      } else if (dict[key]) {
+        tr = dict[key];
+      }
+      if (tr) {
+        if (!textOriginals.has(node)) textOriginals.set(node, node.nodeValue);
+        node.nodeValue = node.nodeValue.replace(key, tr);
+      }
+    });
+    if (lead1 && LEAD[lang]) lead1.innerHTML = LEAD[lang];
+    document.querySelectorAll("[aria-label],[title],[data-label],[placeholder]").forEach(function (el) {
+      if (el.id === "botToggle" || el.closest("#langWrap")) return;
+      ["aria-label", "title", "data-label", "placeholder"].forEach(function (attr) {
+        var v = el.getAttribute(attr);
+        if (!v) return;
+        var tr = translateAttrValue(v, lang);
+        if (!tr || tr === v) return;
+        if (!attrOriginals.has(el)) attrOriginals.set(el, {});
+        if (!(attr in attrOriginals.get(el))) attrOriginals.get(el)[attr] = v;
+        el.setAttribute(attr, tr);
+      });
+    });
+    if (TITLES_I18N[lang]) document.title = TITLES_I18N[lang];
+    if (meta && META_I18N[lang]) meta.setAttribute("content", META_I18N[lang]);
+  }
+
+  var wrap = document.getElementById("langWrap");
+  var btn = document.getElementById("langBtn");
+  var menu = document.getElementById("langMenu");
+  var currentLabel = document.getElementById("langCurrent");
+  var options = wrap ? Array.prototype.slice.call(wrap.querySelectorAll(".lang-option")) : [];
+  var current = "en";
+
   function setLang(lang, save) {
-    var ur = lang === "ur";
-    document.documentElement.lang = ur ? "ur" : "en";
-    document.documentElement.dir = ur ? "rtl" : "ltr";
-    if (btnEn) btnEn.setAttribute("aria-pressed", ur ? "false" : "true");
-    if (btnUr) btnUr.setAttribute("aria-pressed", ur ? "true" : "false");
-    if (ur) applyUr(); else applyEn();
+    if (!NAMES[lang]) lang = "en";
+    current = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = "ltr";
+    if (currentLabel) currentLabel.textContent = NAMES[lang];
+    if (btn) btn.setAttribute("aria-label", (TEXT[lang] && TEXT[lang]["Language"]) || "Language");
+    options.forEach(function (o) {
+      o.setAttribute("aria-checked", o.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+    applyLang(lang);
     if (save) { try { localStorage.setItem("hz-lang", lang); } catch (e) {} }
     document.dispatchEvent(new Event("hz-langchange"));
   }
-  if (btnEn) btnEn.addEventListener("click", function () { setLang("en", true); });
-  if (btnUr) btnUr.addEventListener("click", function () { setLang("ur", true); });
+  window.__hzSetLang = setLang;
+
+  function openMenu(focusChecked) {
+    if (!menu || !btn) return;
+    menu.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    if (focusChecked) {
+      var target = options.filter(function (o) { return o.getAttribute("data-lang") === current; })[0] || options[0];
+      if (target) target.focus();
+    }
+  }
+  function closeMenu(refocus) {
+    if (!menu || !btn || menu.hidden) return;
+    menu.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+    if (refocus) btn.focus();
+  }
+
+  if (btn && menu) {
+    btn.addEventListener("click", function () {
+      if (menu.hidden) openMenu(false); else closeMenu(false);
+    });
+    btn.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        openMenu(true);
+      }
+    });
+    options.forEach(function (option, index) {
+      option.addEventListener("click", function () {
+        setLang(option.getAttribute("data-lang"), true);
+        closeMenu(true);
+      });
+      option.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowDown") { event.preventDefault(); (options[index + 1] || options[0]).focus(); }
+        else if (event.key === "ArrowUp") { event.preventDefault(); (options[index - 1] || options[options.length - 1]).focus(); }
+        else if (event.key === "Home") { event.preventDefault(); options[0].focus(); }
+        else if (event.key === "End") { event.preventDefault(); options[options.length - 1].focus(); }
+        else if (event.key === "Escape") { event.preventDefault(); closeMenu(true); }
+        else if (event.key === "Tab") { closeMenu(false); }
+      });
+    });
+    document.addEventListener("click", function (event) {
+      if (!menu.hidden && wrap && !wrap.contains(event.target)) closeMenu(false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && !menu.hidden) closeMenu(true);
+    });
+  }
 
   var saved = null;
   try { saved = localStorage.getItem("hz-lang"); } catch (e) {}
-  if (saved === "ur") setLang("ur", false);
+  if (saved && NAMES[saved] && saved !== "en") setLang(saved, false);
+  else if (saved && !NAMES[saved]) { try { localStorage.removeItem("hz-lang"); } catch (e) {} }
 }());
 </script>
 <script>
@@ -4217,22 +3922,9 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
           ["p", "You can see the result in the Work section on the home page: thirteen chapters across desert ecology, ancient Egypt and Florida wetlands, all built this way."]
         ]
       },
-      ur: {
-        cat: "دستاویزی فن", date: "26 دسمبر 2026", read: "4 منٹ مطالعہ",
-        title: "میں اے آئی سے دستاویزی سین کیسے بناتا ہوں",
-        lead: "میرے پورٹ فولیو کی ہر فلم تصویر سے نہیں، آواز سے شروع ہوتی ہے۔ بیانیہ پہلے ریکارڈ ہوتا ہے اور مناظر اس کی پیروی کے لیے بنائے جاتے ہیں — اسکرپٹ کی ہر سطر کے لیے ایک سین۔",
-        body: [
-          ["h3", "پہلے بیانیہ"],
-          ["p", "میں کوئی فریم بنانے سے پہلے بیانیہ لکھتا اور ریکارڈ کرتا ہوں۔ یہ ترتیب اہم ہے: بولی گئی کہانی رفتار، وقفے اور جذبہ طے کرتی ہے، اور تصویر کو اس کی خدمت کرنی ہوتی ہے۔ میری دستاویزی فلموں میں صرف بیانیہ ہوتا ہے — موسیقی نہیں، صوتی اثرات نہیں — اس لیے آواز پوری فلم اٹھاتی ہے اور ہر بصری انتخاب کو اپنی جگہ ثابت کرنی پڑتی ہے۔"],
-          ["h3", "ہر سطر کے لیے ایک سین"],
-          ["p", "آواز طے ہو جانے کے بعد میں اسکرپٹ کو سطروں میں تقسیم کرتا ہوں اور ہر سطر کے لیے ایک بصری سین بناتا ہوں۔ صحرا عبور کرتے ریوڑ کی سطر بالکل وہی شاٹ بنتی ہے؛ قدیم ورکشاپ کی سطر ہاتھ، اوزار اور پتھر بن جاتی ہے۔ سین بہ سین بنانے سے فلم اسکرپٹ کے ساتھ وفادار رہتی ہے۔"],
-          ["h3", "ریٹرو 35mm گریڈ"],
-          ["p", "بنائے گئے مناظر ضرورت سے زیادہ صاف لگ سکتے ہیں، اس لیے میں سفری دستاویزی احساس کی طرف گریڈ کرتا ہوں: ہلکی فلم گرین، مدھم رنگ، نرم پس منظر اور 60fps پر ہاتھ سے فلم بند کی گئی قدرے نامکمل فریمنگ۔ مقصد یہ ہے کہ فوٹیج مشاہدہ شدہ لگے، بنائی گئی نہیں۔"],
-          ["h3", "پریمیئر پرو اور آفٹر ایفیکٹس"],
-          ["p", "جنریشن صرف خام مال ہے۔ فلم پریمیئر پرو میں جوڑی جاتی ہے — ہر سین بیانیے کے مطابق کاٹا جاتا ہے — اور آفٹر ایفیکٹس میں مکمل ہوتی ہے جہاں عنوانات، صفائی اور حتمی گریڈ اکٹھے ہوتے ہیں۔ یہی ایڈٹ اے آئی کلپس کے ڈھیر کو دستاویزی فلم بناتا ہے۔"],
-          ["p", "نتیجہ ہوم پیج کے کام والے حصے میں دیکھ سکتے ہیں: صحرائی ماحولیات، قدیم مصر اور فلوریڈا کی دلدلی زمینوں پر تیرہ ابواب، سب اسی طرح بنائے گئے۔"]
-        ]
-      }
+      es: {"cat": "Oficio documental", "date": "26 de diciembre de 2026", "read": "4 min de lectura", "title": "Cómo construyo una escena documental con IA", "lead": "Cada película de mi portafolio empieza como una voz, no como una imagen. La narración se graba primero y las imágenes se construyen para seguirla: una escena por cada línea del guion.", "body": [["h3", "Primero la narración"], ["p", "Escribo y grabo la narración antes de generar un solo fotograma. Ese orden importa: la historia hablada decide el ritmo, las pausas y la emoción, y la imagen tiene que servirla. Mis documentales usan solo narración, sin música ni efectos de sonido, así que la voz sostiene toda la película y cada decisión visual tiene que ganarse su lugar bajo ella."], ["h3", "Una escena por línea"], ["p", "Cuando la voz está cerrada, divido el guion en líneas y diseño una escena visual para cada una. Una línea sobre una manada cruzando una llanura desértica se convierte exactamente en ese plano; una línea sobre un taller antiguo se convierte en manos, herramientas y piedra. Construir escena a escena mantiene la película fiel al guion y evita que las imágenes se desvíen hacia material bonito pero sin sentido."], ["h3", "Una gradación retro de 35 mm"], ["p", "Las escenas generadas pueden verse demasiado limpias, así que gradúo hacia una sensación de documental de viaje: grano de película sutil, color desaturado, fondos suaves y encuadre ligeramente imperfecto, cámara en mano a 60 fps. El objetivo es material que se sienta observado, no renderizado, como si una cámara hubiera estado realmente allí."], ["h3", "Premiere Pro y After Effects"], ["p", "La generación es solo la materia prima. La película se monta en Premiere Pro —cortando cada escena según la narración, ajustando pausas, comprobando que cada línea aterrice— y se termina en After Effects, donde se juntan títulos, limpieza y gradación final. Ese montaje es donde un montón de clips de IA se convierte en un documental."], ["p", "Puedes ver el resultado en la sección Trabajo de la página principal: trece capítulos sobre ecología del desierto, el antiguo Egipto y los humedales de Florida, todos construidos así."]]},
+      fr: {"cat": "Métier documentaire", "date": "26 décembre 2026", "read": "4 min de lecture", "title": "Comment je construis une scène documentaire avec l’IA", "lead": "Chaque film de mon portfolio commence comme une voix, pas comme une image. La narration est enregistrée d’abord, et les visuels sont construits pour la suivre — une scène pour chaque ligne du script.", "body": [["h3", "La narration d’abord"], ["p", "J’écris et j’enregistre la narration avant de générer une seule image. Cet ordre compte : l’histoire racontée décide du rythme, des pauses et de l’émotion, et l’image doit la servir. Mes documentaires n’utilisent que la narration — pas de musique, pas d’effets sonores — la voix porte donc tout le film et chaque choix visuel doit gagner sa place sous elle."], ["h3", "Une scène par ligne"], ["p", "Une fois la voix verrouillée, je découpe le script en lignes et je conçois une scène visuelle pour chacune. Une ligne sur un troupeau traversant une plaine désertique devient exactement ce plan ; une ligne sur un atelier antique devient des mains, des outils et de la pierre. Construire scène par scène garde le film fidèle au script et empêche les visuels de dériver vers des images jolies mais sans sens."], ["h3", "Un étalonnage rétro 35 mm"], ["p", "Les scènes générées peuvent sembler trop propres, j’étalonne donc vers un rendu de documentaire de voyage : grain de film subtil, couleur désaturée, arrière-plans doux et cadrage légèrement imparfait, caméra à la main à 60 ips. Le but est des images qui semblent observées plutôt que rendues — comme si une caméra était vraiment là."], ["h3", "Premiere Pro et After Effects"], ["p", "La génération n’est que la matière première. Le film est assemblé dans Premiere Pro — chaque scène coupée sur la narration, les pauses resserrées, chaque ligne vérifiée — et terminé dans After Effects, où titres, nettoyage et étalonnage final se rejoignent. C’est ce montage qui transforme un tas de clips IA en documentaire."], ["p", "Vous pouvez voir le résultat dans la section Travaux de la page d’accueil : treize chapitres sur l’écologie du désert, l’Égypte antique et les zones humides de Floride, tous construits ainsi."]]},
+      de: {"cat": "Dokumentarhandwerk", "date": "26. Dezember 2026", "read": "4 Min. Lesezeit", "title": "Wie ich eine Dokumentarszene mit KI baue", "lead": "Jeder Film in meinem Portfolio beginnt als Stimme, nicht als Bild. Die Narration wird zuerst aufgenommen, und die Bilder werden gebaut, um ihr zu folgen — eine Szene für jede Zeile des Skripts.", "body": [["h3", "Narration zuerst"], ["p", "Ich schreibe und nehme die Narration auf, bevor ich ein einziges Bild generiere. Diese Reihenfolge zählt: Die gesprochene Geschichte bestimmt Tempo, Pausen und Emotion, und das Bild muss ihr dienen. Meine Dokumentationen nutzen nur Narration — keine Musik, keine Soundeffekte — also trägt die Stimme den ganzen Film, und jede visuelle Entscheidung muss sich ihren Platz darunter verdienen."], ["h3", "Eine Szene pro Zeile"], ["p", "Sobald die Stimme feststeht, zerlege ich das Skript in Zeilen und entwerfe für jede eine visuelle Szene. Eine Zeile über eine Herde, die eine Wüstenebene überquert, wird genau diese Einstellung; eine Zeile über eine antike Werkstatt wird zu Händen, Werkzeugen und Stein. Szene für Szene zu bauen hält den Film ehrlich gegenüber dem Skript und verhindert, dass die Bilder in hübsches, aber bedeutungsloses Material abdriften."], ["h3", "Ein Retro-35-mm-Grading"], ["p", "Generierte Szenen können zu sauber aussehen, also grade ich in Richtung Reisedokumentar-Gefühl: feines Filmkorn, entsättigte Farbe, weiche Hintergründe und leicht unvollkommene Handkamera-Kadrierung mit 60 fps. Das Ziel ist Material, das sich beobachtet anfühlt statt gerendert — als wäre eine Kamera wirklich dort gewesen."], ["h3", "Premiere Pro und After Effects"], ["p", "Generierung ist nur das Rohmaterial. Der Film wird in Premiere Pro zusammengesetzt — jede Szene auf die Narration geschnitten, Pausen gestrafft, geprüft, dass jede Zeile sitzt — und in After Effects fertiggestellt, wo Titel, Bereinigung und finales Grading zusammenkommen. Dieser Schnitt ist der Punkt, an dem ein Haufen KI-Clips zu einer Dokumentation wird."], ["p", "Das Ergebnis sehen Sie im Bereich Arbeiten auf der Startseite: dreizehn Kapitel über Wüstenökologie, das alte Ägypten und Floridas Feuchtgebiete, alle so gebaut."]]}
     },
     "ugc-ads": {
       en: {
@@ -4249,20 +3941,9 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
           ["p", "That is the balance I aim for in the UGC-style ads I make at MotionDock: built like ads underneath, felt like content on top."]
         ]
       },
-      ur: {
-        cat: "اے آئی ویڈیو اشتہارات", date: "20 دسمبر 2026", read: "3 منٹ مطالعہ",
-        title: "یو جی سی اشتہارات جو اشتہار محسوس نہ ہوں",
-        lead: "یو جی سی اشتہار تب کام کرتا ہے جب وہ ایسا لگے جیسے کسی اصل شخص نے اپنے فون سے فلمایا ہو — نہ کہ کوئی چمکدار اشتہار جو فیڈ میں آ گیا ہو۔",
-        body: [
-          ["h3", "ہمیشہ فون پہلے"],
-          ["p", "یو جی سی فون پر دیکھا جاتا ہے، عموماً آدھی آواز کے ساتھ اور انگوٹھا اسکرول کے لیے تیار۔ اس لیے فریمنگ فون کے لیے ہوتی ہے: عمودی ترکیب، پروڈکٹ اور شخص فریم میں بڑے، اور کوئی اہم چیز کناروں پر چھپی نہیں۔ اگر سمجھنے کے لیے سنیما اسکرین چاہیے تو وہ یو جی سی نہیں۔"],
-          ["h3", "ہک ہی اشتہار ہے"],
-          ["p", "پہلے سیکنڈ سب کچھ طے کرتے ہیں۔ یو جی سی اشتہار کو مسئلے، نتیجے یا تجسس سے کھلنا چاہیے — ایسی سطر جس پر دیکھنے والا واقعی رکے — برانڈ کا ذکر اس کے بعد۔ میں ان اشتہارات کو پہلے اسی ہک، پھر کہانی، اور آخر میں ایک واضح کال ٹو ایکشن کے گرد بناتا ہوں۔"],
-          ["h3", "قدرتی، چمکدار نہیں"],
-          ["p", "تخلیق کار کے انداز کا مطلب ہے قدرتی روشنی، کیمرے سے براہ راست بات کرنے کی توانائی، اور ایسی ایڈیٹنگ جو انسان کی گفتگو لگے، اسٹوڈیو کی پیشکش نہیں۔ زیادہ چمک اس اعتماد کو ختم کر دیتی ہے جس سے یہ فارمیٹ کام کرتا ہے۔"],
-          ["p", "موشن ڈاک میں بنائے جانے والے یو جی سی اشتہارات میں یہی توازن میرا مقصد ہے: اندر سے اشتہار کی طرح بنے، اوپر سے مواد کی طرح محسوس ہوں۔"]
-        ]
-      }
+      es: {"cat": "Anuncios de video con IA", "date": "20 de diciembre de 2026", "read": "3 min de lectura", "title": "Anuncios UGC que no se sienten como anuncios", "lead": "Un anuncio UGC funciona cuando parece algo que una persona real filmó con su teléfono, no un comercial pulido que entró al feed.", "body": [["h3", "Pensado para el teléfono, siempre"], ["p", "El UGC se ve en un teléfono, normalmente con el sonido a medias y el pulgar listo para desplazar. Por eso el encuadre es para teléfono: composición vertical, el producto y la persona grandes en el cuadro y nada importante escondido en los bordes. Si necesita una pantalla de cine para entenderse, no es UGC."], ["h3", "El gancho es el anuncio"], ["p", "Los primeros segundos lo deciden todo. Un anuncio UGC tiene que abrir con el problema, el resultado o la curiosidad —una línea por la que un espectador realmente se detendría— antes de mencionar la marca. Estructuro estos anuncios primero en torno a ese gancho inicial, luego la historia y al final una llamada a la acción clara."], ["h3", "Nativo, no pulido"], ["p", "Estilo creador significa luz natural, energía directa a cámara y una edición que se siente como una persona hablando, no un estudio presentando. Pulir demasiado mata la confianza que hace funcionar el formato. El oficio está en la estructura —gancho, historia, prueba, llamada a la acción— mientras la superficie se mantiene humana."], ["p", "Ese es el equilibrio que busco en los anuncios estilo UGC que hago en MotionDock: construidos como anuncios por dentro, sentidos como contenido por fuera."]]},
+      fr: {"cat": "Publicités vidéo IA", "date": "20 décembre 2026", "read": "3 min de lecture", "title": "Des publicités UGC qui ne ressemblent pas à des publicités", "lead": "Une publicité UGC fonctionne quand elle ressemble à quelque chose qu’une vraie personne a filmé avec son téléphone — pas à un spot poli qui s’est égaré dans le fil.", "body": [["h3", "Pensé pour le téléphone, toujours"], ["p", "L’UGC se regarde sur un téléphone, souvent avec le son à moitié et le pouce prêt à faire défiler. Le cadrage est donc pensé pour le téléphone : composition verticale, le produit et la personne en grand dans le cadre, et rien d’important caché sur les bords. S’il faut un écran de cinéma pour comprendre, ce n’est pas de l’UGC."], ["h3", "L’accroche, c’est la publicité"], ["p", "Les premières secondes décident de tout. Une publicité UGC doit ouvrir sur le problème, le résultat ou la curiosité — une phrase pour laquelle un spectateur s’arrêterait vraiment — avant même de mentionner la marque. Je structure ces publicités d’abord autour de cette accroche, puis l’histoire, puis un appel à l’action clair à la fin."], ["h3", "Natif, pas poli"], ["p", "Le style créateur, c’est la lumière naturelle, l’énergie face caméra et un montage qui ressemble à une personne qui parle, pas à un studio qui présente. Trop polir tue la confiance qui fait fonctionner le format. Le métier est dans la structure — accroche, histoire, preuve, appel à l’action — pendant que la surface reste humaine."], ["p", "C’est l’équilibre que je vise dans les publicités de type UGC que je réalise chez MotionDock : construites comme des publicités en dessous, ressenties comme du contenu au-dessus."]]},
+      de: {"cat": "KI-Videoanzeigen", "date": "20. Dezember 2026", "read": "3 Min. Lesezeit", "title": "UGC-Anzeigen, die sich nicht wie Anzeigen anfühlen", "lead": "Eine UGC-Anzeige funktioniert, wenn sie aussieht wie etwas, das eine echte Person mit ihrem Handy gefilmt hat — nicht wie ein polierter Werbespot, der in den Feed geraten ist.", "body": [["h3", "Handy-zuerst, immer"], ["p", "UGC wird auf dem Handy angesehen, meist mit halb heruntergedrehtem Ton und einem Daumen, der bereit ist zu scrollen. Also ist die Kadrierung handy-zuerst: vertikale Komposition, Produkt und Person groß im Bild und nichts Wichtiges an den Rändern versteckt. Wenn es eine Kinoleinwand braucht, um Sinn zu ergeben, ist es kein UGC."], ["h3", "Der Hook ist die Anzeige"], ["p", "Die ersten Sekunden entscheiden alles. Eine UGC-Anzeige muss mit dem Problem, dem Ergebnis oder der Neugier öffnen — einer Zeile, für die ein Zuschauer wirklich anhalten würde — bevor sie je die Marke erwähnt. Ich strukturiere diese Anzeigen zuerst um diesen Eröffnungs-Hook, dann die Geschichte, dann einen klaren Call-to-Action am Ende."], ["h3", "Nativ, nicht poliert"], ["p", "Creator-Stil bedeutet natürliches Licht, Direkt-in-die-Kamera-Energie und einen Schnitt, der sich anfühlt wie eine sprechende Person, nicht wie ein präsentierendes Studio. Zu viel Politur tötet das Vertrauen, das das Format funktionieren lässt. Das Handwerk liegt in der Struktur — Hook, Geschichte, Beweis, Call-to-Action — während die Oberfläche menschlich bleibt."], ["p", "Das ist die Balance, die ich bei den UGC-Anzeigen anstrebe, die ich bei MotionDock mache: unten wie Anzeigen gebaut, oben wie Inhalte gefühlt."]]}
     },
     "ai-avatars": {
       en: {
@@ -4279,20 +3960,9 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
           ["p", "If your brand publishes explainers or product videos regularly, an avatar series is worth testing. Message me on WhatsApp with your idea and I will tell you honestly whether an avatar fits it."]
         ]
       },
-      ur: {
-        cat: "اے آئی اوتار", date: "13 دسمبر 2026", read: "3 منٹ مطالعہ",
-        title: "برانڈز کے لیے اے آئی اوتار: کب کارآمد ہوتے ہیں",
-        lead: "اے آئی اوتار انسان کا متبادل نہیں۔ یہ اس مواد کے لیے ایک مستقل پیش کنندہ ہے جو برانڈ کو بار بار شائع کرنا ہوتا ہے۔",
-        body: [
-          ["h3", "اوتار کہاں جگہ بناتے ہیں"],
-          ["p", "وضاحتیں، پروڈکٹ کی رہنمائی اور بار بار کے اعلانات وہ جگہیں ہیں جہاں اوتار چمکتے ہیں۔ اسکرپٹ ہر ہفتے بدلتا ہے؛ چہرہ، آواز اور فریمنگ وہی رہتے ہیں۔ یہ مستقل مزاجی سلسلے کو ایک شو کا احساس دیتی ہے، اور شوٹنگ شیڈول سے بالکل نکل جاتی ہے۔"],
-          ["h3", "پروڈکٹ کہانی"],
-          ["p", "پروڈکٹ کہانی میں اوتار بیانیہ اٹھاتا ہے جبکہ پروڈکٹ دکھانے کا کام کرتی ہے — پیش کنندہ کی سطروں کے گرد کٹ اوے، کلوز اپ اور مظاہرے۔ اوتار ویڈیو کو میزبان دیتا ہے؛ ایڈٹ اسے ثبوت دیتا ہے۔"],
-          ["h3", "کہاں کارآمد نہیں"],
-          ["p", "جہاں اصل جذبہ، اصل مقامات یا اصل لوگوں کا فوری ردعمل چاہیے، وہاں فلم بندی یا دستاویزی مناظر ہی بہتر ہیں۔ دل سے دیا گیا تاثر اوتار سے پڑھوانا کسی کے کام کا نہیں۔ پیغام کے لیے درست فارمیٹ چننا ہی اصل کام ہے۔"],
-          ["p", "اگر آپ کا برانڈ باقاعدگی سے وضاحتیں یا پروڈکٹ ویڈیوز شائع کرتا ہے تو اوتار سلسلہ آزمانے کے قابل ہے۔ اپنا خیال واٹس ایپ پر بھیجیں، میں ایمانداری سے بتاؤں گا کہ اوتار اس کے لیے موزوں ہے یا نہیں۔"]
-        ]
-      }
+      es: {"cat": "Avatares con IA", "date": "13 de diciembre de 2026", "read": "3 min de lectura", "title": "Avatares con IA para marcas: cuándo funcionan", "lead": "Un avatar con IA no es un reemplazo de una persona. Es un presentador constante para el contenido que una marca necesita publicar una y otra vez.", "body": [["h3", "Dónde los avatares se ganan su lugar"], ["p", "Explicaciones, recorridos de producto y anuncios repetidos es donde los avatares brillan. El guion cambia cada semana; el rostro, la voz y el encuadre se mantienen. Esa constancia hace que una serie se sienta como un solo programa en lugar de un montón de clips sin relación, y elimina la grabación del calendario por completo."], ["h3", "Narrativa de producto"], ["p", "Para la narrativa de producto, el avatar lleva la historia mientras el producto hace la muestra: cortes, primeros planos y demostraciones editados en torno a las líneas del presentador. El avatar le da al video un anfitrión; la edición le da la prueba."], ["h3", "Dónde no funcionan"], ["p", "Todo lo que necesita emoción real, lugares reales o personas reales reaccionando en el momento sigue siendo mejor filmado o construido como escenas estilo documental. Un avatar leyendo un testimonio sincero no ayuda a nadie. Elegir el formato correcto para el mensaje es la mayor parte del trabajo."], ["p", "Si tu marca publica explicaciones o videos de producto con regularidad, vale la pena probar una serie con avatar. Escríbeme por WhatsApp con tu idea y te diré honestamente si un avatar encaja."]]},
+      fr: {"cat": "Avatars IA", "date": "13 décembre 2026", "read": "3 min de lecture", "title": "Avatars IA pour les marques : quand ils fonctionnent", "lead": "Un avatar IA n’est pas un remplacement d’une personne. C’est un présentateur constant pour le contenu qu’une marque doit publier encore et encore.", "body": [["h3", "Où les avatars gagnent leur place"], ["p", "Explicatifs, présentations de produit et annonces récurrentes : c’est là que les avatars brillent. Le script change chaque semaine ; le visage, la voix et le cadrage restent les mêmes. Cette constance fait qu’une série ressemble à une seule émission plutôt qu’à un tas de clips sans rapport, et elle retire complètement le tournage du planning."], ["h3", "Récit produit"], ["p", "Pour le récit produit, l’avatar porte la narration pendant que le produit fait la démonstration — plans de coupe, gros plans et démonstrations montés autour des phrases du présentateur. L’avatar donne un hôte à la vidéo ; le montage lui donne la preuve."], ["h3", "Où ils ne fonctionnent pas"], ["p", "Tout ce qui demande une émotion réelle, des lieux réels ou de vraies personnes réagissant sur le moment reste mieux filmé ou construit comme des scènes de type documentaire. Un avatar lisant un témoignage sincère n’aide personne. Choisir le bon format pour le message, c’est l’essentiel du travail."], ["p", "Si votre marque publie régulièrement des explicatifs ou des vidéos produit, une série avec avatar vaut le test. Écrivez-moi sur WhatsApp avec votre idée et je vous dirai honnêtement si un avatar convient."]]},
+      de: {"cat": "KI-Avatare", "date": "13. Dezember 2026", "read": "3 Min. Lesezeit", "title": "KI-Avatare für Marken: Wann sie funktionieren", "lead": "Ein KI-Avatar ist kein Ersatz für eine Person. Er ist ein konstanter Moderator für Inhalte, die eine Marke immer wieder veröffentlichen muss.", "body": [["h3", "Wo Avatare ihren Platz verdienen"], ["p", "Erklärvideos, Produktführungen und wiederkehrende Ankündigungen sind der Ort, an dem Avatare glänzen. Das Skript ändert sich jede Woche; Gesicht, Stimme und Kadrierung bleiben gleich. Diese Konstanz lässt eine Serie wie eine einzige Show wirken statt wie ein Haufen zusammenhangloser Clips, und sie entfernt den Dreh komplett aus dem Zeitplan."], ["h3", "Produktgeschichten"], ["p", "Bei Produktgeschichten trägt der Avatar die Erzählung, während das Produkt das Zeigen übernimmt — Zwischenschnitte, Nahaufnahmen und Demonstrationen, geschnitten um die Zeilen des Moderators. Der Avatar gibt dem Video einen Gastgeber; der Schnitt gibt ihm den Beweis."], ["h3", "Wo sie nicht funktionieren"], ["p", "Alles, was echte Emotion, echte Orte oder echte Menschen braucht, die im Moment reagieren, wird weiterhin besser gefilmt oder als dokumentarische Szenen gebaut. Ein Avatar, der ein herzliches Testimonial vorliest, hilft niemandem. Das richtige Format für die Botschaft zu wählen ist der größte Teil der Arbeit."], ["p", "Wenn Ihre Marke regelmäßig Erklär- oder Produktvideos veröffentlicht, ist eine Avatar-Serie einen Test wert. Schreiben Sie mir Ihre Idee auf WhatsApp, und ich sage Ihnen ehrlich, ob ein Avatar dazu passt."]]}
     },
     "ai-toolkit": {
       en: {
@@ -4314,25 +3984,9 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
           ["p", "Tools change every few months, and I test new ones as they arrive. What does not change is the order of work: story first, scenes second, edit last. A new model can make a prettier clip, but it cannot decide what the clip is for. That part is still the editor's job — and it is the part I enjoy most."]
         ]
       },
-      ur: {
-        cat: "اوزار", date: "6 دسمبر 2026", read: "4 منٹ مطالعہ",
-        title: "2026 میں میرے اے آئی ویڈیو اوزار",
-        lead: "کوئی ایک اوزار مکمل ویڈیو نہیں بناتا۔ میرے اوزار دو حصوں میں بٹے ہیں: جنریشن کے اوزار جو خام مناظر بناتے ہیں، اور ایڈیٹنگ کے اوزار جو انہیں فلم یا اشتہار بناتے ہیں۔",
-        body: [
-          ["h3", "جنریشن: فلو، ہگزفیلڈ، کلنگ، سیڈانس"],
-          ["ul", [
-            "<strong>Google Flow</strong> — دستاویزی کام کے لیے سین جنریشن، اسکرپٹ سے سطر بہ سطر شاٹس بنانا۔",
-            "<strong>Higgsfield</strong> — فریم اور کلپس جہاں کیمرہ حرکت اور کردار کی مستقل مزاجی اہم ہو۔",
-            "<strong>Kling</strong> — لمبے، سنیمائی کلپس جب سین کو سانس لینے کی جگہ چاہیے۔",
-            "<strong>Seedance</strong> — اشتہاری ویڈیوز اور ان کی اقسام کے لیے تیز، لچکدار جنریشن۔"
-          ]],
-          ["p", "ہر جنریٹر کا احساس مختلف ہے، اس لیے انتخاب شاٹ پر منحصر ہے: کتنی حرکت چاہیے، کردار کتنا مستقل رہنا چاہیے، اور حتمی گریڈ اس کے ساتھ کیا کرے گا۔"],
-          ["h3", "ایڈیٹنگ: پریمیئر پرو اور آفٹر ایفیکٹس"],
-          ["p", "سب کچھ کٹ کے لیے پریمیئر پرو میں آتا ہے — بیانیے کے مطابق رفتار، ہک کی چستی، کہانی کی شکل — اور عنوانات، اینی میشن، صفائی اور تکمیل کے لیے آفٹر ایفیکٹس۔ جنریشن اختیارات دیتی ہے؛ ایڈیٹنگ فیصلے کرتی ہے۔"],
-          ["h3", "ایماندارانہ بات"],
-          ["p", "اوزار ہر چند ماہ بدلتے ہیں اور میں نئے اوزار آتے ہی آزماتا ہوں۔ جو نہیں بدلتا وہ کام کی ترتیب ہے: پہلے کہانی، پھر مناظر، آخر میں ایڈٹ۔ نیا ماڈل خوبصورت کلپ بنا سکتا ہے، مگر یہ فیصلہ نہیں کر سکتا کہ کلپ کس لیے ہے۔ یہ حصہ اب بھی ایڈیٹر کا کام ہے — اور یہی حصہ مجھے سب سے زیادہ پسند ہے۔"]
-        ]
-      }
+      es: {"cat": "Herramientas", "date": "6 de diciembre de 2026", "read": "4 min de lectura", "title": "Mis herramientas de video con IA en 2026", "lead": "Ninguna herramienta por sí sola hace un video terminado. Mis herramientas se dividen en dos mitades: herramientas de generación que crean las escenas en bruto y herramientas de edición que las convierten en una película o un anuncio.", "body": [["h3", "Generación: Flow, Higgsfield, Kling, Seedance"], ["ul", ["<strong>Google Flow</strong> — generación de escenas para trabajo documental, construyendo planos línea a línea desde el guion.", "<strong>Higgsfield</strong> — fotogramas y clips donde importan el movimiento de cámara y la constancia del personaje.", "<strong>Kling</strong> — clips más largos y cinematográficos cuando una escena necesita espacio para respirar.", "<strong>Seedance</strong> — generación rápida y flexible para anuncios y variaciones."]], ["p", "Cada generador tiene una sensación distinta, así que la elección depende del plano: cuánto movimiento necesita, qué tan constante debe mantenerse un personaje y cómo lo tratará la gradación final."], ["h3", "Edición: Premiere Pro y After Effects"], ["p", "Todo termina en Premiere Pro para el corte —ritmo contra la narración, ganchos ajustados, forma de la historia— y en After Effects para títulos, animación, limpieza y acabado. La generación da opciones; la edición toma decisiones."], ["h3", "La parte honesta"], ["p", "Las herramientas cambian cada pocos meses y pruebo las nuevas cuando llegan. Lo que no cambia es el orden del trabajo: primero la historia, luego las escenas, al final la edición. Un modelo nuevo puede hacer un clip más bonito, pero no puede decidir para qué es el clip. Esa parte sigue siendo trabajo del editor, y es la parte que más disfruto."]]},
+      fr: {"cat": "Outils", "date": "6 décembre 2026", "read": "4 min de lecture", "title": "Ma boîte à outils vidéo IA en 2026", "lead": "Aucun outil seul ne fait une vidéo terminée. Ma boîte à outils se divise en deux moitiés : des outils de génération qui créent les scènes brutes, et des outils de montage qui les transforment en film ou en publicité.", "body": [["h3", "Génération : Flow, Higgsfield, Kling, Seedance"], ["ul", ["<strong>Google Flow</strong> — génération de scènes pour le travail documentaire, en construisant les plans ligne par ligne depuis le script.", "<strong>Higgsfield</strong> — images et clips où le mouvement de caméra et la constance du personnage comptent.", "<strong>Kling</strong> — clips plus longs et cinématographiques quand une scène a besoin d’espace pour respirer.", "<strong>Seedance</strong> — génération rapide et flexible pour les publicités et les variations."]], ["p", "Chaque générateur a un rendu différent, le choix dépend donc du plan : combien de mouvement il faut, à quel point un personnage doit rester constant, et comment l’étalonnage final le traitera."], ["h3", "Montage : Premiere Pro et After Effects"], ["p", "Tout finit dans Premiere Pro pour la coupe — rythme contre la narration, accroches resserrées, forme de l’histoire — et After Effects pour les titres, l’animation, le nettoyage et la finition. La génération donne des options ; le montage prend des décisions."], ["h3", "La partie honnête"], ["p", "Les outils changent tous les quelques mois, et je teste les nouveaux quand ils arrivent. Ce qui ne change pas, c’est l’ordre du travail : l’histoire d’abord, les scènes ensuite, le montage en dernier. Un nouveau modèle peut faire un clip plus joli, mais il ne peut pas décider à quoi sert le clip. Cette partie reste le travail du monteur — et c’est celle que je préfère."]]},
+      de: {"cat": "Werkzeuge", "date": "6. Dezember 2026", "read": "4 Min. Lesezeit", "title": "Mein KI-Video-Toolkit 2026", "lead": "Kein einzelnes Werkzeug macht ein fertiges Video. Mein Toolkit teilt sich in zwei Hälften: Generierungswerkzeuge, die die rohen Szenen erstellen, und Schnittwerkzeuge, die sie in einen Film oder eine Anzeige verwandeln.", "body": [["h3", "Generierung: Flow, Higgsfield, Kling, Seedance"], ["ul", ["<strong>Google Flow</strong> — Szenengenerierung für Dokumentararbeit, Einstellungen Zeile für Zeile aus dem Skript gebaut.", "<strong>Higgsfield</strong> — Bilder und Clips, bei denen Kamerabewegung und Charakterkonstanz zählen.", "<strong>Kling</strong> — längere, kinoreife Clips, wenn eine Szene Raum zum Atmen braucht.", "<strong>Seedance</strong> — schnelle, flexible Generierung für Werbevideos und Varianten."]], ["p", "Jeder Generator hat ein anderes Gefühl, also hängt die Wahl von der Einstellung ab: wie viel Bewegung sie braucht, wie konstant ein Charakter bleiben muss und wie das finale Grading sie behandeln wird."], ["h3", "Schnitt: Premiere Pro und After Effects"], ["p", "Alles landet in Premiere Pro für den Schnitt — Tempo gegen die Narration, Hooks gestrafft, Geschichte geformt — und in After Effects für Titel, Animation, Bereinigung und Finish. Generierung gibt Optionen; Schnitt trifft Entscheidungen."], ["h3", "Der ehrliche Teil"], ["p", "Werkzeuge ändern sich alle paar Monate, und ich teste neue, wenn sie ankommen. Was sich nicht ändert, ist die Arbeitsreihenfolge: Geschichte zuerst, Szenen zweitens, Schnitt zuletzt. Ein neues Modell kann einen hübscheren Clip machen, aber es kann nicht entscheiden, wofür der Clip da ist. Dieser Teil bleibt die Arbeit des Editors — und es ist der Teil, den ich am meisten genieße."]]}
     }
   };
 
@@ -4341,8 +3995,9 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   var current = null, lastTrigger = null;
 
   function render(key) {
-    var lang = document.documentElement.lang === "ur" ? "ur" : "en";
-    var post = POSTS[key][lang];
+    var lang = document.documentElement.lang;
+    if (lang !== "es" && lang !== "fr" && lang !== "de") lang = "en";
+    var post = POSTS[key][lang] || POSTS[key].en;
     var html = '<div class="post-meta"><span>' + post.cat + '</span><span>' + post.date + '</span><span>' + post.read + '</span></div>';
     html += '<h2 id="blogDialogTitle">' + post.title + '</h2>';
     html += '<p class="blog-lead">' + post.lead + '</p>';
@@ -4353,8 +4008,9 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
         html += "<" + block[0] + ">" + block[1] + "</" + block[0] + ">";
       }
     });
-    var ctaText = lang === "ur" ? "اپنی ویڈیو کے لیے ایسا ہی کام چاہیے؟" : "Want work like this for your video?";
-    var ctaBtn = lang === "ur" ? "واٹس ایپ پر رابطہ کریں" : "Message on WhatsApp";
+    var cta = {"en": ["Want work like this for your video?", "Message on WhatsApp"], "es": ["¿Quieres un trabajo así para tu video?", "Escribir por WhatsApp"], "fr": ["Vous voulez un travail comme celui-ci pour votre vidéo ?", "Écrire sur WhatsApp"], "de": ["Möchten Sie solche Arbeit für Ihr Video?", "Auf WhatsApp schreiben"]}[lang];
+    var ctaText = cta[0];
+    var ctaBtn = cta[1];
     html += '<div class="blog-cta"><p>' + ctaText + '</p><a class="btn btn-amber" href="https://wa.me/923224140371" target="_blank" rel="noopener">' + ctaBtn + '</a></div>';
     copy.innerHTML = html;
     copy.scrollTop = 0;
@@ -4535,18 +4191,7 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   PAGES.forEach(function (id) { pageEls[id] = document.getElementById(id); });
   if (!pageEls.blog || !pageEls["cash-cow"]) return;
 
-  var TITLES = {
-    home: { en: "Haseeb Zahoor — AI Video Editor & Documentary Creator, Lahore",
-            ur: "حسیب ظہور — اے آئی ویڈیو ایڈیٹر اور دستاویزی تخلیق کار، لاہور" },
-    blog: { en: "Blog — Haseeb Zahoor", ur: "بلاگ — حسیب ظہور" },
-    "cash-cow": { en: "Cash Cow Videos — Haseeb Zahoor", ur: "کیش کاؤ ویڈیوز — حسیب ظہور" },
-    "cashcow-drive": { en: "CashCow Drive Videos — Haseeb Zahoor", ur: "کیش کاؤ ڈرائیو ویڈیوز — حسیب ظہور" },
-    vlogs: { en: "Vlogs — Haseeb Zahoor", ur: "ولاگز — حسیب ظہور" },
-    talking: { en: "Talking Videos — Haseeb Zahoor", ur: "ٹاکنگ ویڈیوز — حسیب ظہور" },
-    podcasts: { en: "Podcasts — Haseeb Zahoor", ur: "پوڈکاسٹس — حسیب ظہور" },
-    documentary: { en: "Documentary Videos — Haseeb Zahoor", ur: "دستاویزی ویڈیوز — حسیب ظہور" },
-    "youtube-shorts": { en: "YouTube Shorts — Haseeb Zahoor", ur: "یوٹیوب شارٹس — حسیب ظہور" }
-  };
+  var TITLES = {"home": {"en": "Haseeb Zahoor — AI Video Editor & Documentary Creator, Lahore", "es": "Haseeb Zahoor — Editor de video con IA y creador documental, Lahore", "fr": "Haseeb Zahoor — Monteur vidéo IA et créateur documentaire, Lahore", "de": "Haseeb Zahoor — KI-Videoeditor & Dokumentar-Creator, Lahore"}, "blog": {"en": "Blog — Haseeb Zahoor", "es": "Blog — Haseeb Zahoor", "fr": "Blog — Haseeb Zahoor", "de": "Blog — Haseeb Zahoor"}, "cash-cow": {"en": "Cash Cow Videos — Haseeb Zahoor", "es": "Videos Cash Cow — Haseeb Zahoor", "fr": "Vidéos Cash Cow — Haseeb Zahoor", "de": "Cash-Cow-Videos — Haseeb Zahoor"}, "cashcow-drive": {"en": "CashCow Drive Videos — Haseeb Zahoor", "es": "Videos CashCow Drive — Haseeb Zahoor", "fr": "Vidéos CashCow Drive — Haseeb Zahoor", "de": "CashCow-Drive-Videos — Haseeb Zahoor"}, "vlogs": {"en": "Vlogs — Haseeb Zahoor", "es": "Vlogs — Haseeb Zahoor", "fr": "Vlogs — Haseeb Zahoor", "de": "Vlogs — Haseeb Zahoor"}, "talking": {"en": "Talking Videos — Haseeb Zahoor", "es": "Videos Talking — Haseeb Zahoor", "fr": "Vidéos Talking — Haseeb Zahoor", "de": "Talking-Videos — Haseeb Zahoor"}, "podcasts": {"en": "Podcasts — Haseeb Zahoor", "es": "Podcasts — Haseeb Zahoor", "fr": "Podcasts — Haseeb Zahoor", "de": "Podcasts — Haseeb Zahoor"}, "documentary": {"en": "Documentary Videos — Haseeb Zahoor", "es": "Videos documentales — Haseeb Zahoor", "fr": "Vidéos documentaires — Haseeb Zahoor", "de": "Dokumentarvideos — Haseeb Zahoor"}, "youtube-shorts": {"en": "YouTube Shorts — Haseeb Zahoor", "es": "YouTube Shorts — Haseeb Zahoor", "fr": "YouTube Shorts — Haseeb Zahoor", "de": "YouTube Shorts — Haseeb Zahoor"}};
   var currentView = null;
 
   function parse() {
@@ -4558,8 +4203,8 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   }
 
   function setTitle(view) {
-    var lang = document.documentElement.lang === "ur" ? "ur" : "en";
-    if (TITLES[view]) document.title = TITLES[view][lang];
+    var lang = document.documentElement.lang;
+    if (TITLES[view]) document.title = TITLES[view][lang] || TITLES[view].en;
   }
 
   function show(view) {
@@ -4713,22 +4358,16 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
     });
   }
 
-  var UR = { "Oryx Series": "اوریكس سیریز",
-    "Ancient Tools Series": "قدیم اوزار سیریز",
-    "Python Series": "اژدھا سیریز",
-    "Programme Strand": "پروگرام سلسلہ",
-    "films": "فلمیں" };
-  var EN = {};
-  Object.keys(UR).forEach(function (k) { EN[UR[k]] = k; });
+  var STRAND = {"es": {"Oryx Series": "Serie Oryx", "Ancient Tools Series": "Serie de herramientas antiguas", "Python Series": "Serie Pitones", "Programme Strand": "Sección del programa", "films": "películas"}, "fr": {"Oryx Series": "Série Oryx", "Ancient Tools Series": "Série des outils anciens", "Python Series": "Série Pythons", "Programme Strand": "Section du programme", "films": "films"}, "de": {"Oryx Series": "Oryx-Serie", "Ancient Tools Series": "Serie Antike Werkzeuge", "Python Series": "Python-Serie", "Programme Strand": "Programmreihe", "films": "Filme"}};
   function applyStrandLang() {
-    var ur = document.documentElement.lang === "ur";
-    var map = ur ? UR : EN;
+    var map = STRAND[document.documentElement.lang] || null;
     document.querySelectorAll(".fest-strand-title, .fest-strand-label").forEach(function (el) {
-      var v = el.textContent.trim();
-      if (map[v]) el.textContent = map[v];
+      if (!el.getAttribute("data-en")) el.setAttribute("data-en", el.textContent.trim());
+      var en = el.getAttribute("data-en");
+      el.textContent = (map && map[en]) || en;
     });
     document.querySelectorAll(".fest-strand-count").forEach(function (el) {
-      el.textContent = el.getAttribute("data-count") + " " + (ur ? UR.films : "films");
+      el.textContent = el.getAttribute("data-count") + " " + ((map && map.films) || "films");
     });
   }
   applyStrandLang();
@@ -4894,7 +4533,7 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
       /* ---------- Kinetic headings: section titles reveal word
          by word, each word rising out of its own mask. Splitting
          keeps the original text nodes aside and puts them back
-         before a language switch, so the EN/Urdu translator
+         before a language switch, so the language translator
          (which matches whole phrases) still sees intact text. */
       var kinetic = [];
       var splitHeading = function (h) {
@@ -4970,7 +4609,7 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
          re-split in the new language (already-seen headings stay
          at rest; unseen ones re-arm) */
       document.addEventListener("click", function (event) {
-        if (event.target.closest && event.target.closest("#langEn, #langUr")) {
+        if (event.target.closest && event.target.closest(".lang-option")) {
           kinetic.forEach(unsplitHeading);
         }
       }, true);
@@ -5101,7 +4740,7 @@ h1{font-size:clamp(4.2rem,9.5vw,8.8rem)}
   } catch (e) {}
 
   /* Number ticker on the hero stats (13 films, 6 services).
-     Digits are language-neutral, so the Urdu toggle is safe;
+     Digits are language-neutral, so language switching is safe;
      "Nov 2020" is left as the date it is. */
   var tickers = document.querySelectorAll("[data-ticker]");
   var runTicker = function (el) {
