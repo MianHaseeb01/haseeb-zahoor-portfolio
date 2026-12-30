@@ -3473,7 +3473,7 @@ nav.main a[href="#ugc"]{background:rgba(94,234,212,.20);color:#eafffa;font-weigh
         <label><span data-f="message">Message</span><textarea name="message" rows="5" required placeholder="Tell me about your project — type, length and deadline."></textarea></label>
         <button class="btn btn-amber form-submit" type="submit" data-f="send">Send message</button>
         <p id="formMsg" role="status" aria-live="polite"></p>
-        <p class="form-note" data-f="note">First message? FormSubmit may ask me to activate the form once — if sending fails, email Mianji315@gmail.com directly.</p>
+        <p class="form-note" data-f="note">Prefer email? Write to Mianji315@gmail.com directly.</p>
       </form>
     </div>
   </section>
@@ -5205,10 +5205,10 @@ addEventListener("scroll",function(){
 var form=document.getElementById("cform");
 if(form){
  var FORM_I18N={
-  en:{title:"Start a project",name:"Your name",email:"Your email",type:"Project type",message:"Message",send:"Send message",note:"First message? FormSubmit may ask me to activate the form once — if sending fails, email Mianji315@gmail.com directly.",sending:"Sending…",sent:"Message sent. I’ll get back to you soon.",fail:"Could not send — email me directly at "},
-  es:{title:"Iniciar un proyecto",name:"Tu nombre",email:"Tu correo",type:"Tipo de proyecto",message:"Mensaje",send:"Enviar mensaje",note:"¿Primer mensaje? FormSubmit puede pedirme activar el formulario una vez; si falla, escribe a Mianji315@gmail.com.",sending:"Enviando…",sent:"Mensaje enviado. Te responderé pronto.",fail:"No se pudo enviar; escríbeme a "},
-  fr:{title:"Démarrer un projet",name:"Votre nom",email:"Votre e-mail",type:"Type de projet",message:"Message",send:"Envoyer le message",note:"Premier message ? FormSubmit peut me demander d’activer le formulaire une fois ; en cas d’échec, écrivez à Mianji315@gmail.com.",sending:"Envoi…",sent:"Message envoyé. Je vous répondrai bientôt.",fail:"Échec de l’envoi — écrivez-moi à "},
-  de:{title:"Projekt starten",name:"Ihr Name",email:"Ihre E-Mail",type:"Projektart",message:"Nachricht",send:"Nachricht senden",note:"Erste Nachricht? FormSubmit fragt mich evtl. einmal zur Aktivierung; falls es fehlschlägt, schreiben Sie an Mianji315@gmail.com.",sending:"Senden…",sent:"Nachricht gesendet. Ich melde mich bald.",fail:"Senden fehlgeschlagen — schreiben Sie an "}};
+  en:{title:"Start a project",name:"Your name",email:"Your email",type:"Project type",message:"Message",send:"Send message",note:"Prefer email? Write to Mianji315@gmail.com directly.",sending:"Sending…",sent:"Message sent. I’ll get back to you soon.",fail:"Could not send — email me directly at "},
+  es:{title:"Iniciar un proyecto",name:"Tu nombre",email:"Tu correo",type:"Tipo de proyecto",message:"Mensaje",send:"Enviar mensaje",note:"¿Prefieres correo? Escribe a Mianji315@gmail.com directamente.",sending:"Enviando…",sent:"Mensaje enviado. Te responderé pronto.",fail:"No se pudo enviar; escríbeme a "},
+  fr:{title:"Démarrer un projet",name:"Votre nom",email:"Votre e-mail",type:"Type de projet",message:"Message",send:"Envoyer le message",note:"Vous préférez l’e-mail ? Écrivez directement à Mianji315@gmail.com.",sending:"Envoi…",sent:"Message envoyé. Je vous répondrai bientôt.",fail:"Échec de l’envoi — écrivez-moi à "},
+  de:{title:"Projekt starten",name:"Ihr Name",email:"Ihre E-Mail",type:"Projektart",message:"Nachricht",send:"Nachricht senden",note:"Lieber per E-Mail? Schreiben Sie direkt an Mianji315@gmail.com.",sending:"Senden…",sent:"Nachricht gesendet. Ich melde mich bald.",fail:"Senden fehlgeschlagen — schreiben Sie an "}};
  function formLang(){var l=document.documentElement.lang||"en";return FORM_I18N[l]?l:"en"}
  function applyFormLang(){var d=FORM_I18N[formLang()];
   form.querySelectorAll("[data-f]").forEach(function(el){var k=el.getAttribute("data-f");if(d[k])el.textContent=d[k]})}
