@@ -4547,6 +4547,19 @@ nav.main a[href="#ugc"]{background:rgba(94,234,212,.20);color:#eafffa;font-weigh
 <!-- Motion libraries: GSAP + ScrollTrigger, Lenis, three.js + Vanta.
      All optional — every use below is guarded, so a blocked CDN
      leaves the still page fully working. -->
+<script>
+document.addEventListener('click',function(e){
+  var btn=e.target.closest?e.target.closest('.ugc-play'):null;
+  var vid=e.target.closest?e.target.closest('video.ugc-video[data-ugc]'):null;
+  var v=vid||(btn&&btn.closest('.phone')?btn.closest('.phone').querySelector('video.ugc-video[data-ugc]'):null);
+  if(!v||v.getAttribute('data-loaded'))return;
+  v.setAttribute('data-loaded','1');
+  var code=v.getAttribute('data-ugc');var key='__ugc'+code.slice(1);
+  var done=function(){v.src=window[key]||'';v.controls=true;v.muted=false;v.play().catch(function(){});};
+  if(window[key]){done();return;}
+  var sc=document.createElement('script');sc.src='videos/'+code+'.js';sc.onload=done;document.head.appendChild(sc);
+},true);
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
