@@ -5444,7 +5444,7 @@ function loadChar(wrapId,faceY,clipName){
     q.forEach(function(a){loadChar(a[0],a[1],a[2])});};
    var loadJs=function(src,cb){var el=document.createElement('script');el.src=src;
     el.onload=cb;el.onerror=cb;document.head.appendChild(el);};
-   var step2=function(){loadJs('assets/robot.js',ready);};
+   var step2=function(){loadJs('assets/robot.js?v=20261231d',ready);};
    var step1=function(){
     if(window.THREE&&!THREE.GLTFLoader)
      loadJs('https://cdn.jsdelivr.net/npm/three@0.134.0/examples/js/loaders/GLTFLoader.js',step2);
@@ -5486,7 +5486,7 @@ function loadChar(wrapId,faceY,clipName){
  var clk=new THREE.Clock(),lastF=0;
  (function loop(ts){requestAnimationFrame(loop);if(!visible||ts-lastF<33)return;lastF=ts;
   var w=wrap.clientWidth,h=wrap.clientHeight;if(!w||!h)return;
-  if(Math.abs(r.domElement.width-w*Math.min(devicePixelRatio,1.25))>2){r.setSize(w,h);cm.aspect=w/h;cm.updateProjectionMatrix()}
+  if(Math.abs(r.domElement.width-w*Math.min(devicePixelRatio||1,2))>2){r.setSize(w,h);cm.aspect=w/h;cm.updateProjectionMatrix()}
   var dt=Math.min(clk.getDelta(),.05);if(mixer)mixer.update(dt);
   var ty=reduced?0:mouse.x*.58,tx=reduced?0:mouse.y*.15;
   group.rotation.y+=(ty-group.rotation.y)*.06;group.rotation.x+=(tx-group.rotation.x)*.06;
@@ -5530,7 +5530,7 @@ if(dw){var dObs=new IntersectionObserver(function(es){if(es[0].isIntersecting){d
 </style>
 <script>
 (function(){var done=false;function load(){if(done)return;done=true;
-var sc=document.createElement('script');sc.src='assets/thumbs.js';sc.async=true;document.head.appendChild(sc);}
+var sc=document.createElement('script');sc.src='assets/thumbs.js?v=20261231d';sc.async=true;document.head.appendChild(sc);}
 addEventListener('scroll',load,{once:true,passive:true});
 addEventListener('touchstart',load,{once:true,passive:true});
 function idle(){if('requestIdleCallback' in window)requestIdleCallback(load,{timeout:2500});else setTimeout(load,1200);}
